@@ -183,12 +183,17 @@
 
         var rows = fields.map(function (f, i) {
           var idx = item.fields.indexOf(f);
+          var proposed = f.proposed || '';
+          var isLongValue = proposed.length > 40 || proposed.indexOf('http') >= 0;
+          var inputField = isLongValue
+            ? '<textarea class="val" data-idx="' + idx + '" rows="2">' + escapeHtml(proposed) + '</textarea>'
+            : '<input class="val" data-idx="' + idx + '" value="' + escapeAttr(proposed) + '">';
           return '<tr class="' + (f.diff ? 'is-diff' : '') + '">' +
             '<th>' + escapeHtml(f.column) +
               (f.inScpj ? '' : ' <span class="tag">本番に列なし</span>') +
               (f.fromOlder ? ' <span class="tag tag-merge">旧世代から補完</span>' : '') + '</th>' +
             '<td class="current">' + (f.current ? escapeHtml(f.current) : '<span class="empty">（空）</span>') + '</td>' +
-            '<td><input class="val" data-idx="' + idx + '" value="' + escapeAttr(f.proposed) + '"></td>' +
+            '<td>' + inputField + '</td>' +
           '</tr>';
         }).join('');
 
@@ -204,6 +209,11 @@
           '<label class="toggle"><input type="checkbox" ' + (showEmpty ? 'checked' : '') +
             ' onchange="toggleEmpty(this.checked)"> 空欄の項目も表示（全50項目）</label>' +
           '<table class="compare">' +
+            '<colgroup>' +
+              '<col style="width: 20%">' +
+              '<col style="width: 40%">' +
+              '<col style="width: 40%">' +
+            '</colgroup>' +
             '<thead><tr><th>項目</th><th>SCPJ本番の現在値</th><th>提案値（編集可）</th></tr></thead>' +
             '<tbody>' + rows + '</tbody>' +
           '</table>' +
@@ -218,7 +228,7 @@
 
       function collectEdits() {
         var edits = {};
-        var inputs = document.querySelectorAll('#detail input.val');
+        var inputs = document.querySelectorAll('#detail .val');
         for (var i = 0; i < inputs.length; i++) {
           var idx = Number(inputs[i].getAttribute('data-idx'));
           edits[current.fields[idx].column] = inputs[i].value;

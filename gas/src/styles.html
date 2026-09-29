@@ -72,8 +72,8 @@
 
   /* ---- レイアウト ---- */
 
-  .layout { display: grid; grid-template-columns: 280px 1fr; gap: 20px; align-items: start; }
-  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; align-items: start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } }
 
   .queue { position: sticky; top: 16px; }
 
@@ -121,7 +121,16 @@
   .detail-head { margin-bottom: 10px; }
   .toggle { display: inline-block; margin-bottom: 10px; font-size: 13px; }
 
-  table.compare { border-collapse: collapse; width: 100%; }
+  table.compare {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .detail {
+    min-width: 0;
+    overflow-x: auto;
+  }
 
   table.compare th, table.compare td {
     text-align: left;
@@ -129,6 +138,7 @@
     border-bottom: 1px solid var(--border);
     vertical-align: top;
     font-weight: normal;
+    overflow-wrap: anywhere;
   }
 
   table.compare thead th {
@@ -138,19 +148,25 @@
     border-bottom: 2px solid var(--border);
   }
 
-  table.compare tbody th { width: 22%; color: var(--muted); font-size: 13px; }
-  table.compare td.current { width: 33%; }
+  table.compare tbody th {
+    color: var(--muted);
+    font-size: 13px;
+  }
 
   tr.is-diff th, tr.is-diff td.current { background: var(--diff-bg); }
   tr.is-diff th { font-weight: 700; color: var(--fg); }
-  tr.is-diff input.val { font-weight: 700; border-color: var(--warn); }
+  tr.is-diff .val { font-weight: 700; border-color: var(--warn); }
 
-  input.val {
+  .val {
     font: inherit;
     width: 100%;
     padding: 4px 8px;
     border: 1px solid var(--border);
     border-radius: 4px;
+  }
+
+  textarea.val {
+    resize: vertical;
   }
 
   .empty { color: var(--muted); }
