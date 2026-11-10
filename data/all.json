@@ -139510,13 +139510,9 @@
         {
           "title": "映像学",
           "language": "ja"
-        },
-        {
-          "title": "Japanese journal of image arts and sciences",
-          "language": "en"
         }
       ],
-      "journal_title_alias": "eizogaku",
+      "journal_title_alias": "Japanese journal of image arts and sciences",
       "journal_url": null,
       "issns": [
         {
@@ -139611,19 +139607,15 @@
       ],
       "policy_url": "https://jasias.jp/journal/image_arts_sciences/instructions_ias",
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2021/01/07",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001306",
       "titles": [
         {
-          "title": "演劇学論集 日本演劇学会紀要",
+          "title": "演劇学論集・日本演劇学会紀要",
           "language": "ja"
-        },
-        {
-          "title": "THEATRE STUDIES Journal of Japanese society for Theatre Research",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139632,10 +139624,6 @@
         {
           "type": "print",
           "issn": "13482815"
-        },
-        {
-          "type": "electronic",
-          "issn": "21897816"
         }
       ],
       "listed_in_doaj": null,
@@ -139721,7 +139709,7 @@
       ],
       "policy_url": "https://jstr.org/journal/journal_reguration/",
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2025/03/21",
       "sheet_updated_at": null
     },
     {
@@ -139730,10 +139718,6 @@
         {
           "title": "音楽学",
           "language": "ja"
-        },
-        {
-          "title": "ONGAKUGAKU: Journal of the Musicological Society of Japan",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139742,10 +139726,6 @@
         {
           "type": "print",
           "issn": "00302597"
-        },
-        {
-          "type": "electronic",
-          "issn": "21899347"
         }
       ],
       "listed_in_doaj": null,
@@ -139831,7 +139811,7 @@
       ],
       "policy_url": "https://www.musicology.jp/ongakugaku/submission/",
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2025/03/21",
       "sheet_updated_at": null
     },
     {
@@ -139840,10 +139820,6 @@
         {
           "title": "音楽表現学",
           "language": "ja"
-        },
-        {
-          "title": "Bulletin of the Japan Music Expression Society",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139852,14 +139828,6 @@
         {
           "type": "linking",
           "issn": "13489038"
-        },
-        {
-          "type": "print",
-          "issn": "13489038"
-        },
-        {
-          "type": "electronic",
-          "issn": "24351067"
         }
       ],
       "listed_in_doaj": null,
@@ -139945,7 +139913,7 @@
       ],
       "policy_url": "http://www.music-expression.sakura.ne.jp/kikanshi/kikanshi-copyright.html",
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2010/03/12",
       "sheet_updated_at": null
     },
     {
@@ -139954,10 +139922,6 @@
         {
           "title": "デザイン学研究",
           "language": "ja"
-        },
-        {
-          "title": "Bulletin of Japanese Society for the Science of Design",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139966,10 +139930,6 @@
         {
           "type": "print",
           "issn": "09108173"
-        },
-        {
-          "type": "electronic",
-          "issn": "21865221"
         }
       ],
       "listed_in_doaj": null,
@@ -140055,7 +140015,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2014/03/21",
       "sheet_updated_at": null
     },
     {
@@ -140266,12 +140226,8 @@
       "journal_id": "J001312",
       "titles": [
         {
-          "title": "舞踊學",
+          "title": "舞踊学",
           "language": "ja"
-        },
-        {
-          "title": "Choreologia",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -140369,7 +140325,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2012/12/27",
       "sheet_updated_at": null
     },
     {
@@ -140582,10 +140538,6 @@
         {
           "title": "宗教哲学研究",
           "language": "ja"
-        },
-        {
-          "title": "Studies in THE PHILOSOPHY OF RELIGION",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -140594,10 +140546,6 @@
         {
           "type": "print",
           "issn": "02897105"
-        },
-        {
-          "type": "electronic",
-          "issn": "24241865"
         }
       ],
       "listed_in_doaj": null,
@@ -140683,7 +140631,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2010/03/12",
       "sheet_updated_at": null
     },
     {
@@ -140789,10 +140737,6 @@
         {
           "title": "宗教と倫理",
           "language": "ja"
-        },
-        {
-          "title": "Religion and Ethics",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -140886,7 +140830,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2010/03/12",
       "sheet_updated_at": null
     },
     {
@@ -141303,10 +141247,6 @@
         {
           "title": "パーリ学仏教文化学",
           "language": "ja"
-        },
-        {
-          "title": "Journal of Pali and Buddhist Studies",
-          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -141404,7 +141344,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/30",
+      "updated_at": "2020/12/18",
       "sheet_updated_at": null
     },
     {
