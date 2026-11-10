@@ -6,6 +6,10 @@
         {
           "title": "キャリア教育研究",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of career education",
+          "language": "en"
         }
       ],
       "journal_title_alias": "(旧)進路指導研究",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18813755"
+        },
+        {
+          "type": "electronic",
+          "issn": "24323934"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "人間関係学研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Human Relations",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jahr.jp/ronbun/",
       "cdjournal": null,
-      "updated_at": "2021/02/15",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

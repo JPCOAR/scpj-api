@@ -6,6 +6,10 @@
         {
           "title": "日本養護教諭教育学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Association of yogo Teacher Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Japanese Association of Yogo Teacher Education",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13439693"
+        },
+        {
+          "type": "electronic",
+          "issn": "27596834"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://yogokyoyu-kyoiku-gakkai.jp/wp-content/uploads/toukoukitei.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/03",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

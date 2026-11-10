@@ -4,6 +4,10 @@
     {
       "title": "フランス教育学会紀要",
       "language": "ja"
+    },
+    {
+      "title": "Bulletin de l'Association Japonaise de Recherche sur l'Éducation en France",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "0916314X"
+    },
+    {
+      "type": "print",
+      "issn": "0916314X"
+    },
+    {
+      "type": "electronic",
+      "issn": "27596338"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/01/23",
+  "updated_at": "2026/11/09",
   "sheet_updated_at": null
 }

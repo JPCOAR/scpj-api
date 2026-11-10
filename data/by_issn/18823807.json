@@ -6,6 +6,10 @@
         {
           "title": "日本健康相談活動学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Association of Health Consultation Activity",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "18823807"
+        },
+        {
+          "type": "print",
+          "issn": "18823807"
+        },
+        {
+          "type": "electronic",
+          "issn": "24361038"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://jahca.org/academic-journal/submit/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     }
   ]

@@ -2,8 +2,12 @@
   "journal_id": "J001346",
   "titles": [
     {
-      "title": "Language Education and Technology",
+      "title": "外国語教育メディア学会機関誌",
       "language": "ja"
+    },
+    {
+      "title": "Language Education & Technology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "21857792"
+    },
+    {
+      "type": "electronic",
+      "issn": "21857814"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.j-let.org/?a=163",
   "cdjournal": null,
-  "updated_at": "2011/07/15",
+  "updated_at": "2026/10/30",
   "sheet_updated_at": null
 }

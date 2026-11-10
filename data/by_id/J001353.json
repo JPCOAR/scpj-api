@@ -2,8 +2,12 @@
   "journal_id": "J001353",
   "titles": [
     {
-      "title": "JACET Journal",
+      "title": "大学英語教育学会紀要",
       "language": "ja"
+    },
+    {
+      "title": "JACET Journal",
+      "language": "en"
     }
   ],
   "journal_title_alias": "大学英語教育学会紀要",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.jacet.org/publication/",
   "cdjournal": null,
-  "updated_at": "2021/03/05",
+  "updated_at": "2026/11/09",
   "sheet_updated_at": null
 }

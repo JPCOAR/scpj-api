@@ -4,8 +4,12 @@
       "journal_id": "J001350",
       "titles": [
         {
-          "title": "ARELE: Annual Review of English Language Education in Japan",
+          "title": "全国英語教育学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "ARELE: Annual Review of English Language Education in Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jasele.jp/arele/arele-information-for-contributors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

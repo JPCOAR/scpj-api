@@ -4,6 +4,10 @@
     {
       "title": "道徳と教育",
       "language": "ja"
+    },
+    {
+      "title": "Moral and education",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "02887797"
+    },
+    {
+      "type": "electronic",
+      "issn": "24351199"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2020/12/07",
+  "updated_at": "2026/11/09",
   "sheet_updated_at": null
 }

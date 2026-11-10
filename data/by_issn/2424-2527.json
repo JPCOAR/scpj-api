@@ -6,6 +6,10 @@
         {
           "title": "教育メディア研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Educational Media Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Educational Media Research",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jaems.jp/journal-copyright/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     }
   ]

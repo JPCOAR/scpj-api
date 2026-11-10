@@ -6,6 +6,10 @@
         {
           "title": "特殊教育学研究",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Special Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03873374"
+        },
+        {
+          "type": "electronic",
+          "issn": "21865132"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.jase.jp/journal/rule.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "人間教育の探究",
           "language": "ja"
+        },
+        {
+          "title": "Research on Education of Man",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "09130438"
+        },
+        {
+          "type": "print",
+          "issn": "09130438"
+        },
+        {
+          "type": "electronic",
+          "issn": "27582752"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/10/20",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

@@ -4,8 +4,12 @@
       "journal_id": "J001378",
       "titles": [
         {
-          "title": "(社)日本女子体育連盟学術研究",
+          "title": "日本女子体育連盟学術研究",
           "language": "ja"
+        },
+        {
+          "title": "Research Journal of JAPEW",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     }
   ]

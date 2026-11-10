@@ -6,6 +6,10 @@
         {
           "title": "書学書道史研究",
           "language": "ja"
+        },
+        {
+          "title": "CALLIGRAPHIC STUDIES",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://shogaku-shodoushi.org/?page_id=842",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "異文化間教育",
           "language": "ja"
+        },
+        {
+          "title": "Intercultural Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "09146970"
+        },
+        {
+          "type": "print",
+          "issn": "09146970"
+        },
+        {
+          "type": "electronic",
+          "issn": "24351156"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://www.intercultural.jp/journal/regulations/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

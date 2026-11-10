@@ -4,6 +4,10 @@
     {
       "title": "日本の教育史学",
       "language": "ja"
+    },
+    {
+      "title": "STUDIES IN THE HISTORY OF EDUCATION",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "03868982"
+    },
+    {
+      "type": "electronic",
+      "issn": "21894485"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://kyouikushigakkai.jp/about/%E8%91%97%E4%BD%9C%E6%A8%A9%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/10/30",
   "sheet_updated_at": null
 }

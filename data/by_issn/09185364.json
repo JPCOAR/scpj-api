@@ -6,6 +6,10 @@
         {
           "title": "国際教育",
           "language": "ja"
+        },
+        {
+          "title": "Journal of International Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09185364"
+        },
+        {
+          "type": "electronic",
+          "issn": "24340898"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/01/07",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

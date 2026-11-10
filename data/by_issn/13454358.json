@@ -6,6 +6,10 @@
         {
           "title": "スポーツ人類學研究",
           "language": "ja"
+        },
+        {
+          "title": "Japan Journal of Sport Anthropology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13454358"
+        },
+        {
+          "type": "electronic",
+          "issn": "21861935"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://jssa.asia/magazine.html#toukoukitei",
       "cdjournal": null,
-      "updated_at": "2013/03/22",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     }
   ]

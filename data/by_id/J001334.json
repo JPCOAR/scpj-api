@@ -4,6 +4,10 @@
     {
       "title": "国際理解教育",
       "language": "ja"
+    },
+    {
+      "title": "International Education",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13437194"
+    },
+    {
+      "type": "print",
+      "issn": "13437194"
+    },
+    {
+      "type": "electronic",
+      "issn": "27586375"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/12/14",
+  "updated_at": "2026/10/30",
   "sheet_updated_at": null
 }

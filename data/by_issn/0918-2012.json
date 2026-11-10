@@ -6,6 +6,10 @@
         {
           "title": "教育目標・評価学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Educational Objectives and Evaluation Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "09182012"
+        },
+        {
+          "type": "print",
+          "issn": "09182012"
+        },
+        {
+          "type": "electronic",
+          "issn": "24345598"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/25",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     }
   ]

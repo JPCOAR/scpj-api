@@ -139510,9 +139510,13 @@
         {
           "title": "映像学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese journal of image arts and sciences",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Japanese journal of image arts and sciences",
+      "journal_title_alias": "eizogaku",
       "journal_url": null,
       "issns": [
         {
@@ -139607,15 +139611,19 @@
       ],
       "policy_url": "https://jasias.jp/journal/image_arts_sciences/instructions_ias",
       "cdjournal": null,
-      "updated_at": "2021/01/07",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001306",
       "titles": [
         {
-          "title": "演劇学論集・日本演劇学会紀要",
+          "title": "演劇学論集 日本演劇学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "THEATRE STUDIES Journal of Japanese society for Theatre Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139624,6 +139632,10 @@
         {
           "type": "print",
           "issn": "13482815"
+        },
+        {
+          "type": "electronic",
+          "issn": "21897816"
         }
       ],
       "listed_in_doaj": null,
@@ -139709,7 +139721,7 @@
       ],
       "policy_url": "https://jstr.org/journal/journal_reguration/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -139718,6 +139730,10 @@
         {
           "title": "音楽学",
           "language": "ja"
+        },
+        {
+          "title": "ONGAKUGAKU: Journal of the Musicological Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139726,6 +139742,10 @@
         {
           "type": "print",
           "issn": "00302597"
+        },
+        {
+          "type": "electronic",
+          "issn": "21899347"
         }
       ],
       "listed_in_doaj": null,
@@ -139811,7 +139831,7 @@
       ],
       "policy_url": "https://www.musicology.jp/ongakugaku/submission/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -139820,6 +139840,10 @@
         {
           "title": "音楽表現学",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin of the Japan Music Expression Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139828,6 +139852,14 @@
         {
           "type": "linking",
           "issn": "13489038"
+        },
+        {
+          "type": "print",
+          "issn": "13489038"
+        },
+        {
+          "type": "electronic",
+          "issn": "24351067"
         }
       ],
       "listed_in_doaj": null,
@@ -139913,7 +139945,7 @@
       ],
       "policy_url": "http://www.music-expression.sakura.ne.jp/kikanshi/kikanshi-copyright.html",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -139922,6 +139954,10 @@
         {
           "title": "デザイン学研究",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin of Japanese Society for the Science of Design",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -139930,6 +139966,10 @@
         {
           "type": "print",
           "issn": "09108173"
+        },
+        {
+          "type": "electronic",
+          "issn": "21865221"
         }
       ],
       "listed_in_doaj": null,
@@ -140015,7 +140055,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2014/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -140226,8 +140266,12 @@
       "journal_id": "J001312",
       "titles": [
         {
-          "title": "舞踊学",
+          "title": "舞踊學",
           "language": "ja"
+        },
+        {
+          "title": "Choreologia",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -140325,7 +140369,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/12/27",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -140538,6 +140582,10 @@
         {
           "title": "宗教哲学研究",
           "language": "ja"
+        },
+        {
+          "title": "Studies in THE PHILOSOPHY OF RELIGION",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -140546,6 +140594,10 @@
         {
           "type": "print",
           "issn": "02897105"
+        },
+        {
+          "type": "electronic",
+          "issn": "24241865"
         }
       ],
       "listed_in_doaj": null,
@@ -140631,7 +140683,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -140737,6 +140789,10 @@
         {
           "title": "宗教と倫理",
           "language": "ja"
+        },
+        {
+          "title": "Religion and Ethics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -140830,7 +140886,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -141247,6 +141303,10 @@
         {
           "title": "パーリ学仏教文化学",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Pali and Buddhist Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -141344,7 +141404,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2020/12/18",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -141557,6 +141617,10 @@
         {
           "title": "異文化間教育",
           "language": "ja"
+        },
+        {
+          "title": "Intercultural Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -141565,6 +141629,14 @@
         {
           "type": "linking",
           "issn": "09146970"
+        },
+        {
+          "type": "print",
+          "issn": "09146970"
+        },
+        {
+          "type": "electronic",
+          "issn": "24351156"
         }
       ],
       "listed_in_doaj": null,
@@ -141650,7 +141722,7 @@
       ],
       "policy_url": "https://www.intercultural.jp/journal/regulations/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -141659,6 +141731,10 @@
         {
           "title": "日本の教育史学",
           "language": "ja"
+        },
+        {
+          "title": "STUDIES IN THE HISTORY OF EDUCATION",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -141667,6 +141743,10 @@
         {
           "type": "print",
           "issn": "03868982"
+        },
+        {
+          "type": "electronic",
+          "issn": "21894485"
         }
       ],
       "listed_in_doaj": null,
@@ -141752,7 +141832,7 @@
       ],
       "policy_url": "https://kyouikushigakkai.jp/about/%E8%91%97%E4%BD%9C%E6%A8%A9%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -141863,6 +141943,10 @@
         {
           "title": "日本教育行政学会年報",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin of the Japan Educational Administration Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -141871,6 +141955,10 @@
         {
           "type": "print",
           "issn": "09198393"
+        },
+        {
+          "type": "electronic",
+          "issn": "24331899"
         }
       ],
       "listed_in_doaj": null,
@@ -141956,7 +142044,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -141965,6 +142053,10 @@
         {
           "title": "教育実践学研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Studies on Educational Practices",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -141973,6 +142065,14 @@
         {
           "type": "linking",
           "issn": "1344946X"
+        },
+        {
+          "type": "print",
+          "issn": "1344946X"
+        },
+        {
+          "type": "electronic",
+          "issn": "24359521"
         }
       ],
       "listed_in_doaj": null,
@@ -142058,7 +142158,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/25",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -142266,6 +142366,10 @@
         {
           "title": "国際教育",
           "language": "ja"
+        },
+        {
+          "title": "Journal of International Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -142274,6 +142378,10 @@
         {
           "type": "print",
           "issn": "09185364"
+        },
+        {
+          "type": "electronic",
+          "issn": "24340898"
         }
       ],
       "listed_in_doaj": null,
@@ -142359,7 +142467,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/01/07",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -142465,6 +142573,10 @@
         {
           "title": "国際理解教育",
           "language": "ja"
+        },
+        {
+          "title": "International Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -142473,6 +142585,14 @@
         {
           "type": "linking",
           "issn": "13437194"
+        },
+        {
+          "type": "print",
+          "issn": "13437194"
+        },
+        {
+          "type": "electronic",
+          "issn": "27586375"
         }
       ],
       "listed_in_doaj": null,
@@ -142558,7 +142678,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/14",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -142771,6 +142891,10 @@
         {
           "title": "日本社会教育学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin of the Japan Society for the Study of Adult and Community Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -142779,6 +142903,14 @@
         {
           "type": "linking",
           "issn": "03862844"
+        },
+        {
+          "type": "print",
+          "issn": "03862844"
+        },
+        {
+          "type": "electronic",
+          "issn": "24360759"
         }
       ],
       "listed_in_doaj": null,
@@ -142864,7 +142996,7 @@
       ],
       "policy_url": "https://www.jssace.jp/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -143072,6 +143204,10 @@
         {
           "title": "図書館界",
           "language": "ja"
+        },
+        {
+          "title": "The Library World",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -143080,6 +143216,10 @@
         {
           "type": "print",
           "issn": "00409669"
+        },
+        {
+          "type": "electronic",
+          "issn": "24241717"
         }
       ],
       "listed_in_doaj": null,
@@ -143165,7 +143305,7 @@
       ],
       "policy_url": "https://www.nal-lib.jp/toshokankai/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -143276,6 +143416,10 @@
         {
           "title": "人間関係学研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Human Relations",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -143373,7 +143517,7 @@
       ],
       "policy_url": "https://jahr.jp/ronbun/",
       "cdjournal": null,
-      "updated_at": "2021/02/15",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -143382,6 +143526,10 @@
         {
           "title": "人間教育の探究",
           "language": "ja"
+        },
+        {
+          "title": "Research on Education of Man",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -143390,6 +143538,14 @@
         {
           "type": "linking",
           "issn": "09130438"
+        },
+        {
+          "type": "print",
+          "issn": "09130438"
+        },
+        {
+          "type": "electronic",
+          "issn": "27582752"
         }
       ],
       "listed_in_doaj": null,
@@ -143475,7 +143631,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/10/20",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -143586,6 +143742,10 @@
         {
           "title": "日本養護教諭教育学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Association of yogo Teacher Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Japanese Association of Yogo Teacher Education",
@@ -143594,6 +143754,10 @@
         {
           "type": "print",
           "issn": "13439693"
+        },
+        {
+          "type": "electronic",
+          "issn": "27596834"
         }
       ],
       "listed_in_doaj": null,
@@ -143679,15 +143843,19 @@
       ],
       "policy_url": "https://yogokyoyu-kyoiku-gakkai.jp/wp-content/uploads/toukoukitei.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/03",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001346",
       "titles": [
         {
-          "title": "Language Education and Technology",
+          "title": "外国語教育メディア学会機関誌",
           "language": "ja"
+        },
+        {
+          "title": "Language Education & Technology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -143696,6 +143864,10 @@
         {
           "type": "print",
           "issn": "21857792"
+        },
+        {
+          "type": "electronic",
+          "issn": "21857814"
         }
       ],
       "listed_in_doaj": null,
@@ -143781,7 +143953,7 @@
       ],
       "policy_url": "http://www.j-let.org/?a=163",
       "cdjournal": null,
-      "updated_at": "2011/07/15",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -143790,6 +143962,10 @@
         {
           "title": "教育目標・評価学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Educational Objectives and Evaluation Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -143798,6 +143974,14 @@
         {
           "type": "linking",
           "issn": "09182012"
+        },
+        {
+          "type": "print",
+          "issn": "09182012"
+        },
+        {
+          "type": "electronic",
+          "issn": "24345598"
         }
       ],
       "listed_in_doaj": null,
@@ -143883,7 +144067,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/25",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -143892,6 +144076,10 @@
         {
           "title": "書学書道史研究",
           "language": "ja"
+        },
+        {
+          "title": "CALLIGRAPHIC STUDIES",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -143989,7 +144177,7 @@
       ],
       "policy_url": "http://shogaku-shodoushi.org/?page_id=842",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -144098,8 +144286,12 @@
       "journal_id": "J001350",
       "titles": [
         {
-          "title": "ARELE: Annual Review of English Language Education in Japan",
+          "title": "全国英語教育学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "ARELE: Annual Review of English Language Education in Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -144197,7 +144389,7 @@
       ],
       "policy_url": "https://www.jasele.jp/arele/arele-information-for-contributors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
@@ -144308,6 +144500,10 @@
         {
           "title": "社会科研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Educatinal Research Associaon for the Social Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -144316,6 +144512,10 @@
         {
           "type": "print",
           "issn": "0289856X"
+        },
+        {
+          "type": "electronic",
+          "issn": "24329142"
         }
       ],
       "listed_in_doaj": null,
@@ -144401,15 +144601,19 @@
       ],
       "policy_url": "https://jerass.jp/magazine/postingrules",
       "cdjournal": null,
-      "updated_at": "2020/12/07",
+      "updated_at": "2026/10/30",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001353",
       "titles": [
         {
-          "title": "JACET Journal",
+          "title": "大学英語教育学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "JACET Journal",
+          "language": "en"
         }
       ],
       "journal_title_alias": "大学英語教育学会紀要",
@@ -144507,7 +144711,7 @@
       ],
       "policy_url": "http://www.jacet.org/publication/",
       "cdjournal": null,
-      "updated_at": "2021/03/05",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -144715,6 +144919,10 @@
         {
           "title": "音楽教育学",
           "language": "ja"
+        },
+        {
+          "title": "JAPANESE JOURNAL OF MUSIC EDUCATION RESEARCH",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -144812,7 +145020,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2020/12/11",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -144821,6 +145029,10 @@
         {
           "title": "音楽教育実践ジャーナル",
           "language": "ja"
+        },
+        {
+          "title": "JAPANESE JOURNAL OF MUSIC EDUCATION RESEARCH",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -144918,7 +145130,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2020/12/11",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -145131,6 +145343,10 @@
         {
           "title": "日本教育経営学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "Journal of JASEA",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -145139,6 +145355,10 @@
         {
           "type": "print",
           "issn": "02872870"
+        },
+        {
+          "type": "electronic",
+          "issn": "2433183X"
         }
       ],
       "listed_in_doaj": null,
@@ -145224,7 +145444,7 @@
       ],
       "policy_url": "https://jasea.jp/joining/rules/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -145233,6 +145453,10 @@
         {
           "title": "教育メディア研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Educational Media Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Educational Media Research",
@@ -145330,7 +145554,7 @@
       ],
       "policy_url": "https://jaems.jp/journal-copyright/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -145339,6 +145563,10 @@
         {
           "title": "日本健康相談活動学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Association of Health Consultation Activity",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -145347,6 +145575,14 @@
         {
           "type": "linking",
           "issn": "18823807"
+        },
+        {
+          "type": "print",
+          "issn": "18823807"
+        },
+        {
+          "type": "electronic",
+          "issn": "24361038"
         }
       ],
       "listed_in_doaj": null,
@@ -145432,7 +145668,7 @@
       ],
       "policy_url": "https://jahca.org/academic-journal/submit/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -145848,6 +146084,10 @@
         {
           "title": "キャリア教育研究",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of career education",
+          "language": "en"
         }
       ],
       "journal_title_alias": "(旧)進路指導研究",
@@ -145856,6 +146096,10 @@
         {
           "type": "print",
           "issn": "18813755"
+        },
+        {
+          "type": "electronic",
+          "issn": "24323934"
         }
       ],
       "listed_in_doaj": null,
@@ -145941,7 +146185,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -146052,6 +146296,10 @@
         {
           "title": "道徳と教育",
           "language": "ja"
+        },
+        {
+          "title": "Moral and education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -146060,6 +146308,10 @@
         {
           "type": "print",
           "issn": "02887797"
+        },
+        {
+          "type": "electronic",
+          "issn": "24351199"
         }
       ],
       "listed_in_doaj": null,
@@ -146145,7 +146397,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2020/12/07",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -146154,6 +146406,10 @@
         {
           "title": "特殊教育学研究",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Special Education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -146162,6 +146418,10 @@
         {
           "type": "print",
           "issn": "03873374"
+        },
+        {
+          "type": "electronic",
+          "issn": "21865132"
         }
       ],
       "listed_in_doaj": null,
@@ -146247,7 +146507,7 @@
       ],
       "policy_url": "https://www.jase.jp/journal/rule.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -146256,6 +146516,10 @@
         {
           "title": "フランス教育学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin de l'Association Japonaise de Recherche sur l'Éducation en France",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -146264,6 +146528,14 @@
         {
           "type": "linking",
           "issn": "0916314X"
+        },
+        {
+          "type": "print",
+          "issn": "0916314X"
+        },
+        {
+          "type": "electronic",
+          "issn": "27596338"
         }
       ],
       "listed_in_doaj": null,
@@ -146349,7 +146621,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/23",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -146460,6 +146732,10 @@
         {
           "title": "身体運動文化研究",
           "language": "ja"
+        },
+        {
+          "title": "Research Journal of Physical Arts",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -146468,6 +146744,14 @@
         {
           "type": "linking",
           "issn": "13404393"
+        },
+        {
+          "type": "print",
+          "issn": "13404393"
+        },
+        {
+          "type": "electronic",
+          "issn": "24368032"
         }
       ],
       "listed_in_doaj": null,
@@ -146553,7 +146837,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -146562,6 +146846,10 @@
         {
           "title": "トレーニング科学",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Training Science for Exercise and Sport",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of training science for exercise and sport",
@@ -146659,7 +146947,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/12/02",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -146668,6 +146956,10 @@
         {
           "title": "運動とスポーツの科学",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Physical Exercise and Sports Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -146676,6 +146968,14 @@
         {
           "type": "linking",
           "issn": "13421026"
+        },
+        {
+          "type": "print",
+          "issn": "13421026"
+        },
+        {
+          "type": "electronic",
+          "issn": "24359912"
         }
       ],
       "listed_in_doaj": null,
@@ -146761,7 +147061,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/12/02",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -146872,6 +147172,10 @@
         {
           "title": "生涯スポーツ学研究",
           "language": "ja"
+        },
+        {
+          "title": "Japan Journal of Lifelong Sport",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -146880,6 +147184,10 @@
         {
           "type": "print",
           "issn": "13488619"
+        },
+        {
+          "type": "electronic",
+          "issn": "21872392"
         }
       ],
       "listed_in_doaj": null,
@@ -146965,15 +147273,19 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001378",
       "titles": [
         {
-          "title": "(社)日本女子体育連盟学術研究",
+          "title": "日本女子体育連盟学術研究",
           "language": "ja"
+        },
+        {
+          "title": "Research Journal of JAPEW",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -147071,7 +147383,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
@@ -147182,6 +147494,10 @@
         {
           "title": "スポーツ人類學研究",
           "language": "ja"
+        },
+        {
+          "title": "Japan Journal of Sport Anthropology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -147190,6 +147506,10 @@
         {
           "type": "print",
           "issn": "13454358"
+        },
+        {
+          "type": "electronic",
+          "issn": "21861935"
         }
       ],
       "listed_in_doaj": null,
@@ -147275,7 +147595,7 @@
       ],
       "policy_url": "http://jssa.asia/magazine.html#toukoukitei",
       "cdjournal": null,
-      "updated_at": "2013/03/22",
+      "updated_at": "2026/11/09",
       "sheet_updated_at": null
     },
     {
