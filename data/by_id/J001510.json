@@ -4,6 +4,10 @@
     {
       "title": "沿岸域学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Coastal Zone Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Coastal Zone Studies",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13496123"
+    },
+    {
+      "type": "print",
+      "issn": "13496123"
+    },
+    {
+      "type": "electronic",
+      "issn": "24369837"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/05",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

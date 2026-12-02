@@ -6,6 +6,10 @@
         {
           "title": "日本医療経済学会会報",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Society for the Political Economy of Health and Health Care",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13449176"
+        },
+        {
+          "type": "electronic",
+          "issn": "21897522"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.ihep.jp/journal-about/toukou/",
       "cdjournal": null,
-      "updated_at": "2021/02/24",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

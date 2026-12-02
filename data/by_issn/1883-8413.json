@@ -6,6 +6,10 @@
         {
           "title": "日本風工学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Wind Engineers, JAWE",
+          "language": "en"
         }
       ],
       "journal_title_alias": "JWE : Wind engineering, JAWE",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.jawe.jp/images/pdf/copyright.pdf",
       "cdjournal": null,
-      "updated_at": "2011/12/22",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "学校メンタルヘルス",
           "language": "ja"
+        },
+        {
+          "title": "Journal of School Mental Health",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13445944"
+        },
+        {
+          "type": "print",
+          "issn": "13445944"
+        },
+        {
+          "type": "electronic",
+          "issn": "24331937"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://plaza.umin.ac.jp/jasmh/html/toukoubosyuu.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

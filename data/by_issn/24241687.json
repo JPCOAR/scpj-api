@@ -1,11 +1,15 @@
 {
   "items": [
     {
-      "journal_id": "J001749",
+      "journal_id": "J001735",
       "titles": [
         {
-          "title": "繊維機械学会誌 : せんい",
+          "title": "日本燃焼学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Combustion Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -13,11 +17,11 @@
       "issns": [
         {
           "type": "print",
-          "issn": "03710580"
+          "issn": "13471864"
         },
         {
           "type": "electronic",
-          "issn": "18801986"
+          "issn": "24241687"
         }
       ],
       "listed_in_doaj": null,
@@ -26,12 +30,12 @@
       "non_embargo_oa": null,
       "applicability": null,
       "society": {
-        "id": "S001523",
-        "name": "日本繊維機械学会",
+        "id": "S001515",
+        "name": "日本燃焼学会",
         "name_en": null,
-        "url": null,
+        "url": "http://www.combustionsociety.jp/",
         "contact_url": null,
-        "meikan_url": "https://gakkai.scj.go.jp/organizations/G00228"
+        "meikan_url": "https://gakkai.scj.go.jp/organizations/G00412"
       },
       "publisher_policy": [
         {
@@ -101,9 +105,9 @@
           }
         }
       ],
-      "policy_url": "https://tmsj.or.jp/other.php",
+      "policy_url": "http://www.combustionsociety.jp/journal/information-j.pdf",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

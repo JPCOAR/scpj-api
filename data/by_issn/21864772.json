@@ -6,6 +6,10 @@
         {
           "title": "The Journal of space technology and science",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Space Technology and Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/02/12",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

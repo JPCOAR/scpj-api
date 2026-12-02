@@ -6,6 +6,10 @@
         {
           "title": "Plant Production Science",
           "language": "ja"
+        },
+        {
+          "title": "Plant Production Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "1343943X"
+        },
+        {
+          "type": "electronic",
+          "issn": "13491008"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.tandfonline.com/action/authorSubmission?journalCode=tpps20&page=instructions",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

@@ -4,6 +4,10 @@
     {
       "title": "低温生物工学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Cryobiology and Cryotechnology",
+      "language": "en"
     }
   ],
   "journal_title_alias": "(旧)凍結及び乾燥研究会会誌",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13407902"
+    },
+    {
+      "type": "electronic",
+      "issn": "24241555"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/08/15",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

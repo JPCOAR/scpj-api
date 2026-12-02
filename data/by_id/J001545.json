@@ -4,6 +4,10 @@
     {
       "title": "刑法雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Criminal Law",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "00220191"
+    },
+    {
+      "type": "electronic",
+      "issn": "24350419"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/02/17",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

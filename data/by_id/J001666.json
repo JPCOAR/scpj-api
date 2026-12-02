@@ -4,6 +4,10 @@
     {
       "title": "bioimages",
       "language": "ja"
+    },
+    {
+      "title": "bioimages",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": "https://j-bioimaging.org/copyright/",
   "cdjournal": null,
-  "updated_at": "2021/03/09",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

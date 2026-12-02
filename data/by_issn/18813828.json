@@ -6,6 +6,10 @@
         {
           "title": "日本労務学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Japan Journal of Human Resource Management",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.ibi-japan.co.jp/jshrm/magazine/instructions.html",
       "cdjournal": null,
-      "updated_at": "2021/02/08",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

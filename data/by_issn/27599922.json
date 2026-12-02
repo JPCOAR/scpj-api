@@ -1,11 +1,15 @@
 {
   "items": [
     {
-      "journal_id": "J001759",
+      "journal_id": "J001744",
       "titles": [
         {
-          "title": "日本音響学会誌",
+          "title": "空気清浄－コンタミネーションコントロール",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF JAPAN AIR CLEANING ASSOCIATION",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -13,7 +17,11 @@
       "issns": [
         {
           "type": "print",
-          "issn": "03694232"
+          "issn": "00235032"
+        },
+        {
+          "type": "electronic",
+          "issn": "27599922"
         }
       ],
       "listed_in_doaj": null,
@@ -22,12 +30,12 @@
       "non_embargo_oa": null,
       "applicability": null,
       "society": {
-        "id": "S001530",
-        "name": "日本音響学会",
+        "id": "S001521",
+        "name": "日本空気清浄協会",
         "name_en": null,
-        "url": "https://acoustics.jp/",
+        "url": "http://www.jaca-1963.or.jp/",
         "contact_url": null,
-        "meikan_url": "https://gakkai.scj.go.jp/organizations/G00136"
+        "meikan_url": "https://gakkai.scj.go.jp/organizations/G12075"
       },
       "publisher_policy": [
         {
@@ -97,9 +105,9 @@
           }
         }
       ],
-      "policy_url": "https://acoustics.jp/cms/wp_asj/wp-content/uploads/toukou-kitei.pdf",
+      "policy_url": "http://www.jaca-1963.or.jp/jigyo/toukou.pdf",
       "cdjournal": null,
-      "updated_at": "2020/10/20",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

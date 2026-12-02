@@ -4,8 +4,12 @@
       "journal_id": "J001439",
       "titles": [
         {
-          "title": "Journal of Socio-Informatics (JSI)",
+          "title": "Journal of Socio-Informatics",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Socio-Informatics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18829171"
+        },
+        {
+          "type": "electronic",
+          "issn": "24322156"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/05/20",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     },
     {

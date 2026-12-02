@@ -4,6 +4,10 @@
     {
       "title": "社会政策",
       "language": "ja"
+    },
+    {
+      "title": "Social Policy and Labor Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Social policy and labor studies",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "18831850"
+    },
+    {
+      "type": "electronic",
+      "issn": "24332984"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://jasps.org/journal_rules.html#03",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

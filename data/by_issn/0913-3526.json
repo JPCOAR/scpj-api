@@ -6,6 +6,10 @@
         {
           "title": "日本雪工学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Snow Engineering of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.snoweng.org/?page_id=83",
       "cdjournal": null,
-      "updated_at": "2010/12/06",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

@@ -4,6 +4,10 @@
     {
       "title": "年報行政研究",
       "language": "ja"
+    },
+    {
+      "title": "The Annals of the Japanese Society for Public Administration",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "05481570"
+    },
+    {
+      "type": "electronic",
+      "issn": "21870381"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/12/28",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

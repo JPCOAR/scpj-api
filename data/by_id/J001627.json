@@ -4,6 +4,10 @@
     {
       "title": "計量生物学",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Biometrics",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Japanese Journal of Biometrics",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/03",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

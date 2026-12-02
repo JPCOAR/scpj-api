@@ -4,6 +4,10 @@
     {
       "title": "日本経営倫理学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japan Society for Business Ethics Study",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Japan Society for Business Ethics",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/02/15",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

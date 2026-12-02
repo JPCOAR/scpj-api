@@ -6,6 +6,10 @@
         {
           "title": "Journal of Computer Chemistry, Japan",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Computer Chemistry, Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": "JCCJ",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13471767"
+        },
+        {
+          "type": "electronic",
+          "issn": "13473824"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/04/08",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

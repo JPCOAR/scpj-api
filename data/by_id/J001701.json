@@ -4,6 +4,10 @@
     {
       "title": "感性工学",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japan Society of Kansei Engineering",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Japan Society of Kansei Engineering",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "18828930"
+    },
+    {
+      "type": "electronic",
+      "issn": "24354481"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://www.jske.org/publication/copyright",
   "cdjournal": null,
-  "updated_at": "2018/04/05",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

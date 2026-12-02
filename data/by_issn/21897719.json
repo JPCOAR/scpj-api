@@ -4,8 +4,12 @@
       "journal_id": "J001562",
       "titles": [
         {
-          "title": "季刊　経済理論",
+          "title": "季刊経済理論",
           "language": "ja"
+        },
+        {
+          "title": "Political Economy Quarterly",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Political Economy Quarterly",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jspe.gr.jp/%E5%AD%A6%E4%BC%9A%E6%A9%9F%E9%96%A2%E8%AA%8C",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

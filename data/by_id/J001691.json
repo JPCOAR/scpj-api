@@ -4,6 +4,10 @@
     {
       "title": "教育システム情報学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Transactions of Japanese Society for Information and Systems in Education",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Transactions of Japanese Society for Information and Systems in Education",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.jsise.org/society/committee/editors/JSiSE-Paper-Guidelines.pdf",
   "cdjournal": null,
-  "updated_at": "2026/04/06",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

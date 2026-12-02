@@ -6,6 +6,10 @@
         {
           "title": "火山",
           "language": "ja"
+        },
+        {
+          "title": "BULLETIN OF THE VOLCANOLOGICAL SOCIETY OF JAPAN",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "04534360"
+        },
+        {
+          "type": "electronic",
+          "issn": "21897182"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.kazan-g.sakura.ne.jp/J/doc/toukou.html#cyosaku",
       "cdjournal": null,
-      "updated_at": "2017/10/25",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

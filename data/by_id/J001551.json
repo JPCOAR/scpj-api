@@ -4,6 +4,10 @@
     {
       "title": "アジア研究",
       "language": "ja"
+    },
+    {
+      "title": "Asian Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": "AZIYA KENKYU (Asian Studies)",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.jaas.or.jp/journal",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

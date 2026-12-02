@@ -4,6 +4,10 @@
     {
       "title": "炭素",
       "language": "ja"
+    },
+    {
+      "title": "TANSO",
+      "language": "en"
     }
   ],
   "journal_title_alias": "TANSO",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.tanso.org/publication/about/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

@@ -4,6 +4,10 @@
     {
       "title": "日本語教育",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japanese Language Teaching",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Japanese Language Education",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.nkg.or.jp/wp/wp-content/uploads/2018/02/gakkaishi_chosakuken.pdf",
   "cdjournal": null,
-  "updated_at": "2026/04/22",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

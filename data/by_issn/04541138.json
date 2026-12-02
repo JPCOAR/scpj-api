@@ -6,6 +6,10 @@
         {
           "title": "高分子",
           "language": "ja"
+        },
+        {
+          "title": "POLYMERS",
+          "language": "en"
         }
       ],
       "journal_title_alias": "KOBUNSHI",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "04541138"
+        },
+        {
+          "type": "electronic",
+          "issn": "21859825"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://main.spsj.or.jp/c1/chosakuken.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/09",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

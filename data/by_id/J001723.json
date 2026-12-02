@@ -4,6 +4,10 @@
     {
       "title": "日本火災学会論文集",
       "language": "ja"
+    },
+    {
+      "title": "Bulletin of Japan Association for Fire Science and Engineering",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Bulletin Of Japan Association For Science And Engineering",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/01/29",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

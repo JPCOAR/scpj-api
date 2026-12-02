@@ -6,6 +6,10 @@
         {
           "title": "地域安全学会論文集",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Social Safety Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": "(旧)地域安全学会論文報告集",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13452088"
+        },
+        {
+          "type": "electronic",
+          "issn": "21879842"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/22",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

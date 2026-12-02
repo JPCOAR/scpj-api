@@ -4,6 +4,10 @@
     {
       "title": "化学とマイクロ・ナノシステム",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Chemistry and Micro-Nano Systems",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "1881364X"
+    },
+    {
+      "type": "print",
+      "issn": "1881364X"
+    },
+    {
+      "type": "electronic",
+      "issn": "27603431"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://cheminas.chips.jp/about/regulation/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

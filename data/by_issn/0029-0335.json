@@ -6,6 +6,10 @@
         {
           "title": "日本の科学者",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Scientists",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Japanese Scientists",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "00290335"
+        },
+        {
+          "type": "electronic",
+          "issn": "2758853X"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.jsa.gr.jp/04pub/index.html#nihonnokagakusya",
       "cdjournal": null,
-      "updated_at": "2021/02/26",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

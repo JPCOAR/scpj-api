@@ -6,6 +6,10 @@
         {
           "title": "顕微鏡",
           "language": "ja"
+        },
+        {
+          "title": "KENBIKYO",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13490958"
+        },
+        {
+          "type": "electronic",
+          "issn": "24342386"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://microscopy.or.jp/kenbikyo/",
       "cdjournal": null,
-      "updated_at": "2021/10/22",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

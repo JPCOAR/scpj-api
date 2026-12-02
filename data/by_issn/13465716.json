@@ -4,8 +4,12 @@
       "journal_id": "J001411",
       "titles": [
         {
-          "title": "LD研究 : 研究と実践",
+          "title": "LD研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Learning Disabilities",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13465716"
+        },
+        {
+          "type": "print",
+          "issn": "13465716"
+        },
+        {
+          "type": "electronic",
+          "issn": "24344907"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://www.jald.or.jp/ld-report/submission/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

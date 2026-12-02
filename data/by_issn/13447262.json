@@ -6,6 +6,10 @@
         {
           "title": "ヒューマンインタフェース学会論文誌",
           "language": "ja"
+        },
+        {
+          "title": "The Transactions of Human Interface Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13447262"
+        },
+        {
+          "type": "electronic",
+          "issn": "21868271"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://jp.his.gr.jp/journals/paper-submission/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

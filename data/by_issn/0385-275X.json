@@ -4,8 +4,12 @@
       "journal_id": "J001740",
       "titles": [
         {
-          "title": "空気調和・衛生工学会論文集",
+          "title": "空気調和・衛生工学会 論文集",
           "language": "ja"
+        },
+        {
+          "title": "Transactions of the Society of Heating,Air-conditioning and Sanitary Engineers of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "0385275X"
+        },
+        {
+          "type": "electronic",
+          "issn": "24240486"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.shasej.org/gaiyou/teikan/3-2%20chosakuken.pdf",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "Journal of INSECT BIOTECHNOLOGY and SERICOLOGY",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Insect Biotechnology and Sericology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://jsss.or.jp/modules/pico3/index.php?content_id=7",
       "cdjournal": null,
-      "updated_at": "2021/01/12",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

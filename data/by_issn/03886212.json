@@ -6,6 +6,10 @@
         {
           "title": "植物地理・分類研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Phytogeography and Taxonomy",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The Journal of Phytogeography and Taxonomy",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03886212"
+        },
+        {
+          "type": "electronic",
+          "issn": "24330469"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://e-jsps.com/publications/instructionstoauthorsbunrui/",
       "cdjournal": null,
-      "updated_at": "2010/10/12",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

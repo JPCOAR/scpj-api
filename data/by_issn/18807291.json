@@ -6,6 +6,10 @@
         {
           "title": "Journal of Applied Glycoscience",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Applied Glycoscience",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jsag.jp/bag_jtop/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

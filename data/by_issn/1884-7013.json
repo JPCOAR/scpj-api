@@ -6,6 +6,10 @@
         {
           "title": "島嶼研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Island Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The Journal of island studies",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://islandstudies.jp/category/instructionsforauthor/",
       "cdjournal": null,
-      "updated_at": "2021/02/15",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

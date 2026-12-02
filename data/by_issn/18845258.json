@@ -6,6 +6,10 @@
         {
           "title": "日本感性工学会論文誌",
           "language": "ja"
+        },
+        {
+          "title": "Transactions of Japan Society of Kansei Engineering",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Transactions of Japan Society of Kansei Engineering",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jske.org/publication/copyright",
       "cdjournal": null,
-      "updated_at": "2018/04/05",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

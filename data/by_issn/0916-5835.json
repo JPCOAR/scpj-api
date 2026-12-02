@@ -6,6 +6,10 @@
         {
           "title": "海洋音響学会誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of the Marine Acoustics Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.masj.jp/journal/posting/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

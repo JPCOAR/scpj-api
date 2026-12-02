@@ -2,8 +2,12 @@
   "journal_id": "J001664",
   "titles": [
     {
-      "title": "TROPICS/熱帯研究",
+      "title": "Tropics",
       "language": "ja"
+    },
+    {
+      "title": "Tropics",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.jaste.website/tropics",
   "cdjournal": null,
-  "updated_at": "2018/12/20",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

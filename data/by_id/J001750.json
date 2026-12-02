@@ -2,8 +2,12 @@
   "journal_id": "J001750",
   "titles": [
     {
-      "title": "Journal of Textile Engineering (JTE)",
+      "title": "Journal of Textile Engineering",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Textile Engineering",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://tmsj.or.jp/other.php",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

@@ -4,6 +4,10 @@
     {
       "title": "日本線虫学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Nematological Research (Japanese Journal of Nematology)",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Nematological Research",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/12/06",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

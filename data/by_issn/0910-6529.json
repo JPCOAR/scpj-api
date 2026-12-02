@@ -6,6 +6,10 @@
         {
           "title": "行動療法研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Behavior Therapy",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09106529"
+        },
+        {
+          "type": "electronic",
+          "issn": "24242594"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.jabct.org/journal/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

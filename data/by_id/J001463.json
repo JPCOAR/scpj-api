@@ -4,6 +4,10 @@
     {
       "title": "日本保健福祉学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Human Sciences of Health-Social Services",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Japanese Journal of Human Sciences of Health-Social Services",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://jshss.jp/journal/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

@@ -4,6 +4,10 @@
     {
       "title": "日本在宅ケア学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japan Academy of Home Care",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Japan Academy of Home Care",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13469649"
+    },
+    {
+      "type": "print",
+      "issn": "13469649"
+    },
+    {
+      "type": "electronic",
+      "issn": "27589404"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://jahhc.com/bulletin_page/bulletin_permission",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

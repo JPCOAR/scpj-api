@@ -4,6 +4,10 @@
     {
       "title": "日本庭園学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Nippon Teien Gakkaishi",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.jgarden1992.jp/wp-content/uploads/2024/08/%E5%8E%9F%E7%A8%BF%E6%8E%B2%E8%BC%89%E8%A6%8F%E5%AE%9A-2.pdf",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

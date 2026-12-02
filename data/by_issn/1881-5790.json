@@ -6,6 +6,10 @@
         {
           "title": "混相流",
           "language": "ja"
+        },
+        {
+          "title": "JAPANESE JOURNAL OF MULTIPHASE FLOW",
+          "language": "en"
         }
       ],
       "journal_title_alias": "JAPANESE JOURNAL OF MULTIPHASE FLOW",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/07/14",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

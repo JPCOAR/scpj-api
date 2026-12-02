@@ -6,6 +6,10 @@
         {
           "title": "プラズマ応用科学",
           "language": "ja"
+        },
+        {
+          "title": "Applied Plasma Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13403214"
+        },
+        {
+          "type": "electronic",
+          "issn": "24351555"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

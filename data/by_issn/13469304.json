@@ -6,6 +6,10 @@
         {
           "title": "臨床動作学研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Clinical Dohsalogy",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13469304"
+        },
+        {
+          "type": "print",
+          "issn": "13469304"
+        },
+        {
+          "type": "electronic",
+          "issn": "27589099"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/04/14",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

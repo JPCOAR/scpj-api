@@ -4,6 +4,10 @@
     {
       "title": "塑性と加工",
       "language": "ja"
+    },
+    {
+      "title": "Journal of the Japan Society for Technology of Plasticity",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of the Japan Society for Technology of Plasticity",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.jstp.jp/r/updata/1-1.toukoukitei_j-240510.pdf",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

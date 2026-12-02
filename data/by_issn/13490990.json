@@ -6,6 +6,10 @@
         {
           "title": "日本作物学会紀事",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Crop Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://cropscience.jp/journals/jsc/submission/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

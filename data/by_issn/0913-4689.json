@@ -6,6 +6,10 @@
         {
           "title": "光化学",
           "language": "ja"
+        },
+        {
+          "title": "Kokagaku",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Photochemistry",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "09134689"
+        },
+        {
+          "type": "print",
+          "issn": "09134689"
+        },
+        {
+          "type": "electronic",
+          "issn": "27590836"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://photochemistry.jp/journal/index.html",
       "cdjournal": null,
-      "updated_at": "2021/02/22",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

@@ -1,0 +1,118 @@
+{
+  "items": [
+    {
+      "journal_id": "J001644",
+      "titles": [
+        {
+          "title": "Solvent Extraction Research and Development, Japan",
+          "language": "ja"
+        },
+        {
+          "title": "Solvent Extraction Research and Development, Japan",
+          "language": "en"
+        }
+      ],
+      "journal_title_alias": null,
+      "journal_url": "https://www.jstage.jst.go.jp/browse/serdj",
+      "issns": [
+        {
+          "type": "linking",
+          "issn": "13417215"
+        },
+        {
+          "type": "print",
+          "issn": "13417215"
+        },
+        {
+          "type": "electronic",
+          "issn": "21884765"
+        }
+      ],
+      "listed_in_doaj": null,
+      "oa_type": "フルOAモデル",
+      "oa_type_notes": null,
+      "non_embargo_oa": "出版後即時OA可",
+      "applicability": "OK",
+      "society": {
+        "id": "S001431",
+        "name": "日本溶媒抽出学会",
+        "name_en": null,
+        "url": "http://www.solventextraction.gr.jp/jp/00home.html",
+        "contact_url": null,
+        "meikan_url": "https://gakkai.scj.go.jp/organizations/G00995"
+      },
+      "publisher_policy": [
+        {
+          "article_version": "published",
+          "copyright_owner": "学会/出版社",
+          "licence": "CC BY",
+          "archivability": "OK",
+          "location": {
+            "ir": "OK",
+            "author": "OK",
+            "funder": "OK",
+            "non_commercial": "OK",
+            "others": "掲載場所制限なし"
+          },
+          "embargo": {
+            "general_months": "0",
+            "funded_months": null
+          },
+          "terms": {
+            "copyright": "不要",
+            "by": "不要",
+            "link": "不要",
+            "notes": null
+          }
+        },
+        {
+          "article_version": "accepted",
+          "copyright_owner": "学会/出版社",
+          "licence": "CC BY",
+          "archivability": "不可",
+          "location": {
+            "ir": null,
+            "author": null,
+            "funder": null,
+            "non_commercial": null,
+            "others": null
+          },
+          "embargo": {
+            "general_months": null,
+            "funded_months": null
+          },
+          "terms": {
+            "copyright": null,
+            "by": null,
+            "link": null,
+            "notes": null
+          }
+        },
+        {
+          "article_version": "submitted",
+          "copyright_owner": null,
+          "licence": null,
+          "archivability": "不可",
+          "location": {
+            "ir": null,
+            "author": null,
+            "funder": null,
+            "non_commercial": null,
+            "others": null
+          },
+          "embargo": null,
+          "terms": {
+            "copyright": null,
+            "by": null,
+            "link": null,
+            "notes": null
+          }
+        }
+      ],
+      "policy_url": "http://www.solventextraction.gr.jp/serdj/aurhorsguide.html",
+      "cdjournal": null,
+      "updated_at": "2026/12/01",
+      "sheet_updated_at": null
+    }
+  ]
+}

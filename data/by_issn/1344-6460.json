@@ -6,6 +6,10 @@
         {
           "title": "日本航空宇宙学会論文集",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF THE JAPAN SOCIETY FOR AERONAUTICAL AND SPACE SCIENCES",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/11/02",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

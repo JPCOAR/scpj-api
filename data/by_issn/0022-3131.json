@@ -6,6 +6,10 @@
         {
           "title": "Journal of Nuclear Science and Technology",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Nuclear Science and Technology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "00223131"
+        },
+        {
+          "type": "electronic",
+          "issn": "18811248"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.aesj.net/publish/tensai",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

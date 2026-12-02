@@ -6,6 +6,10 @@
         {
           "title": "Viva Origino",
           "language": "ja"
+        },
+        {
+          "title": "Viva Origino",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09104003"
+        },
+        {
+          "type": "electronic",
+          "issn": "13466933"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.origin-life.gr.jp/2_VivaOrigino_rule.html",
       "cdjournal": null,
-      "updated_at": "2021/02/24",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

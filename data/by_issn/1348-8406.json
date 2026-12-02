@@ -6,6 +6,10 @@
         {
           "title": "パーソナリティ研究",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Personality",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The Japanese journal of personality",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jspp.gr.jp/doc/pub_jjp.html",
       "cdjournal": null,
-      "updated_at": "2021/03/03",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

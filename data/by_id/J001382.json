@@ -2,8 +2,12 @@
   "journal_id": "J001382",
   "titles": [
     {
-      "title": "International Journal of Sport & Health Science",
+      "title": "International Journal of Sport and Health Science",
       "language": "ja"
+    },
+    {
+      "title": "International Journal of Sport and Health Science",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13481509"
+    },
+    {
+      "type": "electronic",
+      "issn": "18804012"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://taiiku-gakkai.or.jp/kikanshi",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

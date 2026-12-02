@@ -6,6 +6,10 @@
         {
           "title": "保健医療社会学論集",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Health and Medical Sociology",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Health and Medical Sociology",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13430203"
+        },
+        {
+          "type": "electronic",
+          "issn": "21898642"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://square.umin.ac.jp/medsocio/journal.html",
       "cdjournal": null,
-      "updated_at": "2021/04/21",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

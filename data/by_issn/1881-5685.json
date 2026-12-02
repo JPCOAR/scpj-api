@@ -6,6 +6,10 @@
         {
           "title": "高分子論文集",
           "language": "ja"
+        },
+        {
+          "title": "KOBUNSHI RONBUNSHU",
+          "language": "en"
         }
       ],
       "journal_title_alias": "KOBUNSHI RONBUNSHU",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://main.spsj.or.jp/c1/chosakuken.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/09",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

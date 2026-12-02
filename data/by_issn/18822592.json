@@ -4,8 +4,12 @@
       "journal_id": "J001733",
       "titles": [
         {
-          "title": "Thermal Science and Engineering",
+          "title": "日本伝熱学会論文集",
           "language": "ja"
+        },
+        {
+          "title": "Thermal Science and Engineering",
+          "language": "en"
         }
       ],
       "journal_title_alias": "日本伝熱学会論文集",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

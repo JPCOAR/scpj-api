@@ -13,7 +13,7 @@
         }
       ],
       "journal_title_alias": null,
-      "journal_url": null,
+      "journal_url": "https://www.jstage.jst.go.jp/browse/yukigoseikyokaishi/-char/ja",
       "issns": [
         {
           "type": "print",
@@ -25,10 +25,10 @@
         }
       ],
       "listed_in_doaj": null,
-      "oa_type": null,
+      "oa_type": "購読モデル",
       "oa_type_notes": null,
-      "non_embargo_oa": null,
-      "applicability": null,
+      "non_embargo_oa": "出版後即時OA可",
+      "applicability": "OK",
       "society": {
         "id": "S000865",
         "name": "有機合成化学協会",
@@ -40,9 +40,9 @@
       "publisher_policy": [
         {
           "article_version": "published",
-          "copyright_owner": null,
+          "copyright_owner": "学会/出版社",
           "licence": null,
-          "archivability": null,
+          "archivability": "不可",
           "location": {
             "ir": null,
             "author": null,
@@ -63,24 +63,24 @@
         },
         {
           "article_version": "accepted",
-          "copyright_owner": null,
+          "copyright_owner": "著者",
           "licence": null,
-          "archivability": null,
+          "archivability": "OK",
           "location": {
-            "ir": null,
-            "author": null,
-            "funder": null,
-            "non_commercial": null,
+            "ir": "OK",
+            "author": "OK",
+            "funder": "OK",
+            "non_commercial": "OK",
             "others": null
           },
           "embargo": {
-            "general_months": null,
+            "general_months": "0",
             "funded_months": null
           },
           "terms": {
-            "copyright": null,
-            "by": null,
-            "link": null,
+            "copyright": "不要",
+            "by": "必要",
+            "link": "不要",
             "notes": null
           }
         },
@@ -88,7 +88,7 @@
           "article_version": "submitted",
           "copyright_owner": null,
           "licence": null,
-          "archivability": null,
+          "archivability": "不可",
           "location": {
             "ir": null,
             "author": null,
@@ -107,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/27",
+      "updated_at": "2026/11/19",
       "sheet_updated_at": null
     }
   ]

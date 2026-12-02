@@ -4,8 +4,12 @@
       "journal_id": "J001560",
       "titles": [
         {
-          "title": "The Information Bulletin of the Union of National Economic Associations in Japan）",
+          "title": "日本経済学会連合　英文年報",
           "language": "ja"
+        },
+        {
+          "title": "Information Bulletin of The Union of National Economic Associations in Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": "英文年報",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "02898721"
+        },
+        {
+          "type": "electronic",
+          "issn": "24238430"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/22",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "武道学研究",
           "language": "ja"
+        },
+        {
+          "title": "Research Journal of Budo",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Research Journal of Budo",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.budo.ac/contribution.html",
       "cdjournal": null,
-      "updated_at": "2021/01/19",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

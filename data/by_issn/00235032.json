@@ -4,8 +4,12 @@
       "journal_id": "J001744",
       "titles": [
         {
-          "title": "空気清浄",
+          "title": "空気清浄－コンタミネーションコントロール",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF JAPAN AIR CLEANING ASSOCIATION",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "00235032"
+        },
+        {
+          "type": "electronic",
+          "issn": "27599922"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.jaca-1963.or.jp/jigyo/toukou.pdf",
       "cdjournal": null,
-      "updated_at": "2013/01/07",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

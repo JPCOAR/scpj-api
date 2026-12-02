@@ -20,6 +20,10 @@
     {
       "type": "print",
       "issn": "09155104"
+    },
+    {
+      "type": "electronic",
+      "issn": "18844553"
     }
   ],
   "listed_in_doaj": null,
@@ -105,6 +109,6 @@
   ],
   "policy_url": "https://www.jspspe.jp/ronnbun.html",
   "cdjournal": null,
-  "updated_at": "2025/12/04",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

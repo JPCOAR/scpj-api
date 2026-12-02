@@ -6,6 +6,10 @@
         {
           "title": "水産育種",
           "language": "ja"
+        },
+        {
+          "title": "FISH GENETICS AND BREEDING SCIENCE",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Fish Genetics and Breeding Science",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13437917"
+        },
+        {
+          "type": "print",
+          "issn": "13437917"
+        },
+        {
+          "type": "electronic",
+          "issn": "27595749"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/01",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

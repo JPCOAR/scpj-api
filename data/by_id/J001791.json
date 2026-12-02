@@ -2,8 +2,12 @@
   "journal_id": "J001791",
   "titles": [
     {
-      "title": "ATOMOΣ",
+      "title": "日本原子力学会誌ATOMOΣ",
       "language": "ja"
+    },
+    {
+      "title": "Journal of the Atomic Energy Society of Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "18822606"
+    },
+    {
+      "type": "electronic",
+      "issn": "24337285"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://www.aesj.net/publish/tensai",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

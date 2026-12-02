@@ -6,6 +6,10 @@
         {
           "title": "物理教育",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Physics Education Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of the Physics Education Society of Japan",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://pesj.jp/publication#gakkaishi",
       "cdjournal": null,
-      "updated_at": "2021/01/27",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

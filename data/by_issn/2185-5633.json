@@ -4,8 +4,12 @@
       "journal_id": "J001684",
       "titles": [
         {
-          "title": "GIS理論と応用",
+          "title": "GIS-理論と応用",
           "language": "ja"
+        },
+        {
+          "title": "Theory and Applications of GIS",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.gisa-japan.org/publications/guideline.html",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

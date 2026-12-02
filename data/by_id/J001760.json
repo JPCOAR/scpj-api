@@ -2,8 +2,12 @@
   "journal_id": "J001760",
   "titles": [
     {
-      "title": "Acoustical Science and Technology (AST)",
+      "title": "Acoustical Science and Technology",
       "language": "ja"
+    },
+    {
+      "title": "Acoustical Science and Technology",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of the Acoustical Society of Japan",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://acoustics.jp/cms/wp_asj/wp-content/uploads/toukou-kitei.pdf",
   "cdjournal": null,
-  "updated_at": "2020/10/20",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

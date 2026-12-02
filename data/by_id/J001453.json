@@ -4,6 +4,10 @@
     {
       "title": "ボランティア学研究",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Volunteer Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13459511"
+    },
+    {
+      "type": "electronic",
+      "issn": "24341851"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://www.isvs.jp/journal",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

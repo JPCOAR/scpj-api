@@ -4,8 +4,12 @@
       "journal_id": "J001621",
       "titles": [
         {
-          "title": "管理会計学",
+          "title": "管理会計学 : ⽇本管理会計学会誌 : 経営管理のための総合雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Management Accounting, Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09187863"
+        },
+        {
+          "type": "electronic",
+          "issn": "24340529"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/10/30",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

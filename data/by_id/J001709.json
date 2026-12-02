@@ -2,8 +2,12 @@
   "journal_id": "J001709",
   "titles": [
     {
-      "title": "EICA",
+      "title": "環境システム計測制御学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of EICA",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13423983"
+    },
+    {
+      "type": "print",
+      "issn": "13423983"
+    },
+    {
+      "type": "electronic",
+      "issn": "27597032"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://eica.jp/eica/rule.php#toukou-kitei",
   "cdjournal": null,
-  "updated_at": "2020/12/17",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

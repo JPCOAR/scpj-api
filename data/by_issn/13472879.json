@@ -4,8 +4,12 @@
       "journal_id": "J001793",
       "titles": [
         {
-          "title": "日本原子力学会 和文論文誌",
+          "title": "日本原子力学会和文論文誌",
           "language": "ja"
+        },
+        {
+          "title": "Transactions of the Atomic Energy Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Transactions of the Atomic Energy Society of Japan",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13472879"
+        },
+        {
+          "type": "electronic",
+          "issn": "21862931"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.aesj.net/publish/post/submission_guideline",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

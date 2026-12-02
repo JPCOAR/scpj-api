@@ -6,6 +6,10 @@
         {
           "title": "国際経済",
           "language": "ja"
+        },
+        {
+          "title": "KOKUSAI KEIZAI",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jsie.jp/journal/ronbun-info/",
       "cdjournal": null,
-      "updated_at": "2021/03/09",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

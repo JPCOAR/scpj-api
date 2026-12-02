@@ -6,6 +6,10 @@
         {
           "title": "マーケティング・サイエンス",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Marketing Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.jims.gr.jp/%e5%ad%a6%e4%bc%9a%e8%aa%8c/",
       "cdjournal": null,
-      "updated_at": "2021/02/12",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

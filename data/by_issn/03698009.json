@@ -6,6 +6,10 @@
         {
           "title": "応用物理",
           "language": "ja"
+        },
+        {
+          "title": "Oyo Buturi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03698009"
+        },
+        {
+          "type": "electronic",
+          "issn": "21882290"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.jsap.or.jp/about_jsap/copyrightpolicy-jsapmeeting",
       "cdjournal": null,
-      "updated_at": "2025/12/04",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

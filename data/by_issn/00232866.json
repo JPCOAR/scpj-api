@@ -6,6 +6,10 @@
         {
           "title": "国際法外交雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of International Law and Diplomacy",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The Journal of international law and diplomacy",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "00232866"
+        },
+        {
+          "type": "electronic",
+          "issn": "27591514"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://jsil.jp/provisions",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

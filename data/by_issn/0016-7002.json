@@ -6,6 +6,10 @@
         {
           "title": "GEOCHEMICAL JOURNAL",
           "language": "ja"
+        },
+        {
+          "title": "GEOCHEMICAL JOURNAL",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "00167002"
+        },
+        {
+          "type": "electronic",
+          "issn": "18805973"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.geochem.jp/journal_ej/index.html",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

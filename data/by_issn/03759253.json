@@ -6,6 +6,10 @@
         {
           "title": "化学工学",
           "language": "ja"
+        },
+        {
+          "title": "Chemical engineering",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Chemical engineering of Japan",
@@ -99,7 +103,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/12/07",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

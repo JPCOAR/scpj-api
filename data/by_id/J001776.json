@@ -4,6 +4,10 @@
     {
       "title": "銅と銅合金",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japan Institute of Copper",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13477234"
+    },
+    {
+      "type": "print",
+      "issn": "13477234"
+    },
+    {
+      "type": "electronic",
+      "issn": "2435872X"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://www.copper-brass.gr.jp/society/8437",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

@@ -4,6 +4,10 @@
     {
       "title": "Solvent Extraction Research and Development, Japan",
       "language": "ja"
+    },
+    {
+      "title": "Solvent Extraction Research and Development, Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -16,6 +20,10 @@
     {
       "type": "print",
       "issn": "13417215"
+    },
+    {
+      "type": "electronic",
+      "issn": "21884765"
     }
   ],
   "listed_in_doaj": null,
@@ -101,6 +109,6 @@
   ],
   "policy_url": "http://www.solventextraction.gr.jp/serdj/aurhorsguide.html",
   "cdjournal": null,
-  "updated_at": "2026/04/15",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

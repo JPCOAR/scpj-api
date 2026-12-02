@@ -2,8 +2,12 @@
   "journal_id": "J001759",
   "titles": [
     {
-      "title": "日本音響学会誌",
+      "title": "Acoustical Science and Technology",
       "language": "ja"
+    },
+    {
+      "title": "Acoustical Science and Technology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -11,7 +15,11 @@
   "issns": [
     {
       "type": "print",
-      "issn": "03694232"
+      "issn": "13463969"
+    },
+    {
+      "type": "electronic",
+      "issn": "13475177"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://acoustics.jp/cms/wp_asj/wp-content/uploads/toukou-kitei.pdf",
   "cdjournal": null,
-  "updated_at": "2020/10/20",
+  "updated_at": "2026/12/01",
   "sheet_updated_at": null
 }

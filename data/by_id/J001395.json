@@ -4,6 +4,10 @@
     {
       "title": "健康心理学研究",
       "language": "ja"
+    },
+    {
+      "title": "The Japanese Journal of Health Psychology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://kenkoshinri.jp/journal/journal1.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

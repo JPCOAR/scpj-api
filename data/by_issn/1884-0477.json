@@ -6,6 +6,10 @@
         {
           "title": "航空宇宙技術",
           "language": "ja"
+        },
+        {
+          "title": "AEROSPACE TECHNOLOGY JAPAN, THE JAPAN SOCIETY FOR AERONAUTICAL AND SPACE SCIENCES",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/11/02",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

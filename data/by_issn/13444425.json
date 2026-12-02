@@ -6,6 +6,10 @@
         {
           "title": "日本画像学会誌",
           "language": "ja"
+        },
+        {
+          "title": "NIHON GAZO GAKKAISHI (Journal of the Imaging Society of Japan)",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.imaging-society-japan.org/ISJ_journal/e-submission.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

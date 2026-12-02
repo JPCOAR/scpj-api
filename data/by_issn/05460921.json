@@ -6,6 +6,10 @@
         {
           "title": "天気",
           "language": "ja"
+        },
+        {
+          "title": "Tenki",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "05460921"
+        },
+        {
+          "type": "electronic",
+          "issn": "24341185"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.metsoc.jp/teikan/MSJ_kitei_copyrightpolicy.pdf",
       "cdjournal": null,
-      "updated_at": "2014/12/08",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

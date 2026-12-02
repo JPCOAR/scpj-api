@@ -6,6 +6,10 @@
         {
           "title": "応用地域学研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Applied Regional Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Applied Regional Science",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/10",
+      "updated_at": "2026/11/30",
       "sheet_updated_at": null
     }
   ]

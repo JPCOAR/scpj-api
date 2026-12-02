@@ -4,8 +4,12 @@
       "journal_id": "J001803",
       "titles": [
         {
-          "title": "Japanese Journal of Systematic Entomology",
+          "title": "日本昆虫分類学会会報",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of systematic Entomology",
+          "language": "en"
         }
       ],
       "journal_title_alias": "日本昆虫分類学会誌",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13411160"
+        },
+        {
+          "type": "electronic",
+          "issn": "27599884"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://sites.google.com/site/jjsystent/instruction",
       "cdjournal": null,
-      "updated_at": "2021/02/26",
+      "updated_at": "2026/12/01",
       "sheet_updated_at": null
     }
   ]

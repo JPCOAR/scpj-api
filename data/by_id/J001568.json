@@ -4,6 +4,10 @@
     {
       "title": "環境経済・政策研究",
       "language": "ja"
+    },
+    {
+      "title": "Review of Environmental Economics and Policy Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Review of environmental economics and policy studies",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "18823742"
+    },
+    {
+      "type": "electronic",
+      "issn": "21882495"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.springer.com/economics/environmental/journal/10018",
   "cdjournal": null,
-  "updated_at": "2011/12/22",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }

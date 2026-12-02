@@ -4,6 +4,10 @@
     {
       "title": "体育学研究",
       "language": "ja"
+    },
+    {
+      "title": "Taiikugaku kenkyu (Japan Journal of Physical Education, Health and Sport Sciences)",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "04846710"
+    },
+    {
+      "type": "electronic",
+      "issn": "18817718"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://taiiku-gakkai.or.jp/kikanshi",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/11/30",
   "sheet_updated_at": null
 }
