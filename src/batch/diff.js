@@ -56,7 +56,10 @@ function processJournalRow({ headers, row, colIndex, rowNumber, sheetName, sourc
 
     const resolved = resolveFieldPath(sourceObj, sourcePath);
     const transformed = applyTransform(resolved, transform);
-    if (transformed == null) continue;
+    // J-STAGE 側に値がない（null / 空文字）場合は比較しない。
+    // 空文字を比較すると「SCPJ の値を空で上書きする」差分や、
+    // 中身のない補完行がレビューシートに追記されてしまう。
+    if (transformed == null || String(transformed).trim() === '') continue;
 
     const scpjColIdx = colIndex[scpjColumn];
     if (scpjColIdx == null) continue;
