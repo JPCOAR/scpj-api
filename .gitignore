@@ -8,3 +8,10 @@ scpj-api-*.json
 # clasp（GAS レビューアプリ）
 gas/.clasp.json
 .clasprc.json
+
+# 内部向けファイル（非公開リポジトリで管理）
+gas/
+docs/*.md
+CLAUDE.md
+.claude/
+diary/
