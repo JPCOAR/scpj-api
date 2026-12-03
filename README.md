@@ -172,4 +172,4 @@ curl https://jpcoar.github.io/scpj-api/data/all.json
 
 ## 運用・開発者向け情報
 
-内部向けのセットアップ手順・運用ガイドは [docs/OPERATIONS.md](docs/OPERATIONS.md) を参照してください。
+内部向けのセットアップ手順・運用ガイドは、関係者向けの非公開リポジトリで管理しています。
