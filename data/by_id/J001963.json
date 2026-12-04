@@ -4,6 +4,10 @@
     {
       "title": "Otology Japan",
       "language": "ja"
+    },
+    {
+      "title": "Otology Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09172025"
+    },
+    {
+      "type": "electronic",
+      "issn": "18841457"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.otology.gr.jp/journal/regulation.html",
   "cdjournal": null,
-  "updated_at": "2021/03/08",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

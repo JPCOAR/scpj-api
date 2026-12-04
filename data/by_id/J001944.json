@@ -4,6 +4,10 @@
     {
       "title": "日本がん看護学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japanese Society of Cancer Nursing",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09146423"
+    },
+    {
+      "type": "electronic",
+      "issn": "21897565"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/03/07",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

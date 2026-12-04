@@ -6,6 +6,10 @@
         {
           "title": "水産海洋研究",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin of the Japanese Society of Fisheries Oceanography",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "09161562"
+        },
+        {
+          "type": "print",
+          "issn": "09161562"
+        },
+        {
+          "type": "electronic",
+          "issn": "24352888"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "http://www.jsfo.jp/doc/journal_toukoukitei.pdf",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

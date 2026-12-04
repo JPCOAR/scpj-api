@@ -6,6 +6,10 @@
         {
           "title": "Internal Medicine",
           "language": "ja"
+        },
+        {
+          "title": "Internal Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://internmed.jp/",
       "cdjournal": null,
-      "updated_at": "2018/12/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

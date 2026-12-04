@@ -4,6 +4,10 @@
     {
       "title": "Journal of Toxicologic Pathology",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Toxicologic Pathology",
+      "language": "en"
     }
   ],
   "journal_title_alias": "JTP",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.japantoxpath.org/ja/publication/jtp/submission/",
   "cdjournal": null,
-  "updated_at": "2011/06/14",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

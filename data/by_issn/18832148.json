@@ -6,6 +6,10 @@
         {
           "title": "Journal of Arrhythmia",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Arrhythmia",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://onlinelibrary.wiley.com/page/journal/18832148/homepage/ForAuthors.html",
       "cdjournal": null,
-      "updated_at": "2021/03/04",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

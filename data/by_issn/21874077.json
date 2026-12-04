@@ -6,6 +6,10 @@
         {
           "title": "臨床化学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Clinical Chemistry",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Clinical Chemistry",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jscc-jp.gr.jp/?page_id=6407",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

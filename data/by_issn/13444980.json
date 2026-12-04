@@ -6,6 +6,10 @@
         {
           "title": "静脈経腸栄養",
           "language": "ja"
+        },
+        {
+          "title": "Jomyaku Keicho Eiyo",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2015/07/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

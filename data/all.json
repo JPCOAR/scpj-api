@@ -151127,8 +151127,12 @@
       "journal_id": "J001414",
       "titles": [
         {
-          "title": "インターカルチュラル：日本国際文化学会年報",
+          "title": "インターカルチュラル",
           "language": "ja"
+        },
+        {
+          "title": "Intercultural",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -151137,6 +151141,14 @@
         {
           "type": "linking",
           "issn": "13485385"
+        },
+        {
+          "type": "print",
+          "issn": "13485385"
+        },
+        {
+          "type": "electronic",
+          "issn": "27584348"
         }
       ],
       "listed_in_doaj": null,
@@ -151222,7 +151234,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -164036,6 +164048,10 @@
         {
           "title": "アメリカ法",
           "language": "ja"
+        },
+        {
+          "title": "AMERIKAHŌ",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -164044,6 +164060,14 @@
         {
           "type": "linking",
           "issn": "05699215"
+        },
+        {
+          "type": "print",
+          "issn": "05699215"
+        },
+        {
+          "type": "electronic",
+          "issn": "27589277"
         }
       ],
       "listed_in_doaj": null,
@@ -164129,7 +164153,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -169112,8 +169136,12 @@
       "journal_id": "J001587",
       "titles": [
         {
-          "title": "文化経済学会論文集",
+          "title": "文化経済学会〈日本〉論文集",
           "language": "ja"
+        },
+        {
+          "title": "Bunkakeizaigakkai-Nihon Ronbunshu",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -169122,6 +169150,10 @@
         {
           "type": "print",
           "issn": "09194738"
+        },
+        {
+          "type": "electronic",
+          "issn": "18842194"
         }
       ],
       "listed_in_doaj": null,
@@ -169207,7 +169239,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -179003,6 +179035,10 @@
         {
           "title": "Earth, Planets and Space",
           "language": "ja"
+        },
+        {
+          "title": "Earth, Planets and Space",
+          "language": "en"
         }
       ],
       "journal_title_alias": "（旧）Journal of geomagnetism and geoelectricity　及び　Journal of Physics of the Earth",
@@ -179011,6 +179047,10 @@
         {
           "type": "print",
           "issn": "13438832"
+        },
+        {
+          "type": "electronic",
+          "issn": "18805981"
         }
       ],
       "listed_in_doaj": null,
@@ -179096,7 +179136,7 @@
       ],
       "policy_url": "https://earth-planets-space.springeropen.com/submission-guidelines/copyright",
       "cdjournal": null,
-      "updated_at": "2017/10/23",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -192952,9 +192992,9 @@
       "applicability": null,
       "society": {
         "id": "S001574",
-        "name": "野生生物保護学会",
-        "name_en": null,
-        "url": null,
+        "name": "「野生生物と社会」学会",
+        "name_en": "Association of Wildlife and Human Society",
+        "url": "https://www.wildlife-humansociety.org/",
         "contact_url": null,
         "meikan_url": "https://gakkai.scj.go.jp/organizations/G01488"
       },
@@ -193028,15 +193068,19 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/12/01",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001812",
       "titles": [
         {
-          "title": "Biosphere Conservation",
+          "title": "Biosphere conservation : for nature, wildlife, and humans",
           "language": "ja"
+        },
+        {
+          "title": "Biosphere conservation : for nature, wildlife, and humans",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -193045,6 +193089,10 @@
         {
           "type": "print",
           "issn": "13446797"
+        },
+        {
+          "type": "electronic",
+          "issn": "24331260"
         }
       ],
       "listed_in_doaj": null,
@@ -193054,9 +193102,9 @@
       "applicability": null,
       "society": {
         "id": "S001574",
-        "name": "野生生物保護学会",
-        "name_en": null,
-        "url": null,
+        "name": "「野生生物と社会」学会",
+        "name_en": "Association of Wildlife and Human Society",
+        "url": "https://www.wildlife-humansociety.org/",
         "contact_url": null,
         "meikan_url": "https://gakkai.scj.go.jp/organizations/G01488"
       },
@@ -193130,7 +193178,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -193139,6 +193187,10 @@
         {
           "title": "ワイルドライフ・フォーラム",
           "language": "ja"
+        },
+        {
+          "title": "Wildlife Forum",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -193147,6 +193199,10 @@
         {
           "type": "print",
           "issn": "13418785"
+        },
+        {
+          "type": "electronic",
+          "issn": "24242640"
         }
       ],
       "listed_in_doaj": null,
@@ -193156,9 +193212,9 @@
       "applicability": null,
       "society": {
         "id": "S001574",
-        "name": "野生生物保護学会",
-        "name_en": null,
-        "url": null,
+        "name": "「野生生物と社会」学会",
+        "name_en": "Association of Wildlife and Human Society",
+        "url": "https://www.wildlife-humansociety.org/",
         "contact_url": null,
         "meikan_url": "https://gakkai.scj.go.jp/organizations/G01488"
       },
@@ -193232,7 +193288,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -194105,6 +194161,10 @@
         {
           "title": "Microbes and Environments",
           "language": "ja"
+        },
+        {
+          "title": "Microbes and Environments",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -194113,6 +194173,10 @@
         {
           "type": "print",
           "issn": "13426311"
+        },
+        {
+          "type": "electronic",
+          "issn": "13474405"
         }
       ],
       "listed_in_doaj": null,
@@ -194198,7 +194262,7 @@
       ],
       "policy_url": "https://www.microbes-and-environments.jp/about/authors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -194207,6 +194271,10 @@
         {
           "title": "日本乳酸菌学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Lactic Acid Bacteria",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -194304,7 +194372,7 @@
       ],
       "policy_url": "https://jslab-nyusankin.jp/magazine/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -194313,6 +194381,10 @@
         {
           "title": "日本微生物資源学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Microbial Resources and Systematics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -194321,6 +194393,14 @@
         {
           "type": "linking",
           "issn": "13424041"
+        },
+        {
+          "type": "print",
+          "issn": "13424041"
+        },
+        {
+          "type": "electronic",
+          "issn": "27592006"
         }
       ],
       "listed_in_doaj": null,
@@ -194406,7 +194486,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/07",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -194517,6 +194597,10 @@
         {
           "title": "Biocontrol Science",
           "language": "ja"
+        },
+        {
+          "title": "Biocontrol Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -194614,15 +194698,19 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001827",
       "titles": [
         {
-          "title": "Actinomycetologica",
+          "title": "日本放線菌学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Actinomycetologica",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -194631,6 +194719,10 @@
         {
           "type": "print",
           "issn": "09145818"
+        },
+        {
+          "type": "electronic",
+          "issn": "18816371"
         }
       ],
       "listed_in_doaj": null,
@@ -194716,7 +194808,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -194929,6 +195021,10 @@
         {
           "title": "森林計画学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Forest Planning",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -194937,6 +195033,10 @@
         {
           "type": "print",
           "issn": "09172017"
+        },
+        {
+          "type": "electronic",
+          "issn": "21898308"
         }
       ],
       "listed_in_doaj": null,
@@ -195022,15 +195122,19 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001831",
       "titles": [
         {
-          "title": "Journal of Forest Plannning",
+          "title": "Journal of Forest Planning",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Forest Planning",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -195039,6 +195143,10 @@
         {
           "type": "print",
           "issn": "1341562X"
+        },
+        {
+          "type": "electronic",
+          "issn": "21898316"
         }
       ],
       "listed_in_doaj": null,
@@ -195124,7 +195232,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -195434,6 +195542,10 @@
         {
           "title": "森林利用学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japan Forest Engineering Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of The Japan Forest Engineering Society",
@@ -195531,7 +195643,7 @@
       ],
       "policy_url": "http://jfes.jp/submission.html",
       "cdjournal": null,
-      "updated_at": "2021/02/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -195642,6 +195754,10 @@
         {
           "title": "海岸林学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japanese Society of Coastal Forest",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of the Japanese Society of Coastal Forest",
@@ -195650,6 +195766,14 @@
         {
           "type": "linking",
           "issn": "13476289"
+        },
+        {
+          "type": "print",
+          "issn": "13476289"
+        },
+        {
+          "type": "electronic",
+          "issn": "27592618"
         }
       ],
       "listed_in_doaj": null,
@@ -195735,7 +195859,7 @@
       ],
       "policy_url": "http://jscf.jp/journal/files/contribution_rule.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -195744,6 +195868,10 @@
         {
           "title": "漁業経済研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Fisheries Economics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -195752,6 +195880,14 @@
         {
           "type": "linking",
           "issn": "04330323"
+        },
+        {
+          "type": "print",
+          "issn": "04330323"
+        },
+        {
+          "type": "electronic",
+          "issn": "27591972"
         }
       ],
       "listed_in_doaj": null,
@@ -195837,7 +195973,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -195846,6 +195982,10 @@
         {
           "title": "水産海洋研究",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin of the Japanese Society of Fisheries Oceanography",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -195854,6 +195994,14 @@
         {
           "type": "linking",
           "issn": "09161562"
+        },
+        {
+          "type": "print",
+          "issn": "09161562"
+        },
+        {
+          "type": "electronic",
+          "issn": "24352888"
         }
       ],
       "listed_in_doaj": null,
@@ -195939,7 +196087,7 @@
       ],
       "policy_url": "http://www.jsfo.jp/doc/journal_toukoukitei.pdf",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -196050,6 +196198,10 @@
         {
           "title": "La mer",
           "language": "ja"
+        },
+        {
+          "title": "La mer",
+          "language": "en"
         }
       ],
       "journal_title_alias": "(旧)うみ",
@@ -196147,7 +196299,7 @@
       ],
       "policy_url": "http://www.sfjo-lamer.org/doc/La_mer_information_for_contributors_ja_2019_06_27.pdf",
       "cdjournal": null,
-      "updated_at": "2015/02/15",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -196156,6 +196308,10 @@
         {
           "title": "魚類学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Ichthyology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -196253,7 +196409,7 @@
       ],
       "policy_url": "https://link.springer.com/journal/10228/submission-guidelines",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -196368,6 +196524,10 @@
         {
           "title": "Sessile Organisms",
           "language": "ja"
+        },
+        {
+          "title": "Sessile Organisms",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -196376,6 +196536,10 @@
         {
           "type": "print",
           "issn": "13424181"
+        },
+        {
+          "type": "electronic",
+          "issn": "18834701"
         }
       ],
       "listed_in_doaj": null,
@@ -196461,7 +196625,7 @@
       ],
       "policy_url": "http://www.sosj.jp/publish/post-2.html",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -196674,6 +196838,10 @@
         {
           "title": "西日本畜産学会報",
           "language": "ja"
+        },
+        {
+          "title": "The West Japan Journal of Animal Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -196682,6 +196850,10 @@
         {
           "type": "print",
           "issn": "09143459"
+        },
+        {
+          "type": "electronic",
+          "issn": "18846394"
         }
       ],
       "listed_in_doaj": null,
@@ -196767,7 +196939,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -197182,8 +197354,12 @@
       "journal_id": "J001852",
       "titles": [
         {
-          "title": "The Journal of reproduction and development",
+          "title": "Journal of Reproduction and Development",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Reproduction and Development",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -197281,7 +197457,7 @@
       ],
       "policy_url": "http://reproduction.jp/NewHP/image/JRD-IA_20180301.pdf",
       "cdjournal": null,
-      "updated_at": "2021/02/19",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -197392,6 +197568,10 @@
         {
           "title": "ペット栄養学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Pet Animal Nutrition",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -197489,15 +197669,19 @@
       ],
       "policy_url": "http://www.jspan.net/book/kitei.html",
       "cdjournal": null,
-      "updated_at": "2021/02/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J001855",
       "titles": [
         {
-          "title": "International Journal of Wild Silkmoth & Silk",
+          "title": "International Journal of Wild Silkmoth and Silk",
           "language": "ja"
+        },
+        {
+          "title": "International Journal of Wild Silkmoth and Silk",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -197506,6 +197690,14 @@
         {
           "type": "linking",
           "issn": "13404725"
+        },
+        {
+          "type": "print",
+          "issn": "13404725"
+        },
+        {
+          "type": "electronic",
+          "issn": "24366218"
         }
       ],
       "listed_in_doaj": null,
@@ -197591,7 +197783,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/03/03",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -197804,6 +197996,10 @@
         {
           "title": "農業経営研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Farm Management",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Farm Management",
@@ -197901,7 +198097,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/04",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -197910,6 +198106,10 @@
         {
           "title": "フードシステム研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Food System Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -198007,7 +198207,7 @@
       ],
       "policy_url": "https://fsraj.smoosy.atlas.jp/ja/journal1",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -198016,6 +198216,10 @@
         {
           "title": "農業問題研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the rural issues",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -198113,7 +198317,7 @@
       ],
       "policy_url": "https://rural-issues02.sakura.ne.jp/member/toukou/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -198122,6 +198326,10 @@
         {
           "title": "農業施設",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Society of Agricultural Structures, Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -198219,7 +198427,7 @@
       ],
       "policy_url": "http://www.sasj.org/guide/reg_journal.html",
       "cdjournal": null,
-      "updated_at": "2021/02/24",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -198228,6 +198436,10 @@
         {
           "title": "農村計画学会誌",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF RURAL PLANNING ASSOCIATION",
+          "language": "en"
         }
       ],
       "journal_title_alias": "JOURNAL OF RURAL PLANNING",
@@ -198325,7 +198537,7 @@
       ],
       "policy_url": "http://rural-planning.jp/call-for-papers/",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -198434,8 +198646,12 @@
       "journal_id": "J001864",
       "titles": [
         {
-          "title": "Journal of International Society of Life Information Science",
+          "title": "国際生命情報科学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of International Society of Life Information Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -198533,7 +198749,7 @@
       ],
       "policy_url": "http://www.islis.a-iri.org/journalJ/manualJ.htm#regulations",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -199144,6 +199360,10 @@
         {
           "title": "自律神経",
           "language": "ja"
+        },
+        {
+          "title": "The Autonomic Nervous System",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -199152,6 +199372,10 @@
         {
           "type": "print",
           "issn": "02889250"
+        },
+        {
+          "type": "electronic",
+          "issn": "24347035"
         }
       ],
       "listed_in_doaj": null,
@@ -199237,7 +199461,7 @@
       ],
       "policy_url": "http://www.jsnr-net.jp/pdf/inst_author.pdf",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -199348,6 +199572,10 @@
         {
           "title": "神経心理学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Neuropsychology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -199356,6 +199584,10 @@
         {
           "type": "print",
           "issn": "09111085"
+        },
+        {
+          "type": "electronic",
+          "issn": "21899401"
         }
       ],
       "listed_in_doaj": null,
@@ -199441,7 +199673,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -199552,6 +199784,10 @@
         {
           "title": "Reproductive Immunology and Biology",
           "language": "ja"
+        },
+        {
+          "title": "Reproductive Immunology and Biology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -199560,6 +199796,10 @@
         {
           "type": "print",
           "issn": "1881607X"
+        },
+        {
+          "type": "electronic",
+          "issn": "18817211"
         }
       ],
       "listed_in_doaj": null,
@@ -199645,7 +199885,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -199756,6 +199996,10 @@
         {
           "title": "The Journal of Physiological Sciences",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Physiological Sciences",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -199764,6 +200008,10 @@
         {
           "type": "print",
           "issn": "18806546"
+        },
+        {
+          "type": "electronic",
+          "issn": "18806562"
         }
       ],
       "listed_in_doaj": null,
@@ -199849,7 +200097,7 @@
       ],
       "policy_url": "https://www.sciencedirect.com/journal/the-journal-of-physiological-sciences/publish/guide-for-authors",
       "cdjournal": null,
-      "updated_at": "2025/12/09",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -199858,6 +200106,10 @@
         {
           "title": "Acta Histochemica et Cytochemica",
           "language": "ja"
+        },
+        {
+          "title": "ACTA HISTOCHEMICA ET CYTOCHEMICA",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -199955,7 +200207,7 @@
       ],
       "policy_url": "https://ahc-journal.jp/instructions-to-authors",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -200372,6 +200624,10 @@
         {
           "title": "臨床化学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Clinical Chemistry",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Clinical Chemistry",
@@ -200469,7 +200725,7 @@
       ],
       "policy_url": "https://jscc-jp.gr.jp/?page_id=6407",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -200478,6 +200734,10 @@
         {
           "title": "日本環境感染学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Infection Prevention and Control",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -200575,7 +200835,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -200686,6 +200946,10 @@
         {
           "title": "The Journal of Antibiotics",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Antibiotics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -200783,7 +201047,7 @@
       ],
       "policy_url": "https://www.nature.com/nature-portfolio/reprints-and-permissions",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -200792,6 +201056,10 @@
         {
           "title": "The Japanese Journal of Antibiotics",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Antibiotics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -200889,7 +201157,7 @@
       ],
       "policy_url": "http://jja-contents.wdc-jp.com/",
       "cdjournal": null,
-      "updated_at": "2021/01/22",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -200898,6 +201166,10 @@
         {
           "title": "日本細菌学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nippon Saikingaku Zasshi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -200906,6 +201178,10 @@
         {
           "type": "print",
           "issn": "00214930"
+        },
+        {
+          "type": "electronic",
+          "issn": "18824110"
         }
       ],
       "listed_in_doaj": null,
@@ -200991,7 +201267,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -201511,9 +201787,9 @@
           }
         }
       ],
-      "policy_url": null,
+      "policy_url": "https://www.jspu.org/medical/journal/",
       "cdjournal": null,
-      "updated_at": "2026/03/18",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -201624,6 +201900,10 @@
         {
           "title": "日本植物病理学会報",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Phytopathology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -201721,7 +202001,7 @@
       ],
       "policy_url": "https://www.ppsj.org/journal/reprint/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -202243,6 +202523,10 @@
         {
           "title": "Journal of Toxicologic Pathology",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Toxicologic Pathology",
+          "language": "en"
         }
       ],
       "journal_title_alias": "JTP",
@@ -202340,7 +202624,7 @@
       ],
       "policy_url": "http://www.japantoxpath.org/ja/publication/jtp/submission/",
       "cdjournal": null,
-      "updated_at": "2011/06/14",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -202553,6 +202837,10 @@
         {
           "title": "Biomedical Research on Trace Elements",
           "language": "ja"
+        },
+        {
+          "title": "Biomedical Research on Trace Elements",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -202650,7 +202938,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -202659,6 +202947,10 @@
         {
           "title": "日本婦人科腫瘍学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Gynecological Oncology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -202667,6 +202959,14 @@
         {
           "type": "linking",
           "issn": "13478559"
+        },
+        {
+          "type": "print",
+          "issn": "13478559"
+        },
+        {
+          "type": "electronic",
+          "issn": "24368156"
         }
       ],
       "listed_in_doaj": null,
@@ -202752,7 +203052,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/03/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -202761,6 +203061,10 @@
         {
           "title": "Journal of Arrhythmia",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Arrhythmia",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -202858,7 +203162,7 @@
       ],
       "policy_url": "https://onlinelibrary.wiley.com/page/journal/18832148/homepage/ForAuthors.html",
       "cdjournal": null,
-      "updated_at": "2021/03/04",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -203071,6 +203375,10 @@
         {
           "title": "日本臨床細胞学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of the Japanese Society of Clinical Cytology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -203168,7 +203476,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -203283,6 +203591,10 @@
         {
           "title": "日本老年医学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nippon Ronen Igakkai Zasshi. Japanese Journal of Geriatrics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -203376,7 +203688,7 @@
       ],
       "policy_url": "https://www.jpn-geriat-soc.or.jp/publications/journal/pdf/toukoukitei.pdf",
       "cdjournal": null,
-      "updated_at": "2021/02/22",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -203778,6 +204090,10 @@
         {
           "title": "医学物理",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Medical Physics (Igakubutsuri)",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -203786,6 +204102,10 @@
         {
           "type": "print",
           "issn": "13455354"
+        },
+        {
+          "type": "electronic",
+          "issn": "21869634"
         }
       ],
       "listed_in_doaj": null,
@@ -203871,7 +204191,7 @@
       ],
       "policy_url": "https://www.jsmp.org/jjmp/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -204288,6 +204608,10 @@
         {
           "title": "静脈経腸栄養",
           "language": "ja"
+        },
+        {
+          "title": "Jomyaku Keicho Eiyo",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -204385,7 +204709,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2015/07/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -204394,6 +204718,10 @@
         {
           "title": "女性心身医学",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Society of Psychosomatic Obstetrics and Gynecology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -204402,6 +204730,10 @@
         {
           "type": "print",
           "issn": "13452894"
+        },
+        {
+          "type": "electronic",
+          "issn": "21897980"
         }
       ],
       "listed_in_doaj": null,
@@ -204487,7 +204819,7 @@
       ],
       "policy_url": "http://www.jspog.com/member/magazine.html",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -204598,6 +204930,10 @@
         {
           "title": "日本精神保健看護学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Academy of Psychiatric and Mental Health Nursing",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -204606,6 +204942,10 @@
         {
           "type": "print",
           "issn": "09180621"
+        },
+        {
+          "type": "electronic",
+          "issn": "2432101X"
         }
       ],
       "listed_in_doaj": null,
@@ -204691,7 +205031,7 @@
       ],
       "policy_url": "http://www.japmhn.jp/journal/",
       "cdjournal": null,
-      "updated_at": "2011/12/22",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -204700,6 +205040,10 @@
         {
           "title": "脊髄外科",
           "language": "ja"
+        },
+        {
+          "title": "Spinal Surgery",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -204797,7 +205141,7 @@
       ],
       "policy_url": "https://www.neurospine.jp/original57.html#anc03",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     },
     {
@@ -204898,6 +205242,10 @@
         {
           "title": "Skin Cancer",
           "language": "ja"
+        },
+        {
+          "title": "Skin Cancer",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -204906,6 +205254,10 @@
         {
           "type": "print",
           "issn": "09153535"
+        },
+        {
+          "type": "electronic",
+          "issn": "18843549"
         }
       ],
       "listed_in_doaj": null,
@@ -204991,7 +205343,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -205408,6 +205760,10 @@
         {
           "title": "中部日本整形外科災害外科学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Central Japan Journal of Orthopaedic Surgery & Traumatology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -205505,7 +205861,7 @@
       ],
       "policy_url": "https://www.nacos.com/cjot/toukou.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -205718,6 +206074,10 @@
         {
           "title": "移植",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Transplantation",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -205726,6 +206086,10 @@
         {
           "type": "print",
           "issn": "05787947"
+        },
+        {
+          "type": "electronic",
+          "issn": "21880034"
         }
       ],
       "listed_in_doaj": null,
@@ -205811,7 +206175,7 @@
       ],
       "policy_url": "http://www.asas.or.jp/jst/about/doc/isyoku_instj.pdf",
       "cdjournal": null,
-      "updated_at": "2016/12/06",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -205820,9 +206184,13 @@
         {
           "title": "医療情報学",
           "language": "ja"
+        },
+        {
+          "title": "Japan Journal of Medical Informatics",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Japan Journal of Medical Informatics",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -205917,7 +206285,7 @@
       ],
       "policy_url": "https://www.jami.jp/document/article-regulations/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -206125,6 +206493,10 @@
         {
           "title": "日本外傷学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japanese Association for the Surgery of Trauma",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -206133,6 +206505,10 @@
         {
           "type": "print",
           "issn": "13406264"
+        },
+        {
+          "type": "electronic",
+          "issn": "21880190"
         }
       ],
       "listed_in_doaj": null,
@@ -206218,7 +206594,7 @@
       ],
       "policy_url": "http://www.jast-hp.org/archive/contribute_provisions.pdf",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -206635,6 +207011,10 @@
         {
           "title": "日本がん看護学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Society of Cancer Nursing",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -206643,6 +207023,10 @@
         {
           "type": "print",
           "issn": "09146423"
+        },
+        {
+          "type": "electronic",
+          "issn": "21897565"
         }
       ],
       "listed_in_doaj": null,
@@ -206728,7 +207112,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/03/07",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -206737,6 +207121,10 @@
         {
           "title": "視覚の科学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Visual Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -206745,6 +207133,10 @@
         {
           "type": "print",
           "issn": "09168273"
+        },
+        {
+          "type": "electronic",
+          "issn": "21880522"
         }
       ],
       "listed_in_doaj": null,
@@ -206830,7 +207222,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -206941,6 +207333,10 @@
         {
           "title": "日本冠疾患学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japanese Coronary Association",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -206949,6 +207345,10 @@
         {
           "type": "print",
           "issn": "13417703"
+        },
+        {
+          "type": "electronic",
+          "issn": "21871949"
         }
       ],
       "listed_in_doaj": null,
@@ -207034,7 +207434,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -207149,6 +207549,10 @@
         {
           "title": "Annals of Thoracic and Cardiovascular Surgery",
           "language": "ja"
+        },
+        {
+          "title": "Annals of Thoracic and Cardiovascular Surgery",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -207157,6 +207561,10 @@
         {
           "type": "print",
           "issn": "13411098"
+        },
+        {
+          "type": "electronic",
+          "issn": "21861005"
         }
       ],
       "listed_in_doaj": null,
@@ -207242,7 +207650,7 @@
       ],
       "policy_url": "https://atcs.jp/for-authors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -207353,6 +207761,10 @@
         {
           "title": "日本救急医学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nihon Kyukyu Igakukai Zasshi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -207450,7 +207862,7 @@
       ],
       "policy_url": "https://www.jaam.jp/magazine/index.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -207663,14 +208075,22 @@
         {
           "title": "日本形成外科学会会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Society of Plastic and Reconstructive Surgery",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of Japan Society of Plastic and Reconstructive Surgery",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "print",
           "issn": "03894703"
+        },
+        {
+          "type": "electronic",
+          "issn": "2758271X"
         }
       ],
       "listed_in_doaj": null,
@@ -207756,7 +208176,7 @@
       ],
       "policy_url": "https://jsprs.or.jp/member/journal/docs/title01_3.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/01",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -207977,6 +208397,10 @@
         {
           "title": "日本外科系連合学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Nihon Gekakei Rengo Gakkaishi (Journal of Japanese College of Surgeons)",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -208074,7 +208498,7 @@
       ],
       "policy_url": "https://rengojcs.com/about-us/journal/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -208083,14 +208507,22 @@
         {
           "title": "結核",
           "language": "ja"
+        },
+        {
+          "title": "Tuberculosis",
+          "language": "en"
         }
       ],
-      "journal_title_alias": null,
+      "journal_title_alias": "Kekkaku",
       "journal_url": null,
       "issns": [
         {
           "type": "print",
           "issn": "00229776"
+        },
+        {
+          "type": "electronic",
+          "issn": "18842410"
         }
       ],
       "listed_in_doaj": null,
@@ -208176,7 +208608,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -208185,6 +208617,10 @@
         {
           "title": "日本骨形態計測学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Society of Bone Morphometry",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -208193,6 +208629,14 @@
         {
           "type": "linking",
           "issn": "09174648"
+        },
+        {
+          "type": "print",
+          "issn": "09174648"
+        },
+        {
+          "type": "electronic",
+          "issn": "27603040"
         }
       ],
       "listed_in_doaj": null,
@@ -208278,7 +208722,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/11",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -208597,6 +209041,10 @@
         {
           "title": "Otology Japan",
           "language": "ja"
+        },
+        {
+          "title": "Otology Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -208605,6 +209053,10 @@
         {
           "type": "print",
           "issn": "09172025"
+        },
+        {
+          "type": "electronic",
+          "issn": "18841457"
         }
       ],
       "listed_in_doaj": null,
@@ -208690,7 +209142,7 @@
       ],
       "policy_url": "http://www.otology.gr.jp/journal/regulation.html",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -209107,6 +209559,10 @@
         {
           "title": "循環制御",
           "language": "ja"
+        },
+        {
+          "title": "CIRCULATION CONTROL",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -209200,7 +209656,7 @@
       ],
       "policy_url": "https://jsccm.org/users/magazine/rules",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -209209,9 +209665,13 @@
         {
           "title": "日本消化器がん検診学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Gastrointestinal Cancer Screening",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of Gastrointestinal Cancer Screening",
+      "journal_title_alias": "Nihon Shoukaki Gan Kenshin Gakkai zasshi",
       "journal_url": null,
       "issns": [
         {
@@ -209306,7 +209766,7 @@
       ],
       "policy_url": "https://www.jsgcs.or.jp/publication/magazine/index",
       "cdjournal": null,
-      "updated_at": "2021/01/07",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -209315,9 +209775,13 @@
         {
           "title": "日本消化器内視鏡学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "GASTROENTEROLOGICAL ENDOSCOPY",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Gastroenterological Endoscopy",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -209412,7 +209876,7 @@
       ],
       "policy_url": "https://www.jges.net/medical/journal/japanese/contribution-rule",
       "cdjournal": null,
-      "updated_at": "2021/03/09",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -209823,14 +210287,22 @@
         {
           "title": "日本小児循環器学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Pediatric Cardiology and Cardiac Surgery",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Pediatric Cardiology and Cardiac Surgery",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "print",
           "issn": "09111794"
+        },
+        {
+          "type": "electronic",
+          "issn": "21872988"
         }
       ],
       "listed_in_doaj": null,
@@ -209916,7 +210388,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/07/02",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -209925,6 +210397,10 @@
         {
           "title": "小児の脳神経",
           "language": "ja"
+        },
+        {
+          "title": "Nervous System in Children",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -209933,6 +210409,10 @@
         {
           "type": "print",
           "issn": "03878023"
+        },
+        {
+          "type": "electronic",
+          "issn": "2435824X"
         }
       ],
       "listed_in_doaj": null,
@@ -210018,7 +210498,7 @@
       ],
       "policy_url": "https://plaza.umin.ac.jp/jpn-spn/kikanshi.php",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -210129,9 +210609,13 @@
         {
           "title": "日本小児放射線学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Society of Pediatric Radiology",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of Japanese Society of Pediatric Radiology",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -210226,7 +210710,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -210337,9 +210821,13 @@
         {
           "title": "神経外傷",
           "language": "ja"
+        },
+        {
+          "title": "Neurotraumatology",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Neurotraumatology",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -210434,7 +210922,7 @@
       ],
       "policy_url": "http://www.neurotraumatology.jp/organ/contribution/",
       "cdjournal": null,
-      "updated_at": "2021/01/22",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -210443,6 +210931,10 @@
         {
           "title": "日本心血管インターベンション治療学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Cardiovascular Intervention and Therapeutics Japanese Edition",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -210451,6 +210943,10 @@
         {
           "type": "print",
           "issn": "18840027"
+        },
+        {
+          "type": "electronic",
+          "issn": "21873526"
         }
       ],
       "listed_in_doaj": null,
@@ -210536,7 +211032,7 @@
       ],
       "policy_url": "https://www.cvit.jp/_new/journal/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -210651,6 +211147,10 @@
         {
           "title": "人工臓器",
           "language": "ja"
+        },
+        {
+          "title": "Jinko Zoki",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -210659,6 +211159,10 @@
         {
           "type": "print",
           "issn": "03000818"
+        },
+        {
+          "type": "electronic",
+          "issn": "18836097"
         }
       ],
       "listed_in_doaj": null,
@@ -210744,7 +211248,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/03/23",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -210961,6 +211465,10 @@
         {
           "title": "血管",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Circulation Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -210969,6 +211477,10 @@
         {
           "type": "print",
           "issn": "09114637"
+        },
+        {
+          "type": "electronic",
+          "issn": "27592286"
         }
       ],
       "listed_in_doaj": null,
@@ -211054,7 +211566,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -211063,6 +211575,10 @@
         {
           "title": "膵臓",
           "language": "ja"
+        },
+        {
+          "title": "Suizo",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -211160,7 +211676,7 @@
       ],
       "policy_url": "http://www.suizou.org/magazine/toukou.htm",
       "cdjournal": null,
-      "updated_at": "2012/11/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -211577,6 +212093,10 @@
         {
           "title": "脳と精神の医学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Biological Psychiatry",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -211674,7 +212194,7 @@
       ],
       "policy_url": "https://www.jsbp.org/publication/03_regulation.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -211785,6 +212305,10 @@
         {
           "title": "Organ Biology",
           "language": "ja"
+        },
+        {
+          "title": "Organ Biology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -211793,6 +212317,10 @@
         {
           "type": "print",
           "issn": "13405152"
+        },
+        {
+          "type": "electronic",
+          "issn": "21880204"
         }
       ],
       "listed_in_doaj": null,
@@ -211878,7 +212406,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/02/08",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -211979,6 +212507,10 @@
         {
           "title": "総合病院精神医学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of General Hospital Psychiatry",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212076,7 +212608,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -212085,6 +212617,10 @@
         {
           "title": "蘇生",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Reanimatology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212182,7 +212718,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/05",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -212191,6 +212727,10 @@
         {
           "title": "日本大腸肛門病学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nihon Daicho Komonbyo Gakkai Zasshi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212288,7 +212828,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/03/19",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -212297,6 +212837,10 @@
         {
           "title": "胆道",
           "language": "ja"
+        },
+        {
+          "title": "Tando",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212394,7 +212938,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -212403,6 +212947,10 @@
         {
           "title": "PAIN RESEARCH",
           "language": "ja"
+        },
+        {
+          "title": "PAIN RESEARCH",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212411,6 +212959,10 @@
         {
           "type": "print",
           "issn": "09158588"
+        },
+        {
+          "type": "electronic",
+          "issn": "21874697"
         }
       ],
       "listed_in_doaj": null,
@@ -212496,7 +213048,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -212505,6 +213057,10 @@
         {
           "title": "糖尿病",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japan Diabetes Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212602,7 +213158,7 @@
       ],
       "policy_url": "http://www.jds.or.jp/modules/journal/index.php?content_id=1",
       "cdjournal": null,
-      "updated_at": "2010/07/20",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -212713,6 +213269,10 @@
         {
           "title": "日本内科学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nihon Naika Gakkai Zasshi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212810,7 +213370,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/12/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -212819,6 +213379,10 @@
         {
           "title": "Internal Medicine",
           "language": "ja"
+        },
+        {
+          "title": "Internal Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -212916,7 +213480,7 @@
       ],
       "policy_url": "http://internmed.jp/",
       "cdjournal": null,
-      "updated_at": "2018/12/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -213027,6 +213591,10 @@
         {
           "title": "熱傷",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Burn Injuries",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -213035,6 +213603,10 @@
         {
           "type": "print",
           "issn": "0285113X"
+        },
+        {
+          "type": "electronic",
+          "issn": "24351571"
         }
       ],
       "listed_in_doaj": null,
@@ -213120,7 +213692,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -213229,8 +213801,12 @@
       "journal_id": "J002008",
       "titles": [
         {
-          "title": "Neurosonology",
+          "title": "Neurosonology:神経超音波医学",
           "language": "ja"
+        },
+        {
+          "title": "Neurosonology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -213239,6 +213815,10 @@
         {
           "type": "print",
           "issn": "0917074X"
+        },
+        {
+          "type": "electronic",
+          "issn": "18843336"
         }
       ],
       "listed_in_doaj": null,
@@ -213324,7 +213904,7 @@
       ],
       "policy_url": "http://neurosonology.jp/journals/neurosonology.html#neuro02",
       "cdjournal": null,
-      "updated_at": "2012/12/05",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -213333,6 +213913,10 @@
         {
           "title": "脳卒中",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Stroke",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -213430,7 +214014,7 @@
       ],
       "policy_url": "https://www.jsts.gr.jp/journal/post.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -213541,9 +214125,13 @@
         {
           "title": "脳卒中の外科",
           "language": "ja"
+        },
+        {
+          "title": "Surgery for Cerebral Stroke",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Surgery for Cerebral Stroke",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -213638,7 +214226,7 @@
       ],
       "policy_url": "http://nsg.med.tohoku.ac.jp/jsscs/paper.html",
       "cdjournal": null,
-      "updated_at": "2021/01/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -213846,9 +214434,13 @@
         {
           "title": "日本腹部救急医学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Abdominal Emergency Medicine",
+          "language": "en"
         }
       ],
-      "journal_title_alias": null,
+      "journal_title_alias": "Nihon Fukubu Kyukyu Igakkai Zasshi",
       "journal_url": null,
       "issns": [
         {
@@ -213943,7 +214535,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/04/26",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -214054,6 +214646,10 @@
         {
           "title": "日本放射線技術学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Radiological Technology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -214062,6 +214658,10 @@
         {
           "type": "print",
           "issn": "03694305"
+        },
+        {
+          "type": "electronic",
+          "issn": "18814883"
         }
       ],
       "listed_in_doaj": null,
@@ -214147,7 +214747,7 @@
       ],
       "policy_url": "http://www.jsrt.or.jp/data/ronbun/magazine-toukou/toukou-01/",
       "cdjournal": null,
-      "updated_at": "2017/01/06",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -214156,14 +214756,18 @@
         {
           "title": "日本関節病学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Joint Diseases",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Japanese journal of joint diseases",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "print",
-          "issn": "02873214"
+          "issn": "18832873"
         },
         {
           "type": "electronic",
@@ -214253,7 +214857,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -214364,9 +214968,13 @@
         {
           "title": "日本臨床外科学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Surgical Association",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of Japan Surgical Association",
+      "journal_title_alias": "Nihon Rinsho Geka Gakkai Zasshi",
       "journal_url": null,
       "issns": [
         {
@@ -214461,7 +215069,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -214567,6 +215175,10 @@
         {
           "title": "臨床神経生理学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Clinical Neurophysiology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -214575,6 +215187,10 @@
         {
           "type": "print",
           "issn": "13457101"
+        },
+        {
+          "type": "electronic",
+          "issn": "2188031X"
         }
       ],
       "listed_in_doaj": null,
@@ -214660,7 +215276,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -214858,6 +215474,10 @@
         {
           "title": "日本臨床麻酔学会誌",
           "language": "ja"
+        },
+        {
+          "title": "THE JOURNAL OF JAPAN SOCIETY FOR CLINICAL ANESTHESIA",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -214955,7 +215575,7 @@
       ],
       "policy_url": "http://jsca.umin.jp/magazine/kitei.html",
       "cdjournal": null,
-      "updated_at": "2012/01/23",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -214964,6 +215584,10 @@
         {
           "title": "岩手医学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Iwate Medical Association",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The journal of the Iwate Medical Association",
@@ -214972,6 +215596,10 @@
         {
           "type": "print",
           "issn": "00213284"
+        },
+        {
+          "type": "electronic",
+          "issn": "24340855"
         }
       ],
       "listed_in_doaj": null,
@@ -215057,7 +215685,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/16",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -215168,6 +215796,10 @@
         {
           "title": "順天堂医学",
           "language": "ja"
+        },
+        {
+          "title": "Juntendo Medical Journal",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -215176,6 +215808,10 @@
         {
           "type": "print",
           "issn": "00226769"
+        },
+        {
+          "type": "electronic",
+          "issn": "21882134"
         }
       ],
       "listed_in_doaj": null,
@@ -215261,7 +215897,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -215678,9 +216314,13 @@
         {
           "title": "医学教育",
           "language": "ja"
+        },
+        {
+          "title": "Medical Education (Japan)",
+          "language": "en"
         }
       ],
-      "journal_title_alias": null,
+      "journal_title_alias": "Igaku Kyoiku",
       "journal_url": null,
       "issns": [
         {
@@ -215775,7 +216415,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/19",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -215886,9 +216526,13 @@
         {
           "title": "日本衛生学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Hygiene",
+          "language": "en"
         }
       ],
-      "journal_title_alias": null,
+      "journal_title_alias": "Nippon Eiseigaku Zasshi",
       "journal_url": null,
       "issns": [
         {
@@ -215983,7 +216627,7 @@
       ],
       "policy_url": "http://www.nihon-eisei.org/regulations_tensai/",
       "cdjournal": null,
-      "updated_at": "2018/08/24",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -215991,7 +216635,7 @@
       "titles": [
         {
           "title": "Environmental Health and Preventive Medicine",
-          "language": "ja"
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -216000,6 +216644,10 @@
         {
           "type": "print",
           "issn": "1342078X"
+        },
+        {
+          "type": "electronic",
+          "issn": "13474715"
         }
       ],
       "listed_in_doaj": null,
@@ -216085,7 +216733,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -216093,7 +216741,7 @@
       "titles": [
         {
           "title": "Journal of Epidemiology",
-          "language": "ja"
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -216191,7 +216839,7 @@
       ],
       "policy_url": "http://jeaweb.jp/journal/index.html",
       "cdjournal": null,
-      "updated_at": "2015/02/05",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -216200,6 +216848,10 @@
         {
           "title": "家族看護学研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Research in Family Nursing",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -216208,6 +216860,14 @@
         {
           "type": "linking",
           "issn": "13418351"
+        },
+        {
+          "type": "print",
+          "issn": "13418351"
+        },
+        {
+          "type": "electronic",
+          "issn": "27588424"
         }
       ],
       "listed_in_doaj": null,
@@ -216293,7 +216953,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -216302,6 +216962,10 @@
         {
           "title": "学校保健研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of School Health",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -216310,6 +216974,10 @@
         {
           "type": "print",
           "issn": "03869598"
+        },
+        {
+          "type": "electronic",
+          "issn": "2434835X"
         }
       ],
       "listed_in_doaj": null,
@@ -216395,7 +217063,7 @@
       ],
       "policy_url": "https://www.jash-web.jp/journal/magazines/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -216404,6 +217072,10 @@
         {
           "title": "日本看護管理学会誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of the Japan Academy of Nursing Administration and Policies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -216412,6 +217084,10 @@
         {
           "type": "print",
           "issn": "13470140"
+        },
+        {
+          "type": "electronic",
+          "issn": "21896852"
         }
       ],
       "listed_in_doaj": null,
@@ -216497,7 +217173,7 @@
       ],
       "policy_url": "https://janap.jp/journal/rules/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -216506,6 +217182,10 @@
         {
           "title": "POアカデミージャーナル",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of the Japanese Academy of Prosthetists and Orthotists",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -216603,7 +217283,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/02/24",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -217023,7 +217703,7 @@
       ],
       "policy_url": "https://www.jaot.or.jp/academic_journal/gakujutsushi_toukoukitei/",
       "cdjournal": null,
-      "updated_at": "2025/12/19",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -217032,6 +217712,10 @@
         {
           "title": "産業衛生学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "SANGYO EISEIGAKU ZASSHI",
+          "language": "en"
         }
       ],
       "journal_title_alias": "(旧)産業医学",
@@ -217129,7 +217813,7 @@
       ],
       "policy_url": "https://www.sanei.or.jp/publication/journal/index.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -217138,6 +217822,10 @@
         {
           "title": "Journal of Occupational Health",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Occupational Health",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -217235,7 +217923,7 @@
       ],
       "policy_url": "https://academic.oup.com/joh/pages/general-instructions?login=false",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -217244,6 +217932,10 @@
         {
           "title": "産業ストレス研究",
           "language": "ja"
+        },
+        {
+          "title": "Job Stress Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -217252,6 +217944,14 @@
         {
           "type": "linking",
           "issn": "13407724"
+        },
+        {
+          "type": "print",
+          "issn": "13407724"
+        },
+        {
+          "type": "electronic",
+          "issn": "27597660"
         }
       ],
       "listed_in_doaj": null,
@@ -217337,7 +218037,7 @@
       ],
       "policy_url": "https://jajsr.jp/about/instructions-for-authors",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -217851,6 +218551,10 @@
         {
           "title": "日本生気象学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "JAPANESE JOURNAL OF BIOMETEOROLOGY",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -217948,7 +218652,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -218059,6 +218763,10 @@
         {
           "title": "総合健診",
           "language": "ja"
+        },
+        {
+          "title": "Health Evaluation and Promotion",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Health Evaluation and Promotion",
@@ -218156,7 +218864,7 @@
       ],
       "policy_url": "https://jhep.jp/jhep/journal/journal02.jsp",
       "cdjournal": null,
-      "updated_at": "2021/02/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -218165,6 +218873,10 @@
         {
           "title": "General Medicine",
           "language": "ja"
+        },
+        {
+          "title": "General Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -218260,9 +218972,9 @@
           }
         }
       ],
-      "policy_url": "https://hgm-japan.com/journal/",
+      "policy_url": "http://www.primary-care.or.jp/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -218368,6 +219080,10 @@
         {
           "title": "日本東洋医学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Kampo Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Kampo Medicine",
@@ -218465,7 +219181,7 @@
       ],
       "policy_url": "http://www.jsom.or.jp/medical/magazine/toukou.html",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -218880,8 +219596,12 @@
       "journal_id": "J002063",
       "titles": [
         {
-          "title": "日本放射線腫瘍学会誌",
+          "title": "The Journal of JASTRO",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of JASTRO",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The journal of JASTRO",
@@ -218890,6 +219610,10 @@
         {
           "type": "print",
           "issn": "10409564"
+        },
+        {
+          "type": "electronic",
+          "issn": "18819885"
         }
       ],
       "listed_in_doaj": null,
@@ -218975,7 +219699,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -219086,6 +219810,10 @@
         {
           "title": "民族衛生",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Health and Human Ecology",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Health and Human Ecology",
@@ -219183,7 +219911,7 @@
       ],
       "policy_url": "https://jshhe.com/journal/toukou_kitei",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -219294,6 +220022,10 @@
         {
           "title": "老年看護学",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Academy of Gerontological Nursing",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Japan Academy of Gerontological Nursing",
@@ -219391,7 +220123,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/04",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -219502,6 +220234,10 @@
         {
           "title": "ライフサポート",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Life Support Engineering",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -219599,7 +220335,7 @@
       ],
       "policy_url": "http://www.jslst.org/ronbun.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -219710,6 +220446,10 @@
         {
           "title": "九州歯科学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of the Kyushu Dental Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -219807,7 +220547,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2014/05/02",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -220219,6 +220959,10 @@
         {
           "title": "日本顎咬合学会誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Japan Gnathology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -220316,7 +221060,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -220529,6 +221273,10 @@
         {
           "title": "日本再生歯科医学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japanese Association of Regenerative Dentistry",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of the Japanese Association of Regenerative Dentistry",
@@ -220626,7 +221374,7 @@
       ],
       "policy_url": "http://www.jarde.jp/tt666.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -220635,6 +221383,10 @@
         {
           "title": "Journal of Oral Tissue Engineering",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Oral Tissue Engineering",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -220643,6 +221395,10 @@
         {
           "type": "print",
           "issn": "13489623"
+        },
+        {
+          "type": "electronic",
+          "issn": "18800823"
         }
       ],
       "listed_in_doaj": null,
@@ -220728,7 +221484,7 @@
       ],
       "policy_url": "http://www.jarde.jp/tt666.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -221347,8 +222103,12 @@
       "journal_id": "J002087",
       "titles": [
         {
-          "title": "小児口腔外科（Pediatric Oral and Maxillofacial Surgery）",
+          "title": "小児口腔外科",
           "language": "ja"
+        },
+        {
+          "title": "Pediatric Oral and Maxillofacial Surgery",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -221357,6 +222117,10 @@
         {
           "type": "print",
           "issn": "09175261"
+        },
+        {
+          "type": "electronic",
+          "issn": "18846661"
         }
       ],
       "listed_in_doaj": null,
@@ -221442,7 +222206,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -221451,6 +222215,10 @@
         {
           "title": "Pediatric Dental Journal",
           "language": "ja"
+        },
+        {
+          "title": "Pediatric Dental Journal",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -221459,6 +222227,10 @@
         {
           "type": "print",
           "issn": "09172394"
+        },
+        {
+          "type": "electronic",
+          "issn": "18803997"
         }
       ],
       "listed_in_doaj": null,
@@ -221544,15 +222316,19 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J002089",
       "titles": [
         {
-          "title": "小児歯科学会雑誌",
+          "title": "小児歯科学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Pediatric Dentistry",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -221561,6 +222337,10 @@
         {
           "type": "print",
           "issn": "05831199"
+        },
+        {
+          "type": "electronic",
+          "issn": "21865078"
         }
       ],
       "listed_in_doaj": null,
@@ -221646,7 +222426,7 @@
       ],
       "policy_url": "https://oha1.heteml.net/jspd/form-pub/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -222155,6 +222935,10 @@
         {
           "title": "日本香粧品学会誌",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF JAPANESE COSMETIC SCIENCE SOCIETY",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -222163,6 +222947,10 @@
         {
           "type": "print",
           "issn": "18802532"
+        },
+        {
+          "type": "electronic",
+          "issn": "21880719"
         }
       ],
       "listed_in_doaj": null,
@@ -222248,7 +223036,7 @@
       ],
       "policy_url": "http://www.jcss.jp/journal/rule1_toukou.pdf",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -222359,6 +223147,10 @@
         {
           "title": "生薬学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Shoyakugaku Zasshi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -222367,6 +223159,10 @@
         {
           "type": "print",
           "issn": "13499114"
+        },
+        {
+          "type": "electronic",
+          "issn": "24338486"
         }
       ],
       "listed_in_doaj": null,
@@ -222452,7 +223248,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -222461,6 +223257,10 @@
         {
           "title": "Trends in Glycoscience and Glycotechnology",
           "language": "ja"
+        },
+        {
+          "title": "Trends in Glycoscience and Glycotechnology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -222469,6 +223269,10 @@
         {
           "type": "print",
           "issn": "09157352"
+        },
+        {
+          "type": "electronic",
+          "issn": "18832113"
         }
       ],
       "listed_in_doaj": null,
@@ -222554,7 +223358,7 @@
       ],
       "policy_url": "http://www.fcca.gr.jp/TIGG/rights.html",
       "cdjournal": null,
-      "updated_at": "2012/12/25",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {
@@ -222563,6 +223367,10 @@
         {
           "title": "薬剤学",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Pharmaceutical Science and Technology, Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -222571,6 +223379,10 @@
         {
           "type": "print",
           "issn": "03727629"
+        },
+        {
+          "type": "electronic",
+          "issn": "21883149"
         }
       ],
       "listed_in_doaj": null,
@@ -222656,7 +223468,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     },
     {

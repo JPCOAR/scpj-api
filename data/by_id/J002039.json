@@ -4,6 +4,10 @@
     {
       "title": "日本看護管理学会誌",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of the Japan Academy of Nursing Administration and Policies",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13470140"
+    },
+    {
+      "type": "electronic",
+      "issn": "21896852"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://janap.jp/journal/rules/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

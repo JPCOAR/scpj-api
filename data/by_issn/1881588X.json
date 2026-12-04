@@ -6,6 +6,10 @@
         {
           "title": "糖尿病",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japan Diabetes Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.jds.or.jp/modules/journal/index.php?content_id=1",
       "cdjournal": null,
-      "updated_at": "2010/07/20",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "臨床神経生理学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Clinical Neurophysiology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13457101"
+        },
+        {
+          "type": "electronic",
+          "issn": "2188031X"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

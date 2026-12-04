@@ -6,6 +6,10 @@
         {
           "title": "小児の脳神経",
           "language": "ja"
+        },
+        {
+          "title": "Nervous System in Children",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03878023"
+        },
+        {
+          "type": "electronic",
+          "issn": "2435824X"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://plaza.umin.ac.jp/jpn-spn/kikanshi.php",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

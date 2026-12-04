@@ -4,6 +4,10 @@
     {
       "title": "農業施設",
       "language": "ja"
+    },
+    {
+      "title": "Journal of the Society of Agricultural Structures, Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.sasj.org/guide/reg_journal.html",
   "cdjournal": null,
-  "updated_at": "2021/02/24",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

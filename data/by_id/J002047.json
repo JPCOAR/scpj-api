@@ -4,6 +4,10 @@
     {
       "title": "産業ストレス研究",
       "language": "ja"
+    },
+    {
+      "title": "Job Stress Research",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13407724"
+    },
+    {
+      "type": "print",
+      "issn": "13407724"
+    },
+    {
+      "type": "electronic",
+      "issn": "27597660"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://jajsr.jp/about/instructions-for-authors",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

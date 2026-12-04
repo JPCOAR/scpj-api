@@ -6,14 +6,22 @@
         {
           "title": "日本形成外科学会会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Society of Plastic and Reconstructive Surgery",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of Japan Society of Plastic and Reconstructive Surgery",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "print",
           "issn": "03894703"
+        },
+        {
+          "type": "electronic",
+          "issn": "2758271X"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://jsprs.or.jp/member/journal/docs/title01_3.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/01",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

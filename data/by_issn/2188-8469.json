@@ -6,9 +6,13 @@
         {
           "title": "医療情報学",
           "language": "ja"
+        },
+        {
+          "title": "Japan Journal of Medical Informatics",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Japan Journal of Medical Informatics",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jami.jp/document/article-regulations/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

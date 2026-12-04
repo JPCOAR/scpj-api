@@ -2,8 +2,12 @@
   "journal_id": "J001855",
   "titles": [
     {
-      "title": "International Journal of Wild Silkmoth & Silk",
+      "title": "International Journal of Wild Silkmoth and Silk",
       "language": "ja"
+    },
+    {
+      "title": "International Journal of Wild Silkmoth and Silk",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13404725"
+    },
+    {
+      "type": "print",
+      "issn": "13404725"
+    },
+    {
+      "type": "electronic",
+      "issn": "24366218"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/03/03",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

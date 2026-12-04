@@ -6,9 +6,13 @@
         {
           "title": "脳卒中の外科",
           "language": "ja"
+        },
+        {
+          "title": "Surgery for Cerebral Stroke",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Surgery for Cerebral Stroke",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://nsg.med.tohoku.ac.jp/jsscs/paper.html",
       "cdjournal": null,
-      "updated_at": "2021/01/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

@@ -4,6 +4,10 @@
     {
       "title": "日本再生歯科医学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of the Japanese Association of Regenerative Dentistry",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of the Japanese Association of Regenerative Dentistry",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.jarde.jp/tt666.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

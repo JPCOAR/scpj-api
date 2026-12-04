@@ -6,6 +6,10 @@
         {
           "title": "日本老年医学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nippon Ronen Igakkai Zasshi. Japanese Journal of Geriatrics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": "https://www.jpn-geriat-soc.or.jp/publications/journal/pdf/toukoukitei.pdf",
       "cdjournal": null,
-      "updated_at": "2021/02/22",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

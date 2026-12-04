@@ -6,6 +6,10 @@
         {
           "title": "日本心血管インターベンション治療学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Cardiovascular Intervention and Therapeutics Japanese Edition",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18840027"
+        },
+        {
+          "type": "electronic",
+          "issn": "21873526"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.cvit.jp/_new/journal/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

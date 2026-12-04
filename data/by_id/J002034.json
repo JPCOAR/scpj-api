@@ -4,9 +4,13 @@
     {
       "title": "日本衛生学雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Hygiene",
+      "language": "en"
     }
   ],
-  "journal_title_alias": null,
+  "journal_title_alias": "Nippon Eiseigaku Zasshi",
   "journal_url": null,
   "issns": [
     {
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.nihon-eisei.org/regulations_tensai/",
   "cdjournal": null,
-  "updated_at": "2018/08/24",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

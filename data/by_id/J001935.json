@@ -4,6 +4,10 @@
     {
       "title": "移植",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Transplantation",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "05787947"
+    },
+    {
+      "type": "electronic",
+      "issn": "21880034"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.asas.or.jp/jst/about/doc/isyoku_instj.pdf",
   "cdjournal": null,
-  "updated_at": "2016/12/06",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

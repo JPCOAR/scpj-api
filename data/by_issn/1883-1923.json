@@ -6,6 +6,10 @@
         {
           "title": "脳卒中",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Stroke",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jsts.gr.jp/journal/post.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

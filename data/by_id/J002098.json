@@ -4,6 +4,10 @@
     {
       "title": "Trends in Glycoscience and Glycotechnology",
       "language": "ja"
+    },
+    {
+      "title": "Trends in Glycoscience and Glycotechnology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09157352"
+    },
+    {
+      "type": "electronic",
+      "issn": "18832113"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.fcca.gr.jp/TIGG/rights.html",
   "cdjournal": null,
-  "updated_at": "2012/12/25",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

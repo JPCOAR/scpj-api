@@ -6,6 +6,10 @@
         {
           "title": "日本救急医学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nihon Kyukyu Igakukai Zasshi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jaam.jp/magazine/index.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

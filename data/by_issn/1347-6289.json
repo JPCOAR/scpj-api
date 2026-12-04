@@ -6,6 +6,10 @@
         {
           "title": "海岸林学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Japanese Society of Coastal Forest",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of the Japanese Society of Coastal Forest",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13476289"
+        },
+        {
+          "type": "print",
+          "issn": "13476289"
+        },
+        {
+          "type": "electronic",
+          "issn": "27592618"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "http://jscf.jp/journal/files/contribution_rule.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

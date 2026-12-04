@@ -6,6 +6,10 @@
         {
           "title": "日本植物病理学会報",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Phytopathology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.ppsj.org/journal/reprint/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

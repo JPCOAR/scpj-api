@@ -6,6 +6,10 @@
         {
           "title": "人工臓器",
           "language": "ja"
+        },
+        {
+          "title": "Jinko Zoki",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03000818"
+        },
+        {
+          "type": "electronic",
+          "issn": "18836097"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/03/23",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

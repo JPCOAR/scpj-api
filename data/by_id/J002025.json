@@ -4,6 +4,10 @@
     {
       "title": "岩手医学雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Iwate Medical Association",
+      "language": "en"
     }
   ],
   "journal_title_alias": "The journal of the Iwate Medical Association",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "00213284"
+    },
+    {
+      "type": "electronic",
+      "issn": "24340855"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/12/16",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

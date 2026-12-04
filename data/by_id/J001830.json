@@ -4,6 +4,10 @@
     {
       "title": "森林計画学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Forest Planning",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09172017"
+    },
+    {
+      "type": "electronic",
+      "issn": "21898308"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/12/21",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

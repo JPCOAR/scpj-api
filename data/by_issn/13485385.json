@@ -4,8 +4,12 @@
       "journal_id": "J001414",
       "titles": [
         {
-          "title": "インターカルチュラル：日本国際文化学会年報",
+          "title": "インターカルチュラル",
           "language": "ja"
+        },
+        {
+          "title": "Intercultural",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13485385"
+        },
+        {
+          "type": "print",
+          "issn": "13485385"
+        },
+        {
+          "type": "electronic",
+          "issn": "27584348"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

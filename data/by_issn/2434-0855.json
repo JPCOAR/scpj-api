@@ -1,23 +1,27 @@
 {
   "items": [
     {
-      "journal_id": "J002017",
+      "journal_id": "J002025",
       "titles": [
         {
-          "title": "日本関節病学会誌",
+          "title": "岩手医学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Iwate Medical Association",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Japanese journal of joint diseases",
+      "journal_title_alias": "The journal of the Iwate Medical Association",
       "journal_url": null,
       "issns": [
         {
           "type": "print",
-          "issn": "02873214"
+          "issn": "00213284"
         },
         {
           "type": "electronic",
-          "issn": "18849067"
+          "issn": "24340855"
         }
       ],
       "listed_in_doaj": null,
@@ -26,12 +30,12 @@
       "non_embargo_oa": null,
       "applicability": null,
       "society": {
-        "id": "S001766",
-        "name": "日本関節病学会",
+        "id": "S001773",
+        "name": "岩手医学会",
         "name_en": null,
-        "url": "http://jsjd.info/",
+        "url": "http://ima.iwate-med.ac.jp/",
         "contact_url": null,
-        "meikan_url": "https://gakkai.scj.go.jp/organizations/G00783"
+        "meikan_url": "https://gakkai.scj.go.jp/organizations/G00284"
       },
       "publisher_policy": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

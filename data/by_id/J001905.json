@@ -4,6 +4,10 @@
     {
       "title": "日本婦人科腫瘍学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Gynecological Oncology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13478559"
+    },
+    {
+      "type": "print",
+      "issn": "13478559"
+    },
+    {
+      "type": "electronic",
+      "issn": "24368156"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/03/08",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

@@ -6,6 +6,10 @@
         {
           "title": "産業衛生学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "SANGYO EISEIGAKU ZASSHI",
+          "language": "en"
         }
       ],
       "journal_title_alias": "(旧)産業医学",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.sanei.or.jp/publication/journal/index.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

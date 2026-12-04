@@ -6,9 +6,13 @@
         {
           "title": "日本小児放射線学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japanese Society of Pediatric Radiology",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of Japanese Society of Pediatric Radiology",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

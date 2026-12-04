@@ -4,6 +4,10 @@
     {
       "title": "日本放射線技術学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Radiological Technology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "03694305"
+    },
+    {
+      "type": "electronic",
+      "issn": "18814883"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.jsrt.or.jp/data/ronbun/magazine-toukou/toukou-01/",
   "cdjournal": null,
-  "updated_at": "2017/01/06",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

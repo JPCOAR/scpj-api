@@ -6,6 +6,10 @@
         {
           "title": "日本大腸肛門病学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Nihon Daicho Komonbyo Gakkai Zasshi",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/03/19",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

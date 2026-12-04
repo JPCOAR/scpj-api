@@ -6,6 +6,10 @@
         {
           "title": "学校保健研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of School Health",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03869598"
+        },
+        {
+          "type": "electronic",
+          "issn": "2434835X"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.jash-web.jp/journal/magazines/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

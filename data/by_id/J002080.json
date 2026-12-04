@@ -4,6 +4,10 @@
     {
       "title": "Journal of Oral Tissue Engineering",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Oral Tissue Engineering",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13489623"
+    },
+    {
+      "type": "electronic",
+      "issn": "18800823"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.jarde.jp/tt666.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

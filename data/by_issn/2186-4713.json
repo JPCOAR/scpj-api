@@ -6,6 +6,10 @@
         {
           "title": "農業経営研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Farm Management",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Farm Management",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/04",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

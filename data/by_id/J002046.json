@@ -4,6 +4,10 @@
     {
       "title": "Journal of Occupational Health",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Occupational Health",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://academic.oup.com/joh/pages/general-instructions?login=false",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

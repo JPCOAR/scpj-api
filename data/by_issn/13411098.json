@@ -6,6 +6,10 @@
         {
           "title": "Annals of Thoracic and Cardiovascular Surgery",
           "language": "ja"
+        },
+        {
+          "title": "Annals of Thoracic and Cardiovascular Surgery",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13411098"
+        },
+        {
+          "type": "electronic",
+          "issn": "21861005"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://atcs.jp/for-authors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

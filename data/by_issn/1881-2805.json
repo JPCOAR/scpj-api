@@ -6,6 +6,10 @@
         {
           "title": "膵臓",
           "language": "ja"
+        },
+        {
+          "title": "Suizo",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.suizou.org/magazine/toukou.htm",
       "cdjournal": null,
-      "updated_at": "2012/11/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

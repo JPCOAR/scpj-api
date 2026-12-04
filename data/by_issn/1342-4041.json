@@ -6,6 +6,10 @@
         {
           "title": "日本微生物資源学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Microbial Resources and Systematics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13424041"
+        },
+        {
+          "type": "print",
+          "issn": "13424041"
+        },
+        {
+          "type": "electronic",
+          "issn": "27592006"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/07",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

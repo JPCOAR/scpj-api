@@ -4,8 +4,12 @@
       "journal_id": "J001827",
       "titles": [
         {
-          "title": "Actinomycetologica",
+          "title": "日本放線菌学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Actinomycetologica",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09145818"
+        },
+        {
+          "type": "electronic",
+          "issn": "18816371"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

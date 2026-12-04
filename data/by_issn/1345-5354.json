@@ -6,6 +6,10 @@
         {
           "title": "医学物理",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Medical Physics (Igakubutsuri)",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13455354"
+        },
+        {
+          "type": "electronic",
+          "issn": "21869634"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.jsmp.org/jjmp/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

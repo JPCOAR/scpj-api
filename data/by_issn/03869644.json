@@ -6,9 +6,13 @@
         {
           "title": "医学教育",
           "language": "ja"
+        },
+        {
+          "title": "Medical Education (Japan)",
+          "language": "en"
         }
       ],
-      "journal_title_alias": null,
+      "journal_title_alias": "Igaku Kyoiku",
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/19",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

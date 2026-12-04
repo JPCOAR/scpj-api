@@ -4,6 +4,10 @@
     {
       "title": "九州歯科学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of the Kyushu Dental Society",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2014/05/02",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

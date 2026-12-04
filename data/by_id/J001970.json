@@ -4,9 +4,13 @@
     {
       "title": "日本消化器内視鏡学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "GASTROENTEROLOGICAL ENDOSCOPY",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "Gastroenterological Endoscopy",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.jges.net/medical/journal/japanese/contribution-rule",
   "cdjournal": null,
-  "updated_at": "2021/03/09",
+  "updated_at": "2026/12/03",
   "sheet_updated_at": null
 }

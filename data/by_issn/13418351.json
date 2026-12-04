@@ -6,6 +6,10 @@
         {
           "title": "家族看護学研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Research in Family Nursing",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13418351"
+        },
+        {
+          "type": "print",
+          "issn": "13418351"
+        },
+        {
+          "type": "electronic",
+          "issn": "27588424"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

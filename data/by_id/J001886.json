@@ -4,6 +4,10 @@
     {
       "title": "The Journal of Antibiotics",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of Antibiotics",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.nature.com/nature-portfolio/reprints-and-permissions",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

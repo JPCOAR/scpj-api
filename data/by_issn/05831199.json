@@ -4,8 +4,12 @@
       "journal_id": "J002089",
       "titles": [
         {
-          "title": "小児歯科学会雑誌",
+          "title": "小児歯科学雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Pediatric Dentistry",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "05831199"
+        },
+        {
+          "type": "electronic",
+          "issn": "21865078"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://oha1.heteml.net/jspd/form-pub/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

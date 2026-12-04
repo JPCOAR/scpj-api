@@ -2,8 +2,12 @@
   "journal_id": "J001852",
   "titles": [
     {
-      "title": "The Journal of reproduction and development",
+      "title": "Journal of Reproduction and Development",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Reproduction and Development",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://reproduction.jp/NewHP/image/JRD-IA_20180301.pdf",
   "cdjournal": null,
-  "updated_at": "2021/02/19",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

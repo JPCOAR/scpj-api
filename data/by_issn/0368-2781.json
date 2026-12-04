@@ -6,6 +6,10 @@
         {
           "title": "The Japanese Journal of Antibiotics",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Antibiotics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://jja-contents.wdc-jp.com/",
       "cdjournal": null,
-      "updated_at": "2021/01/22",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

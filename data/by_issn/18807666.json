@@ -6,9 +6,13 @@
         {
           "title": "日本消化器がん検診学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Gastrointestinal Cancer Screening",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of Gastrointestinal Cancer Screening",
+      "journal_title_alias": "Nihon Shoukaki Gan Kenshin Gakkai zasshi",
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jsgcs.or.jp/publication/magazine/index",
       "cdjournal": null,
-      "updated_at": "2021/01/07",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

@@ -4,8 +4,12 @@
       "journal_id": "J001864",
       "titles": [
         {
-          "title": "Journal of International Society of Life Information Science",
+          "title": "国際生命情報科学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of International Society of Life Information Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.islis.a-iri.org/journalJ/manualJ.htm#regulations",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]

@@ -31,9 +31,9 @@
       "applicability": null,
       "society": {
         "id": "S001574",
-        "name": "野生生物保護学会",
-        "name_en": null,
-        "url": null,
+        "name": "「野生生物と社会」学会",
+        "name_en": "Association of Wildlife and Human Society",
+        "url": "https://www.wildlife-humansociety.org/",
         "contact_url": null,
         "meikan_url": "https://gakkai.scj.go.jp/organizations/G01488"
       },
@@ -107,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/12/01",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

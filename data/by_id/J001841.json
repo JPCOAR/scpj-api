@@ -4,6 +4,10 @@
     {
       "title": "La mer",
       "language": "ja"
+    },
+    {
+      "title": "La mer",
+      "language": "en"
     }
   ],
   "journal_title_alias": "(旧)うみ",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.sfjo-lamer.org/doc/La_mer_information_for_contributors_ja_2019_06_27.pdf",
   "cdjournal": null,
-  "updated_at": "2015/02/15",
+  "updated_at": "2026/12/02",
   "sheet_updated_at": null
 }

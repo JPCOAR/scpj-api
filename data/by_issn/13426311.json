@@ -226,6 +226,10 @@
         {
           "title": "Microbes and Environments",
           "language": "ja"
+        },
+        {
+          "title": "Microbes and Environments",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -234,6 +238,10 @@
         {
           "type": "print",
           "issn": "13426311"
+        },
+        {
+          "type": "electronic",
+          "issn": "13474405"
         }
       ],
       "listed_in_doaj": null,
@@ -319,7 +327,7 @@
       ],
       "policy_url": "https://www.microbes-and-environments.jp/about/authors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

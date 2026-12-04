@@ -6,6 +6,10 @@
         {
           "title": "民族衛生",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Health and Human Ecology",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Health and Human Ecology",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jshhe.com/journal/toukou_kitei",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

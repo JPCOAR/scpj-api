@@ -6,6 +6,10 @@
         {
           "title": "蘇生",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Reanimatology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/05",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

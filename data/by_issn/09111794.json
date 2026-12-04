@@ -6,14 +6,22 @@
         {
           "title": "日本小児循環器学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Pediatric Cardiology and Cardiac Surgery",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Pediatric Cardiology and Cardiac Surgery",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "print",
           "issn": "09111794"
+        },
+        {
+          "type": "electronic",
+          "issn": "21872988"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/07/02",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

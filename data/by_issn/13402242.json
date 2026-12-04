@@ -6,9 +6,13 @@
         {
           "title": "日本腹部救急医学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Abdominal Emergency Medicine",
+          "language": "en"
         }
       ],
-      "journal_title_alias": null,
+      "journal_title_alias": "Nihon Fukubu Kyukyu Igakkai Zasshi",
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/04/26",
+      "updated_at": "2026/12/03",
       "sheet_updated_at": null
     }
   ]

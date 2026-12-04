@@ -6,6 +6,10 @@
         {
           "title": "The Journal of Physiological Sciences",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Physiological Sciences",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18806546"
+        },
+        {
+          "type": "electronic",
+          "issn": "18806562"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.sciencedirect.com/journal/the-journal-of-physiological-sciences/publish/guide-for-authors",
       "cdjournal": null,
-      "updated_at": "2025/12/09",
+      "updated_at": "2026/12/02",
       "sheet_updated_at": null
     }
   ]
