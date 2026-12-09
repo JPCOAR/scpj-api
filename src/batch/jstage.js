@@ -48,7 +48,7 @@
  *   ioa_oa_type           : OA種別（"フルOAモデル" / "ハイブリッドモデル" / "その他（OAタイプ備考参照）"）
  *   ioa_oa_type_notes     : OA種別備考（Free access の場合のみ "フリーアクセス"）
  *   ioa_location_ir_ok    : 機関リポジトリ等への即時公開 "OK" / "不可"
- *   ioa_embargo_months    : エンバーゴ月数（"None" → "0"、"6 months or less" → "6"）
+ *   ioa_embargo_months    : 出版社版のエンバーゴ月数（即時公開 "Permitted" → "0"、それ以外は null。embargo_period は使わない）
  *   ioa_policy_url        : OAポリシーのURL（oapolicy_url と同じ）
  */
 
@@ -109,15 +109,16 @@ function deriveLocationIrOk(permission) {
 }
 
 /**
- * embargo_period → 月数の文字列 / null
- *   "None" → "0"、"6 months or less" → "6"、"1 month or less" → "1"
- * @param {string} period
+ * 出版社版の機関リポジトリ等へのエンバーゴ月数 → "0" / null
+ *
+ * immediate_selfarchiving_permission が "Permitted"（即時公開可）なら 0 か月とする。
+ * embargo_period は使わない。実データでは "Permitted" なのに 6〜24 か月、
+ * "Not Permitted" なのに "None" の誌があり、機関リポジトリへの公開猶予ではなく
+ * J-STAGE 上の無料公開までの期間と考えられるため。
+ * @param {string} permission
  */
-function deriveEmbargoMonths(period) {
-  const p = period.toLowerCase();
-  if (p === 'none') return '0';
-  const m = p.match(/^(\d+)\s*months?\b/);
-  return m ? m[1] : null;
+function deriveEmbargoMonths(permission) {
+  return permission.toLowerCase() === 'permitted' ? '0' : null;
 }
 
 /**
@@ -200,7 +201,7 @@ async function parseJstageXml(xml) {
     ioa_oa_type:        oaType,
     ioa_oa_type_notes:  oaTypeNotes,
     ioa_location_ir_ok: deriveLocationIrOk(ioaPermission),
-    ioa_embargo_months: deriveEmbargoMonths(embargoPeriod),
+    ioa_embargo_months: deriveEmbargoMonths(ioaPermission),
     ioa_policy_url:     orNull(oapolicyUrl),
   };
 }
