@@ -6,6 +6,10 @@
         {
           "title": "障害科学研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Disability Sciences",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Disablitiy Sciences",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18815812"
+        },
+        {
+          "type": "electronic",
+          "issn": "24320714"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2017/02/28",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

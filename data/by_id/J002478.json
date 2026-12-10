@@ -4,6 +4,10 @@
     {
       "title": "加速器",
       "language": "ja"
+    },
+    {
+      "title": "Journal of the Particle Accelerator Society of Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13493833"
+    },
+    {
+      "type": "print",
+      "issn": "13493833"
+    },
+    {
+      "type": "electronic",
+      "issn": "24361488"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://www.pasj.jp/kaishi/tebiki.pdf",
   "cdjournal": null,
-  "updated_at": "2021/02/01",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

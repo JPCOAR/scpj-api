@@ -4,6 +4,10 @@
     {
       "title": "育療",
       "language": "ja"
+    },
+    {
+      "title": "ikuryo",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18815391"
+    },
+    {
+      "type": "print",
+      "issn": "18815391"
+    },
+    {
+      "type": "electronic",
+      "issn": "24365602"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://nihonikuryo.jp/book.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

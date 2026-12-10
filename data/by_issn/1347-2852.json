@@ -6,6 +6,10 @@
         {
           "title": "Journal of Asian Architecture and Building Engineering",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Asian Architecture and Building Engineering",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.aij.or.jp/jpn/databox/2009/20090811-2.pdf",
       "cdjournal": null,
-      "updated_at": "2018/01/25",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "宗教と社会",
           "language": "ja"
+        },
+        {
+          "title": "Religion and Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13424726"
+        },
+        {
+          "type": "electronic",
+          "issn": "24241601"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://jasrs.org/publication/journal_post.html",
       "cdjournal": null,
-      "updated_at": "2012/02/08",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

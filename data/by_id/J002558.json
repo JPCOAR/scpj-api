@@ -4,6 +4,10 @@
     {
       "title": "e-Journal of Soft Materials",
       "language": "ja"
+    },
+    {
+      "title": "e-Journal of Soft Materials",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": "http://www.srij.or.jp/ejsm/",
   "cdjournal": null,
-  "updated_at": "2010/10/01",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

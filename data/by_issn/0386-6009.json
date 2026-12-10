@@ -6,6 +6,10 @@
         {
           "title": "サイコアナリティカル英文学論叢",
           "language": "ja"
+        },
+        {
+          "title": "The journal of Psychoanalytical Study of English Language and Literature",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03866009"
+        },
+        {
+          "type": "electronic",
+          "issn": "18846386"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/02/19",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

@@ -4,8 +4,12 @@
       "journal_id": "J002237",
       "titles": [
         {
-          "title": "人間ドック",
+          "title": "人間ドック (Ningen Dock)",
           "language": "ja"
+        },
+        {
+          "title": "Official Journal of Japan Society of Ningen Dock",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Official Journal of Japan Society of Ningen Dock",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.ningen-dock.jp/journal_reprint/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

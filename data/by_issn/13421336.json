@@ -6,6 +6,10 @@
         {
           "title": "東北森林科学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Tohoku Journal of Forest Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13421336"
+        },
+        {
+          "type": "electronic",
+          "issn": "24241385"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/01/31",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

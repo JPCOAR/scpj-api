@@ -4,6 +4,10 @@
     {
       "title": "International Heart Journal",
       "language": "ja"
+    },
+    {
+      "title": "International Heart Journal",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://square.umin.ac.jp/ihj/",
   "cdjournal": null,
-  "updated_at": "2020/12/14",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

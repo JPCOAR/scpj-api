@@ -4,6 +4,10 @@
     {
       "title": "Journal of Computer Aided Chemistry",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Computer Aided Chemistry",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/02/10",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

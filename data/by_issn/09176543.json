@@ -6,6 +6,10 @@
         {
           "title": "国際保健医療",
           "language": "ja"
+        },
+        {
+          "title": "Kokusai Hoken Iryo (Journal of International Health)",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09176543"
+        },
+        {
+          "type": "electronic",
+          "issn": "24367559"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/03/05",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

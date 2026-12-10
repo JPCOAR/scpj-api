@@ -2,11 +2,11 @@
   "journal_id": "J002106",
   "titles": [
     {
-      "title": "Tohoku Mathematical Journal",
+      "title": "Tohoku Mathematical Journal, Second Series",
       "language": "ja"
     },
     {
-      "title": "Tohoku Mathematical Journal",
+      "title": "Tohoku Mathematical Journal, Second Series",
       "language": "en"
     }
   ],
@@ -105,6 +105,6 @@
   ],
   "policy_url": "http://www.math.tohoku.ac.jp/tmj/Jopenaccess.html,  http://www.math.tohoku.ac.jp/tmj/Eopenaccess.html",
   "cdjournal": null,
-  "updated_at": "2025/12/23",
+  "updated_at": "2026/12/04",
   "sheet_updated_at": null
 }

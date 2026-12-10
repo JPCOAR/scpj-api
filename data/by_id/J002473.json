@@ -2,8 +2,12 @@
   "journal_id": "J002473",
   "titles": [
     {
-      "title": "Studies in Applied Economics 応用経済学研究",
+      "title": "応用経済学研究",
       "language": "ja"
+    },
+    {
+      "title": "Studies in Applied Economics",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18829562"
+    },
+    {
+      "type": "print",
+      "issn": "18829562"
+    },
+    {
+      "type": "electronic",
+      "issn": "27589161"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/03/12",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

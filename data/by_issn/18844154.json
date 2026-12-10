@@ -6,6 +6,10 @@
         {
           "title": "PLANT MORPHOLOGY",
           "language": "ja"
+        },
+        {
+          "title": "PLANT MORPHOLOGY",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://square.umin.ac.jp/pl-morph/pages/plant-morphology.html",
       "cdjournal": null,
-      "updated_at": "2021/03/02",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "Current Herpetology",
           "language": "ja"
+        },
+        {
+          "title": "Current Herpetology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://herpetology.jp/CurHerp/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

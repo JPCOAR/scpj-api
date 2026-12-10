@@ -116,6 +116,10 @@
         {
           "title": "Progress of Theoretical Physics",
           "language": "ja"
+        },
+        {
+          "title": "Progress of Theoretical Physics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -124,6 +128,10 @@
         {
           "type": "print",
           "issn": "0033068X"
+        },
+        {
+          "type": "electronic",
+          "issn": "13474081"
         }
       ],
       "listed_in_doaj": null,
@@ -209,7 +217,7 @@
       ],
       "policy_url": "http://www2.yukawa.kyoto-u.ac.jp/~ptpwww/PTP-copyright-jpn.pdf",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

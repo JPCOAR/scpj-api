@@ -6,6 +6,10 @@
         {
           "title": "社会薬学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Social Pharmacy",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09110585"
+        },
+        {
+          "type": "electronic",
+          "issn": "21882754"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://shayaku.umin.jp/journal/kitei.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

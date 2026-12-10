@@ -4,8 +4,12 @@
       "journal_id": "J002353",
       "titles": [
         {
-          "title": "タイ研究",
+          "title": "年報タイ研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Thai Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "18832121"
+        },
+        {
+          "type": "print",
+          "issn": "18832121"
+        },
+        {
+          "type": "electronic",
+          "issn": "27590291"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

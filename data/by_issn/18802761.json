@@ -6,6 +6,10 @@
         {
           "title": "日本LCA学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Life Cycle Assessment, Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18802761"
+        },
+        {
+          "type": "electronic",
+          "issn": "18810519"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.ilcaj.org/lcahp/letters.php#sec_2",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

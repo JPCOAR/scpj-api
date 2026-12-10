@@ -6,6 +6,10 @@
         {
           "title": "STRUCTURAL ENGINEERING / EARTHQUAKE ENGINEERING",
           "language": "ja"
+        },
+        {
+          "title": "STRUCTURAL ENGINEERING / EARTHQUAKE ENGINEERING",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "02898063"
+        },
+        {
+          "type": "electronic",
+          "issn": "18823424"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.jsce.or.jp/rules/files/2-G1-3.pdf",
       "cdjournal": null,
-      "updated_at": "2015/03/20",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

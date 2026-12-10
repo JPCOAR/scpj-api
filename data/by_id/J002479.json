@@ -4,6 +4,10 @@
     {
       "title": "家族心理学研究",
       "language": "ja"
+    },
+    {
+      "title": "japanese journal of family psychology",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Family Psychology",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09150625"
+    },
+    {
+      "type": "electronic",
+      "issn": "27583805"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://jafp-web.org/about/rules",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

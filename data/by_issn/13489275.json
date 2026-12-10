@@ -6,6 +6,10 @@
         {
           "title": "小学校英語教育学会紀要",
           "language": "ja"
+        },
+        {
+          "title": "JES BULLETIN",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13489275"
+        },
+        {
+          "type": "electronic",
+          "issn": "24330787"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/08/05",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     },
     {

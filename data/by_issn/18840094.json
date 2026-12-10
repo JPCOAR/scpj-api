@@ -6,6 +6,10 @@
         {
           "title": "スポーツマネジメント研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Sport Management",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Sport Management",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jasm.smoosy.atlas.jp/ja/regulations_aj",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "Journal of Surface Analysis",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Surface Analysis",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.sasj.jp/JSA/jpn-index.html#toukou",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

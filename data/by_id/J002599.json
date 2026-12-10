@@ -4,6 +4,10 @@
     {
       "title": "日本補助犬科学研究",
       "language": "ja"
+    },
+    {
+      "title": "Nippon Hojyoken Kagaku Kenkyu",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of service dog research",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.jssdr.net/journal-kitei.html",
   "cdjournal": null,
-  "updated_at": "2010/11/02",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

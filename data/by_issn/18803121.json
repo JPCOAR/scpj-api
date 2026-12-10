@@ -6,6 +6,10 @@
         {
           "title": "日本フルードパワーシステム学会論文集",
           "language": "ja"
+        },
+        {
+          "title": "TRANSACTIONS OF THE JAPAN FLUID POWER SYSTEM SOCIETY",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Transactions of The Japan Fluid Power System Society",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.jfps.jp/DL/ronbun_kitei.pdf",
       "cdjournal": null,
-      "updated_at": "2021/02/26",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

@@ -4,6 +4,10 @@
     {
       "title": "ジオシンセティックス論文集",
       "language": "ja"
+    },
+    {
+      "title": "Geosynthetics Engineering Journal",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Geosynthetics Engineering Journal",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/02/08",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

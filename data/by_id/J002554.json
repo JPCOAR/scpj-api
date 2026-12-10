@@ -2,8 +2,12 @@
   "journal_id": "J002554",
   "titles": [
     {
-      "title": "レコード・マネジメント : 記録管理学会誌",
+      "title": "レコード・マネジメント",
       "language": "ja"
+    },
+    {
+      "title": "Records Management",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09154787"
+    },
+    {
+      "type": "electronic",
+      "issn": "24241954"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/09/27",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

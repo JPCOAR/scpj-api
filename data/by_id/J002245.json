@@ -4,6 +4,10 @@
     {
       "title": "ビジネス実務論集",
       "language": "ja"
+    },
+    {
+      "title": "Applied Business Studies Review",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18811221"
+    },
+    {
+      "type": "print",
+      "issn": "18811221"
+    },
+    {
+      "type": "electronic",
+      "issn": "24364142"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://www.jsabs.gr.jp/publications/journal/guidelines/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

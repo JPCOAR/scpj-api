@@ -6,6 +6,10 @@
         {
           "title": "水泳水中運動科学",
           "language": "ja"
+        },
+        {
+          "title": "Japanese journal of sciences in swimming and water exercise",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://swex.jp/info/copyright_law/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

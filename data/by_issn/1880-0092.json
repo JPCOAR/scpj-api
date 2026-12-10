@@ -6,6 +6,10 @@
         {
           "title": "景観生態学",
           "language": "ja"
+        },
+        {
+          "title": "Landscape Ecology and Management",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jale-japan.org/landscape_ecology_posting_regulations-2/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

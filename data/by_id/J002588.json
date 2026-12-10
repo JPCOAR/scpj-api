@@ -4,6 +4,10 @@
     {
       "title": "Bird Research",
       "language": "ja"
+    },
+    {
+      "title": "Bird Research",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.bird-research.jp/1_kenkyu/index_toko.html",
   "cdjournal": null,
-  "updated_at": "2021/01/26",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

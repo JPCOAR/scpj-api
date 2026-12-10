@@ -6,6 +6,10 @@
         {
           "title": "語用論研究",
           "language": "ja"
+        },
+        {
+          "title": "Studies in Pragmatics",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Studies in Pragmatics",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13457365"
+        },
+        {
+          "type": "print",
+          "issn": "13457365"
+        },
+        {
+          "type": "electronic",
+          "issn": "27593363"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/12/15",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

@@ -6,11 +6,19 @@
         {
           "title": "JSIAM Letters",
           "language": "ja"
+        },
+        {
+          "title": "JSIAM Letters",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
       "journal_url": null,
       "issns": [
+        {
+          "type": "print",
+          "issn": "18830609"
+        },
         {
           "type": "electronic",
           "issn": "18830617"
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://jsiam.org/outline/regulations/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

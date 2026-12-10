@@ -4,6 +4,10 @@
     {
       "title": "比較内分泌学",
       "language": "ja"
+    },
+    {
+      "title": "Comparative Endocrinology",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Comparative endocrinology",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://jsce1975.jp/newsletter.php",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

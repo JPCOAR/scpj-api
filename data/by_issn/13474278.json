@@ -4,8 +4,12 @@
       "journal_id": "J002360",
       "titles": [
         {
-          "title": "日本総合学術学会誌",
+          "title": "総合学術学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Society for Interdisciplinary Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13474278"
+        },
+        {
+          "type": "print",
+          "issn": "13474278"
+        },
+        {
+          "type": "electronic",
+          "issn": "24358649"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://home.hiroshima-u.ac.jp/ishihara/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

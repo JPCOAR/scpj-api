@@ -2,8 +2,12 @@
   "journal_id": "J002195",
   "titles": [
     {
-      "title": "都市学研究",
+      "title": "都市学研究 : 北海道都市地域学会研究論文集",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Urban Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13433261"
+    },
+    {
+      "type": "print",
+      "issn": "13433261"
+    },
+    {
+      "type": "electronic",
+      "issn": "24367060"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/05/06",
+  "updated_at": "2026/12/04",
   "sheet_updated_at": null
 }

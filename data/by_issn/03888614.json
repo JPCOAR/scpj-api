@@ -6,6 +6,10 @@
         {
           "title": "林業経済",
           "language": "ja"
+        },
+        {
+          "title": "FOREST ECONOMY",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03888614"
+        },
+        {
+          "type": "electronic",
+          "issn": "21896801"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.foeri.org/keizaishi.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

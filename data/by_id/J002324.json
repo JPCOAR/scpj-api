@@ -2,8 +2,12 @@
   "journal_id": "J002324",
   "titles": [
     {
-      "title": "観光ホスピタリティ教育（Annals of Tourism & Hospitality Education)",
+      "title": "観光ホスピタリティ教育",
       "language": "ja"
+    },
+    {
+      "title": "Annals of Tourism & Hospitality Education",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://jsthe.org/wp-content/themes/theme_clm1/images/doc/tokokitei.pdf",
   "cdjournal": null,
-  "updated_at": "2021/03/04",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

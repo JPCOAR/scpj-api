@@ -4,6 +4,10 @@
     {
       "title": "大阪体育学研究",
       "language": "ja"
+    },
+    {
+      "title": "OSAKA RESERCH JOURNAL OF PHYSICAL EDUCATION",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "09134212"
+    },
+    {
+      "type": "print",
+      "issn": "09134212"
+    },
+    {
+      "type": "electronic",
+      "issn": "2758187X"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/03/05",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

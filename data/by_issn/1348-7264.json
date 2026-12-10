@@ -6,6 +6,10 @@
         {
           "title": "認知心理学研究",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Cognitive Psychology",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The Japanese Journal of Cognitive Psychology",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://cogpsy.jp/journal/rules",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

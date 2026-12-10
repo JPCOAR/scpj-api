@@ -6,6 +6,10 @@
         {
           "title": "PSYCHOLOGIA",
           "language": "ja"
+        },
+        {
+          "title": "PSYCHOLOGIA",
+          "language": "en"
         }
       ],
       "journal_title_alias": "プシコロギア",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://psychologia.ifohs.kyoto-u.ac.jp/submissions_instruction-for-authors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

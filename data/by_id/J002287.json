@@ -2,8 +2,12 @@
   "journal_id": "J002287",
   "titles": [
     {
-      "title": "JACET関西紀要",
+      "title": "JACET関西支部紀要",
       "language": "ja"
+    },
+    {
+      "title": "JACET Kansai Journal",
+      "language": "en"
     }
   ],
   "journal_title_alias": "JACET Kansai Journal",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18802281"
+    },
+    {
+      "type": "print",
+      "issn": "18802281"
+    },
+    {
+      "type": "electronic",
+      "issn": "27591999"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.jacet-kansai.org/journal.html",
   "cdjournal": null,
-  "updated_at": "2021/02/12",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

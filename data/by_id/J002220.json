@@ -2,8 +2,12 @@
   "journal_id": "J002220",
   "titles": [
     {
-      "title": "Hikobia",
+      "title": "ヒコビア",
       "language": "ja"
+    },
+    {
+      "title": "Hikobia",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "00467413"
+    },
+    {
+      "type": "electronic",
+      "issn": "27589994"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://www.digital-museum.hiroshima-u.ac.jp/~main/index.php/Contribution_rule",
   "cdjournal": null,
-  "updated_at": "2021/03/01",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

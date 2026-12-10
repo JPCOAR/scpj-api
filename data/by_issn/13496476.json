@@ -6,6 +6,10 @@
         {
           "title": "SOLA",
           "language": "ja"
+        },
+        {
+          "title": "SOLA",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": "http://www.metsoc.jp/teikan/MSJ_kitei_copyrightpolicy.pdf",
       "cdjournal": null,
-      "updated_at": "2014/12/08",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

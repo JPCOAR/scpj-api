@@ -4,6 +4,10 @@
     {
       "title": "昭和病院雑誌",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of Showa Hospital",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/11/02",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

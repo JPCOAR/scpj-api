@@ -6,6 +6,10 @@
         {
           "title": "セメント・コンクリート論文集",
           "language": "ja"
+        },
+        {
+          "title": "Cement Science and Concrete Technology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09163182"
+        },
+        {
+          "type": "electronic",
+          "issn": "21873313"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.jcassoc.or.jp/cement/4pdf/ji2a_2023_02.pdf",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

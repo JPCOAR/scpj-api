@@ -6,6 +6,10 @@
         {
           "title": "日本歌謡研究",
           "language": "ja"
+        },
+        {
+          "title": "Nippon Kayo Kenkyu",
+          "language": "en"
         }
       ],
       "journal_title_alias": "NIPPON KAYO KENKYU",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jstage.jst.go.jp/browse/kayo/-char/ja",
       "cdjournal": null,
-      "updated_at": "2021/02/22",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

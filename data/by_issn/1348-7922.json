@@ -6,6 +6,10 @@
         {
           "title": "日本補完代替医療学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Complementary and Alternative Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Complementary and Alternative Medicine",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.jcam-net.jp/shoseki/data/kitei.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/02",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

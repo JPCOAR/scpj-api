@@ -6,6 +6,10 @@
         {
           "title": "音楽医療研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Medical Music Therapy",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": "https://plaza.umin.ac.jp/jmmusic/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

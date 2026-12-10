@@ -4,6 +4,10 @@
     {
       "title": "英語コーパス研究",
       "language": "ja"
+    },
+    {
+      "title": "English Corpus Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": "English Corpus Studies",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "1340301X"
+    },
+    {
+      "type": "print",
+      "issn": "1340301X"
+    },
+    {
+      "type": "electronic",
+      "issn": "27595676"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://jaecs.com/jnl/jnl_kitei.pdf",
   "cdjournal": null,
-  "updated_at": "2020/12/14",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

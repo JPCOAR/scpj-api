@@ -4,6 +4,10 @@
     {
       "title": "バイオフィリア リハビリテーション研究",
       "language": "ja"
+    },
+    {
+      "title": "Biophilia Rehabilitation Journal",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.biophilia.info/journal/kitei2003802.pdf",
   "cdjournal": null,
-  "updated_at": "2012/12/16",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

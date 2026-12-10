@@ -4,6 +4,10 @@
     {
       "title": "Journal of Signal Processing",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Signal Processing",
+      "language": "en"
     }
   ],
   "journal_title_alias": "信号処理",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.risp.jp/",
   "cdjournal": null,
-  "updated_at": "2021/02/10",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

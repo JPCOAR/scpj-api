@@ -6,6 +6,10 @@
         {
           "title": "社会技術研究論文集",
           "language": "ja"
+        },
+        {
+          "title": "SOCIOTECHNICA",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://shakai-gijutsu.org/journal_docs/regulation.pdf",
       "cdjournal": null,
-      "updated_at": "2010/09/10",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "電気加工学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of The Japan Society of Electrical Machining Engineers",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.jseme.or.jp/document/publication/kaishi/youkou.pdf",
       "cdjournal": null,
-      "updated_at": "2013/03/22",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

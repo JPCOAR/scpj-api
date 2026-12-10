@@ -6,6 +6,10 @@
         {
           "title": "VR医学",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal for Medical Virtual Reality",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jsmvr.org/%E6%8A%95%E7%A8%BF%E8%A6%8F%E5%AE%9A",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

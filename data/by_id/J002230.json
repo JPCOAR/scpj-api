@@ -2,8 +2,12 @@
   "journal_id": "J002230",
   "titles": [
     {
-      "title": "トラウマティック・ストレス : 日本トラウマティック・ストレス学会誌",
+      "title": "トラウマティック・ストレス",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Traumatic Stress",
+      "language": "en"
     }
   ],
   "journal_title_alias": "JSTSS JOURNAL",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13480944"
+    },
+    {
+      "type": "print",
+      "issn": "13480944"
+    },
+    {
+      "type": "electronic",
+      "issn": "2759811X"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://www.jstss.org/journals/",
   "cdjournal": null,
-  "updated_at": "2021/02/03",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

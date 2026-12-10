@@ -6,6 +6,10 @@
         {
           "title": "活断層研究",
           "language": "ja"
+        },
+        {
+          "title": "Active Fault Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09181024"
+        },
+        {
+          "type": "electronic",
+          "issn": "21865337"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/04/01",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

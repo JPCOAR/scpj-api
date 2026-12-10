@@ -6,6 +6,10 @@
         {
           "title": "法と心理",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Law and Psychology",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Law and Psychology",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jslp.jp/journal/page/2",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

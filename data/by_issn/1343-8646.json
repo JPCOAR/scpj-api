@@ -6,6 +6,10 @@
         {
           "title": "日本雨水資源化システム学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Rainwater Catchment Systems",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of rainwater catchment systems",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://rain.jp/contribute/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

@@ -4,6 +4,10 @@
     {
       "title": "リハビリテーション連携科学",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Comprehensive Rehabilitation",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Japanese Journal of Cmprehensive Rehabilitation",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18807348"
+    },
+    {
+      "type": "print",
+      "issn": "18807348"
+    },
+    {
+      "type": "electronic",
+      "issn": "24357111"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.reha-renkei.org/activity/journal/research-journal.html",
   "cdjournal": null,
-  "updated_at": "2020/05/29",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

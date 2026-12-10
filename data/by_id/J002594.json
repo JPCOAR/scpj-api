@@ -4,6 +4,10 @@
     {
       "title": "医療の質・安全学会誌",
       "language": "ja"
+    },
+    {
+      "title": "The Japanese Journal of Quality and Safety in Healthcare",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://jsqsh.jp/journal",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

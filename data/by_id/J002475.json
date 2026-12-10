@@ -4,6 +4,10 @@
     {
       "title": "日本オーラル・ヒストリー研究",
       "language": "ja"
+    },
+    {
+      "title": "Japan oral history review",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/02",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

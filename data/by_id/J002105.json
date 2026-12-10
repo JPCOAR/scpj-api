@@ -4,6 +4,10 @@
     {
       "title": "爬虫両棲類学会報",
       "language": "ja"
+    },
+    {
+      "title": "BULLETIN OF THE HERPETOLOGICAL SOCIETY OF JAPAN",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2016/12/06",
+  "updated_at": "2026/12/04",
   "sheet_updated_at": null
 }

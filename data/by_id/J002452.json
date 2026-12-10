@@ -4,6 +4,10 @@
     {
       "title": "ニュージーランド研究",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of New Zealand Studies in Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of New Zealand Studies in Japan",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18815197"
+    },
+    {
+      "type": "print",
+      "issn": "18815197"
+    },
+    {
+      "type": "electronic",
+      "issn": "27590313"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/12/22",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

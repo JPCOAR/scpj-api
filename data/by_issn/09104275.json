@@ -4,8 +4,12 @@
       "journal_id": "J002470",
       "titles": [
         {
-          "title": "英語表現研究(紀要)",
+          "title": "英語表現研究",
           "language": "ja"
+        },
+        {
+          "title": "English Usage and Style",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09104275"
+        },
+        {
+          "type": "electronic",
+          "issn": "24349151"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

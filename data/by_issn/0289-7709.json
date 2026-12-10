@@ -4,8 +4,12 @@
       "journal_id": "J002412",
       "titles": [
         {
-          "title": "MATERIAL TECHNOLOGY　材料技術",
+          "title": "材料技術",
           "language": "ja"
+        },
+        {
+          "title": "MATERIAL TECHNOLOGY",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "02897709"
+        },
+        {
+          "type": "print",
+          "issn": "02897709"
+        },
+        {
+          "type": "electronic",
+          "issn": "24367338"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://www.jrimt.jp/Journal/SubmissionRules/SubmissionRules.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

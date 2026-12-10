@@ -6,6 +6,10 @@
         {
           "title": "日本未病システム学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Japan Mibyou System Association",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13475541"
+        },
+        {
+          "type": "electronic",
+          "issn": "21852162"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

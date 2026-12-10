@@ -6,6 +6,10 @@
         {
           "title": "現代社会学理論研究",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Studies in Contemporary Sociological Theory",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "18817467"
+        },
+        {
+          "type": "print",
+          "issn": "18817467"
+        },
+        {
+          "type": "electronic",
+          "issn": "24349097"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://sst-j.com/?page_id=140",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

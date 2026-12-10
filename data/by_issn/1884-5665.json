@@ -4,8 +4,12 @@
       "journal_id": "J002186",
       "titles": [
         {
-          "title": "有機農業研究（Organic Agriculture Science）",
+          "title": "有機農業研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Organic Agriculture Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18845665"
+        },
+        {
+          "type": "electronic",
+          "issn": "24346217"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

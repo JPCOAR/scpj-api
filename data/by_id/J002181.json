@@ -4,6 +4,10 @@
     {
       "title": "中部森林研究",
       "language": "ja"
+    },
+    {
+      "title": "Chubu Forestry Research",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "1342971X"
+    },
+    {
+      "type": "print",
+      "issn": "1342971X"
+    },
+    {
+      "type": "electronic",
+      "issn": "27591522"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/12/29",
+  "updated_at": "2026/12/04",
   "sheet_updated_at": null
 }

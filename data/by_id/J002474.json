@@ -4,6 +4,10 @@
     {
       "title": "応用老年学",
       "language": "ja"
+    },
+    {
+      "title": "Applied Gerontology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18826245"
+    },
+    {
+      "type": "print",
+      "issn": "18826245"
+    },
+    {
+      "type": "electronic",
+      "issn": "27594556"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.sag-j.org/organ/",
   "cdjournal": null,
-  "updated_at": "2012/01/18",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

@@ -4,6 +4,10 @@
     {
       "title": "関西フランス語フランス文学",
       "language": "ja"
+    },
+    {
+      "title": "Studies of French Language and Literature in Kansai",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Etudes de langue et littérature françaises du Kansai",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/02/19",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

@@ -6,6 +6,10 @@
         {
           "title": "IPSJ Transactions on Bioinformatics",
           "language": "ja"
+        },
+        {
+          "title": "IPSJ Transactions on Bioinformatics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": "http://www.ipsj.or.jp/copyright/ronbun/index.html",
       "cdjournal": null,
-      "updated_at": "2014/01/08",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]

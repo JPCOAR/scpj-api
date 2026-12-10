@@ -6,6 +6,10 @@
         {
           "title": "室内環境",
           "language": "ja"
+        },
+        {
+          "title": "Indoor Environment",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Indoor Environment",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.siej.org/sub/toukou.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

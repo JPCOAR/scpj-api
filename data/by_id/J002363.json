@@ -4,6 +4,10 @@
     {
       "title": "日本暖地畜産学会報",
       "language": "ja"
+    },
+    {
+      "title": "Nihon Danchi Chikusan Gakkaihou",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "2185081X"
+    },
+    {
+      "type": "electronic",
+      "issn": "21851670"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/12/10",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

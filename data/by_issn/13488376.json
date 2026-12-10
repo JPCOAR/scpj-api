@@ -6,6 +6,10 @@
         {
           "title": "総合観光研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Tourism Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13488376"
+        },
+        {
+          "type": "print",
+          "issn": "13488376"
+        },
+        {
+          "type": "electronic",
+          "issn": "24361011"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://sogokanko.jimdofree.com/%E5%AD%A6%E4%BC%9A%E8%AA%8C/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

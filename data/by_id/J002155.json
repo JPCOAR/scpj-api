@@ -2,8 +2,12 @@
   "journal_id": "J002155",
   "titles": [
     {
-      "title": "中部英文学",
+      "title": "英文学研究　支部統合号",
       "language": "ja"
+    },
+    {
+      "title": "Studies in English Literature: Regional Branches Combined Issue",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "18837115"
+    },
+    {
+      "type": "electronic",
+      "issn": "24242446"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/12/26",
+  "updated_at": "2026/12/04",
   "sheet_updated_at": null
 }

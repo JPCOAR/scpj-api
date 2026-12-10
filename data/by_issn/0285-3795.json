@@ -4,8 +4,12 @@
       "journal_id": "J002254",
       "titles": [
         {
-          "title": "日本フランス語フランス文学会中部支部研究報告集",
+          "title": "日本フランス語フランス文学会中部支部研究論集",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin Annuel de la Societe de la Langue et Litterature Francaises du Chubu",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "02853795"
+        },
+        {
+          "type": "electronic",
+          "issn": "24332887"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/07/01",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

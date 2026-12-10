@@ -4,6 +4,10 @@
     {
       "title": "生活衛生",
       "language": "ja"
+    },
+    {
+      "title": "SEIKATSU EISEI (Journal of Urban Living and Health Association)",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/11/01",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

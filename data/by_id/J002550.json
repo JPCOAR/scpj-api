@@ -4,6 +4,10 @@
     {
       "title": "リアルオプション研究",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Real Options and Strategy",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Real Options and Strategy",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://realopn.jp/prep_page7.htm",
   "cdjournal": null,
-  "updated_at": "2016/02/08",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

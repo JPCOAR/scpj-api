@@ -4,6 +4,10 @@
     {
       "title": "近代日本の創造史",
       "language": "ja"
+    },
+    {
+      "title": "Kindai Nippon no Sohzohshi",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/01/09",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

@@ -4,8 +4,12 @@
       "journal_id": "J002332",
       "titles": [
         {
-          "title": "環境毒性学会誌（Jpn.J.Envirn.Toxicol）",
+          "title": "環境毒性学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Environmental Toxicology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://jset.jp/about/rule/20241225.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

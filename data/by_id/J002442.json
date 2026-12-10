@@ -4,6 +4,10 @@
     {
       "title": "東欧史研究",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of East European Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://sites.google.com/site/tououshi/journal",
   "cdjournal": null,
-  "updated_at": "2021/01/22",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

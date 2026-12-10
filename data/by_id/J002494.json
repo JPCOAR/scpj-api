@@ -4,6 +4,10 @@
     {
       "title": "Mammal Study",
       "language": "ja"
+    },
+    {
+      "title": "Mammal Study",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/02/25",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

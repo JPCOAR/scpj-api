@@ -6,6 +6,10 @@
         {
           "title": "アンサンブル",
           "language": "ja"
+        },
+        {
+          "title": "Ensemble",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2020/12/17",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

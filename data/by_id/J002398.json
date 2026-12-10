@@ -4,6 +4,10 @@
     {
       "title": "芸術工学会誌",
       "language": "ja"
+    },
+    {
+      "title": "design research",
+      "language": "en"
     }
   ],
   "journal_title_alias": "design research",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13423061"
+    },
+    {
+      "type": "electronic",
+      "issn": "2433281X"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/12/19",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

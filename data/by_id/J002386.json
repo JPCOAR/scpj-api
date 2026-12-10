@@ -4,6 +4,10 @@
     {
       "title": "環境芸術",
       "language": "ja"
+    },
+    {
+      "title": "Environmental Art and Design",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "21854483"
+    },
+    {
+      "type": "electronic",
+      "issn": "24321990"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/10/31",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

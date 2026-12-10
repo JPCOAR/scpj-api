@@ -6,6 +6,10 @@
         {
           "title": "人間環境学研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Human Environmental Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Human Environmental Studies",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/01/26",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

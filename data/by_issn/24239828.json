@@ -6,6 +6,10 @@
         {
           "title": "日本健康医学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF JAPAN HEALTH MEDICINE ASSOCIATION",
+          "language": "en"
         }
       ],
       "journal_title_alias": "JOURNAL  OF  JAPAN  HEALTH  MEDICINE  ASSOCIATION",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jhma.jp/",
       "cdjournal": null,
-      "updated_at": "2021/02/15",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

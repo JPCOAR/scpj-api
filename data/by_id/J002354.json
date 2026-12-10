@@ -4,6 +4,10 @@
     {
       "title": "K-ABCアセスメント研究",
       "language": "ja"
+    },
+    {
+      "title": "K-ABC asesumento kenkyuu",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "21861609"
+    },
+    {
+      "type": "print",
+      "issn": "21861609"
+    },
+    {
+      "type": "electronic",
+      "issn": "27587940"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/03",
+  "updated_at": "2026/12/07",
   "sheet_updated_at": null
 }

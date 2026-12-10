@@ -6,6 +6,10 @@
         {
           "title": "カミュ研究",
           "language": "ja"
+        },
+        {
+          "title": "Etudes camusiennes",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Études camusiennes",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13415514"
+        },
+        {
+          "type": "print",
+          "issn": "13415514"
+        },
+        {
+          "type": "electronic",
+          "issn": "27583287"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "Neurosurgical Emergency",
           "language": "ja"
+        },
+        {
+          "title": "NEUROSURGICAL EMERGENCY",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13426214"
+        },
+        {
+          "type": "electronic",
+          "issn": "24340561"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/02",
+      "updated_at": "2026/12/07",
       "sheet_updated_at": null
     }
   ]

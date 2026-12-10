@@ -6,6 +6,10 @@
         {
           "title": "生物学史研究",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of the History of Biology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03869539"
+        },
+        {
+          "type": "electronic",
+          "issn": "2433734X"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.ns.kogakuin.ac.jp/~ft12153/hisbio/tokokitei2018.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/10",
+      "updated_at": "2026/12/04",
       "sheet_updated_at": null
     }
   ]

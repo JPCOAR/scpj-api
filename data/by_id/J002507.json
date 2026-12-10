@@ -4,6 +4,10 @@
     {
       "title": "Journal of Computational Science and Technology",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Computational Science and Technology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": "http://www.jsme.or.jp/publish/yoko/kyodaku.pdf",
   "cdjournal": null,
-  "updated_at": "2018/06/22",
+  "updated_at": "2026/12/08",
   "sheet_updated_at": null
 }

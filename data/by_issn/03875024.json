@@ -4,8 +4,12 @@
       "journal_id": "J002520",
       "titles": [
         {
-          "title": "日本機械学會論文集 C編",
+          "title": "日本機械学会論文集 C編",
           "language": "ja"
+        },
+        {
+          "title": "Transactions of the Japan Society of Mechanical Engineers Series C",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03875024"
+        },
+        {
+          "type": "electronic",
+          "issn": "18848354"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.jsme.or.jp/publish/yoko/kyodaku.pdf",
       "cdjournal": null,
-      "updated_at": "2018/06/22",
+      "updated_at": "2026/12/08",
       "sheet_updated_at": null
     }
   ]
