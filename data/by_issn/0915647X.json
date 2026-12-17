@@ -6,6 +6,10 @@
         {
           "title": "日本ファジィ学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Society for Fuzzy Theory and Systems",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Japan Society for Fuzzy Theory and Systems",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "0915647X"
+        },
+        {
+          "type": "electronic",
+          "issn": "24329932"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.j-soft.org/post/tyosakukenkitei",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

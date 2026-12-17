@@ -4,6 +4,10 @@
     {
       "title": "西日本皮膚科",
       "language": "ja"
+    },
+    {
+      "title": "The Nishinihon Journal of Dermatology",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.west-derma.com/journal/regulation/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

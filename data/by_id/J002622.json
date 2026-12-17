@@ -2,8 +2,12 @@
   "journal_id": "J002622",
   "titles": [
     {
-      "title": "JNET Journal of Neuroendovascular Therapy",
+      "title": "Journal of Neuroendovascular Therapy",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Neuroendovascular Therapy",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.jnet-ejournal.org/en/policy/",
   "cdjournal": null,
-  "updated_at": "2023/03/07",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

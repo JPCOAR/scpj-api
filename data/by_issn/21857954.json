@@ -6,6 +6,10 @@
         {
           "title": "生物と気象",
           "language": "ja"
+        },
+        {
+          "title": "Climate in Biosphere",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Climate in Biosphere",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/06/04",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

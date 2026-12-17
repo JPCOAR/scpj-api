@@ -4,14 +4,22 @@
     {
       "title": "運動障害",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of Movement Disorder and Disability",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "The Journal of movement disorder and disability",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
       "type": "print",
       "issn": "09175601"
+    },
+    {
+      "type": "electronic",
+      "issn": "27587223"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/03/01",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

@@ -4,14 +4,26 @@
     {
       "title": "関係性の教育学",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of Engaged Pedagogy",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "The Journal of Engaged Pedagogy",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
       "type": "linking",
       "issn": "13490206"
+    },
+    {
+      "type": "print",
+      "issn": "13490206"
+    },
+    {
+      "type": "electronic",
+      "issn": "2436780X"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://epajapan.jimdofree.com/%E5%AD%A6%E4%BC%9A%E8%AA%8Cjournal/",
   "cdjournal": null,
-  "updated_at": "2021/01/12",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

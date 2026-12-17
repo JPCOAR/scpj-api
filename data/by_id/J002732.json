@@ -4,6 +4,10 @@
     {
       "title": "日本感染看護学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japanese Society of Nursing Care and Infection Control",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13479857"
+    },
+    {
+      "type": "print",
+      "issn": "13479857"
+    },
+    {
+      "type": "electronic",
+      "issn": "27605124"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/02/22",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

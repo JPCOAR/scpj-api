@@ -6,6 +6,10 @@
         {
           "title": "日本ハンドセラピィ学会誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Japan Hand Therapy Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "18807380"
+        },
+        {
+          "type": "print",
+          "issn": "18807380"
+        },
+        {
+          "type": "electronic",
+          "issn": "21898855"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/01/31",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

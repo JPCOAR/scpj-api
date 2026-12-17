@@ -4,6 +4,10 @@
     {
       "title": "環境と安全",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Environment and Safety",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Environment and Safety",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "18844375"
+    },
+    {
+      "type": "electronic",
+      "issn": "21863725"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "https://www.daikankyo.org/academic_journal/enviroment_safety_JP.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

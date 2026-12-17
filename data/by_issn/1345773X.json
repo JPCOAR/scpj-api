@@ -6,6 +6,10 @@
         {
           "title": "日本母性看護学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Society of Maternity Nursing",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "1345773X"
+        },
+        {
+          "type": "print",
+          "issn": "1345773X"
+        },
+        {
+          "type": "electronic",
+          "issn": "24346187"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/06/08",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

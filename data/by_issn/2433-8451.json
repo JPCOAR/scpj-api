@@ -6,6 +6,10 @@
         {
           "title": "作業療法の実践と科学",
           "language": "ja"
+        },
+        {
+          "title": "Practice and science of occupational therapy",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Practice and Science of Occupational Therapy",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2020/12/07",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

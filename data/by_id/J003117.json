@@ -4,6 +4,10 @@
     {
       "title": "Advanced Biomedical Engineering",
       "language": "ja"
+    },
+    {
+      "title": "Advanced Biomedical Engineering",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/01/28",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

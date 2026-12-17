@@ -6,6 +6,10 @@
         {
           "title": "日本口腔診断学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Oral Diagnosis / Oral Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese Journal of Oral Diagnosis/Oral Medicine",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jsodom.org/journal/instructions-for-authors/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

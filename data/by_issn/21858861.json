@@ -6,6 +6,10 @@
         {
           "title": "日本女性医学学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of The Japan Society for Menopause and Women's Health",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "21858861"
+        },
+        {
+          "type": "print",
+          "issn": "21858861"
+        },
+        {
+          "type": "electronic",
+          "issn": "27604462"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "http://www.jmwh.jp/n-kankou-kitei.html",
       "cdjournal": null,
-      "updated_at": "2011/12/13",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

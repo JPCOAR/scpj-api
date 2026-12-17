@@ -2,8 +2,12 @@
   "journal_id": "J003225",
   "titles": [
     {
-      "title": "IEICE Communications Express (ComEX)",
+      "title": "IEICE Communications Express",
       "language": "ja"
+    },
+    {
+      "title": "IEICE Communications Express",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": "https://www.ieice.org/jpn_r/copyright/index.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

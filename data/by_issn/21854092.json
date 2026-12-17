@@ -6,6 +6,10 @@
         {
           "title": "日本手外科学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Japanese Society for Surgery of the Hand",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "21854092"
+        },
+        {
+          "type": "print",
+          "issn": "21854092"
+        },
+        {
+          "type": "electronic",
+          "issn": "21881820"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/11/22",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

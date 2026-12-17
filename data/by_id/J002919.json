@@ -4,6 +4,10 @@
     {
       "title": "リメディアル教育研究",
       "language": "ja"
+    },
+    {
+      "title": "Journal of the Japan Association for Developmental Education",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "18810470"
+    },
+    {
+      "type": "electronic",
+      "issn": "24238252"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/03/31",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

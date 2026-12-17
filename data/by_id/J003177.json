@@ -4,6 +4,10 @@
     {
       "title": "農業農村工学会論文集",
       "language": "ja"
+    },
+    {
+      "title": "Transactions of The Japanese Society of Irrigation, Drainage and Rural Engineering",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Irrigation, Drainage and Rural Engineering Jounal",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/04",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

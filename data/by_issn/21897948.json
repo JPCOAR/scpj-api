@@ -6,6 +6,10 @@
         {
           "title": "Journal of General and Family Medicine",
           "language": "ja"
+        },
+        {
+          "title": "Journal of General and Family Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://onlinelibrary.wiley.com/page/journal/21897948/homepage/open_access_license_and_copyright.htm",
       "cdjournal": null,
-      "updated_at": "2021/02/18",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

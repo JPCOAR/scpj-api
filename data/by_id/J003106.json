@@ -4,6 +4,10 @@
     {
       "title": "社会情報学",
       "language": "ja"
+    },
+    {
+      "title": "Socio-Informatics",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "21872775"
+    },
+    {
+      "type": "electronic",
+      "issn": "24322148"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.ssi.or.jp/journal/pdf/toukou.pdf",
   "cdjournal": null,
-  "updated_at": "2013/01/09",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

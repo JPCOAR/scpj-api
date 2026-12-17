@@ -2,8 +2,12 @@
   "journal_id": "J003205",
   "titles": [
     {
-      "title": "デザイン学研究. 特集号",
+      "title": "デザイン学研究特集号",
       "language": "ja"
+    },
+    {
+      "title": "Special issue of Japanese Society for the Science of Design",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Special issue of Japanese Society for Science of Design",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09196803"
+    },
+    {
+      "type": "electronic",
+      "issn": "2433300X"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2014/03/21",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

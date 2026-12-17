@@ -4,6 +4,10 @@
     {
       "title": "日本臨床内科医会会誌",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of Japan Physicians Association",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "09149627"
+    },
+    {
+      "type": "print",
+      "issn": "09149627"
+    },
+    {
+      "type": "electronic",
+      "issn": "27598160"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.japha.jp/doc/toukou.pdf",
   "cdjournal": null,
-  "updated_at": "2011/12/27",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

@@ -1,35 +1,21 @@
 {
   "journal_id": "J003066",
-  "titles": [
-    {
-      "title": "Bioscience of Microbiota, Food and Health",
-      "language": "ja"
-    }
-  ],
+  "titles": [],
   "journal_title_alias": null,
   "journal_url": null,
-  "issns": [
-    {
-      "type": "print",
-      "issn": "21866953"
-    },
-    {
-      "type": "electronic",
-      "issn": "21863342"
-    }
-  ],
+  "issns": [],
   "listed_in_doaj": null,
   "oa_type": null,
   "oa_type_notes": null,
   "non_embargo_oa": null,
   "applicability": null,
   "society": {
-    "id": "S001583",
-    "name": "日本乳酸菌学会",
+    "id": null,
+    "name": null,
     "name_en": null,
-    "url": "http://www.jslab.jp/",
+    "url": null,
     "contact_url": null,
-    "meikan_url": "https://gakkai.scj.go.jp/organizations/G01328"
+    "meikan_url": null
   },
   "publisher_policy": [
     {
@@ -99,8 +85,8 @@
       }
     }
   ],
-  "policy_url": "http://www.bmfh.jp/instruction.html",
+  "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/03/12",
+  "updated_at": "#N/A",
   "sheet_updated_at": null
 }

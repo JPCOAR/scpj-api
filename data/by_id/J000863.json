@@ -1,39 +1,21 @@
 {
   "journal_id": "J000863",
-  "titles": [
-    {
-      "title": "MATERIALS TRANSACTIONS",
-      "language": "ja"
-    },
-    {
-      "title": "MATERIALS TRANSACTIONS",
-      "language": "en"
-    }
-  ],
-  "journal_title_alias": "(旧)Materials Transactions, JIM",
+  "titles": [],
+  "journal_title_alias": null,
   "journal_url": null,
-  "issns": [
-    {
-      "type": "print",
-      "issn": "13459678"
-    },
-    {
-      "type": "electronic",
-      "issn": "13475320"
-    }
-  ],
+  "issns": [],
   "listed_in_doaj": null,
   "oa_type": null,
   "oa_type_notes": null,
   "non_embargo_oa": null,
   "applicability": null,
   "society": {
-    "id": "S000712",
-    "name": "日本金属学会",
+    "id": null,
+    "name": null,
     "name_en": null,
-    "url": "http://jim.or.jp/",
+    "url": null,
     "contact_url": null,
-    "meikan_url": "https://gakkai.scj.go.jp/organizations/G00142"
+    "meikan_url": null
   },
   "publisher_policy": [
     {
@@ -103,8 +85,8 @@
       }
     }
   ],
-  "policy_url": "https://jimm.jp/publication/information/admission.html",
+  "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2026/10/21",
+  "updated_at": "#N/A",
   "sheet_updated_at": null
 }

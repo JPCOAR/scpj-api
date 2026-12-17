@@ -4,6 +4,10 @@
     {
       "title": "国際P2M学会研究発表大会予稿集",
       "language": "ja"
+    },
+    {
+      "title": "Proceedings of International Association of P2M",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": "http://www.iap2m.org/ronbun-info/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

@@ -6,14 +6,26 @@
         {
           "title": "法曹養成と臨床教育",
           "language": "ja"
+        },
+        {
+          "title": "Lawyers and Clinical Education",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Lawyers and Clinical Education",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
           "issn": "18834094"
+        },
+        {
+          "type": "print",
+          "issn": "18834094"
+        },
+        {
+          "type": "electronic",
+          "issn": "27600645"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/01",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

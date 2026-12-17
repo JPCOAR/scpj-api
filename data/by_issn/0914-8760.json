@@ -6,6 +6,10 @@
         {
           "title": "臨床リウマチ",
           "language": "ja"
+        },
+        {
+          "title": "Clinical Rheumatology and Related Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09148760"
+        },
+        {
+          "type": "electronic",
+          "issn": "21890595"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://j-cra.com/gakkaisi_2.html",
       "cdjournal": null,
-      "updated_at": "2010/12/07",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

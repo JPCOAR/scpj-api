@@ -6,6 +6,10 @@
         {
           "title": "社会教育学研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese journal of adult and community education",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jssace.jp/publication",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

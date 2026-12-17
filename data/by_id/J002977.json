@@ -2,8 +2,12 @@
   "journal_id": "J002977",
   "titles": [
     {
-      "title": "基礎造形",
+      "title": "基礎造形：日本基礎造形学会論文集・作品集",
       "language": "ja"
+    },
+    {
+      "title": "Kisozokei:Journal of the Japan Society of Basic Design and Art-Collection of Papers and Works",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "09188908"
+    },
+    {
+      "type": "print",
+      "issn": "09188908"
+    },
+    {
+      "type": "electronic",
+      "issn": "27596117"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/11/19",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

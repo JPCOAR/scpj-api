@@ -6,14 +6,22 @@
         {
           "title": "岩鉱",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF MINERALOGY, PETROLOGY AND ECONOMIC GEOLOGY",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Journal of mineralogy, petrology and economic geology",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "print",
           "issn": "09149783"
+        },
+        {
+          "type": "electronic",
+          "issn": "18813275"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2025/09/10",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

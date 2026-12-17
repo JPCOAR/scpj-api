@@ -6,6 +6,10 @@
         {
           "title": "在宅医療と内視鏡治療",
           "language": "ja"
+        },
+        {
+          "title": "Home Health Care, Endoscopic Therapy and Quality of Life",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Home Health Care, Endoscopic Therapy and Quality of Life",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13431544"
+        },
+        {
+          "type": "print",
+          "issn": "13431544"
+        },
+        {
+          "type": "electronic",
+          "issn": "27582299"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "http://www.heq.jp/images/pdf/toukou_kitei_201909.pdf",
       "cdjournal": null,
-      "updated_at": "2021/02/08",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

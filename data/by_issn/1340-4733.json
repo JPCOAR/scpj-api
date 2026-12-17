@@ -6,6 +6,10 @@
         {
           "title": "コンクリート工学論文集",
           "language": "ja"
+        },
+        {
+          "title": "Concrete Research and Technology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13404733"
+        },
+        {
+          "type": "electronic",
+          "issn": "21862745"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2019/02/14",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

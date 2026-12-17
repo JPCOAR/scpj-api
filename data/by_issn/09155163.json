@@ -6,14 +6,26 @@
         {
           "title": "防衛学研究",
           "language": "ja"
+        },
+        {
+          "title": "Defense Studies",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Defense studies",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
           "issn": "09155163"
+        },
+        {
+          "type": "print",
+          "issn": "09155163"
+        },
+        {
+          "type": "electronic",
+          "issn": "27595145"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/03/23",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

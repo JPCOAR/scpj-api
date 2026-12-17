@@ -6,6 +6,10 @@
         {
           "title": "家族性腫瘍",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF FAMILIAL TUMORS",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "13461052"
+        },
+        {
+          "type": "electronic",
+          "issn": "21896674"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://jsht-info.jp/medical_personnel/project/bulletin/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

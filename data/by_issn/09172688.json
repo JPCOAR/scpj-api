@@ -6,6 +6,10 @@
         {
           "title": "理学療法の歩み",
           "language": "ja"
+        },
+        {
+          "title": "Annual Report of The Miyagi Physical Therrapy Association(rigaku ryoho no ayumi)",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Annual report of the Miyagi Physical Therapy Association",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09172688"
+        },
+        {
+          "type": "electronic",
+          "issn": "18821464"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/02/04",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

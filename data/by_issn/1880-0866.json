@@ -6,14 +6,26 @@
         {
           "title": "言語政策",
           "language": "ja"
+        },
+        {
+          "title": "Language Policy",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Language Policy",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
           "issn": "18800866"
+        },
+        {
+          "type": "print",
+          "issn": "18800866"
+        },
+        {
+          "type": "electronic",
+          "issn": "2758500X"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/02/25",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

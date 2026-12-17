@@ -6,6 +6,10 @@
         {
           "title": "Japanese Journal of Agricultural Economics",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Agricultural Economics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.aesjapan.or.jp/reg-2/reg07",
       "cdjournal": null,
-      "updated_at": "2021/02/12",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

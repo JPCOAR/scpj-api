@@ -4,6 +4,10 @@
     {
       "title": "廃棄物資源循環学会論文誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of the Japan Society of Material Cycles and Waste Management",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of the Japan Society of Material Cycles and Waste Management",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://jsmcwm.or.jp/journal/?p=2628",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/17",
   "sheet_updated_at": null
 }

@@ -6,6 +6,10 @@
         {
           "title": "Journal of The Electrochemical Society of Japan",
           "language": "ja"
+        },
+        {
+          "title": "Journal of The Electrochemical Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.electrochem.jp/contents_search/copyright/",
       "cdjournal": null,
-      "updated_at": "2022/07/26",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

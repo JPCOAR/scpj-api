@@ -2,8 +2,12 @@
   "journal_id": "J003249",
   "titles": [
     {
-      "title": "Transactions and Proceedings of the Palaeontological Society of Japan",
+      "title": "日本古生物学會報告・紀事",
       "language": "ja"
+    },
+    {
+      "title": "Transactions and proceedings of the Palaeontological Society of Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": "日本古生物学會報告・紀事",
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2019/10/10",
+  "updated_at": "2026/12/15",
   "sheet_updated_at": null
 }

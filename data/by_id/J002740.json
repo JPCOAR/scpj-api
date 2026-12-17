@@ -4,6 +4,10 @@
     {
       "title": "九州神経精神医学",
       "language": "ja"
+    },
+    {
+      "title": "Kyushu Neuropsychiatry",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "00236144"
+    },
+    {
+      "type": "electronic",
+      "issn": "21875200"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/02/22",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

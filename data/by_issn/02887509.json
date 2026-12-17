@@ -6,6 +6,10 @@
         {
           "title": "北海道外科雑誌",
           "language": "ja"
+        },
+        {
+          "title": "The Hokkaido Journal of Surgery",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The Hokkaido journal of surgery",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "02887509"
+        },
+        {
+          "type": "electronic",
+          "issn": "27594211"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://mol.medicalonline.jp/archive/toukoukitei?jo=dc7hksrg",
       "cdjournal": null,
-      "updated_at": "2013/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

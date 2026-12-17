@@ -4,14 +4,22 @@
     {
       "title": "日本内分泌・甲状腺外科学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Official Journal of the Japan Association of Endocrine Surgeons and the Japanese Society of Thyroid Surgery",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "Official Journal of the Japan Association of Endocrine Surgeons and the Japanese Society of Thyroid Surgery",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
       "type": "print",
       "issn": "21869545"
+    },
+    {
+      "type": "electronic",
+      "issn": "27588777"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://jaes.umin.jp/magazine/index.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

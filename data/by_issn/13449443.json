@@ -6,9 +6,13 @@
         {
           "title": "日本計算工学会論文集",
           "language": "ja"
+        },
+        {
+          "title": "Transactions of the Japan Society for Computational Engineering and Science",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Transactions of the Japanese Society for Computational Engineering and Science",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2020/12/15",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

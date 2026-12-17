@@ -4,6 +4,10 @@
     {
       "title": "Japanese Journal of Trauma and Emergency Medicine",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Trauma and Emergency Medicine",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/03/08",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

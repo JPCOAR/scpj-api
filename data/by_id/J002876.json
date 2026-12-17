@@ -4,9 +4,13 @@
     {
       "title": "日本門脈圧亢進症学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Portal Hypertension",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "Japanese journal of portal hypertension",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://jsph.gr.jp/bulletin/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

@@ -2,8 +2,12 @@
   "journal_id": "J002986",
   "titles": [
     {
-      "title": "Research Bulletin of English Teaching",
+      "title": "JACET北海道支部紀要",
       "language": "ja"
+    },
+    {
+      "title": "Research Bulletin of English Teaching",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "1880716X"
+    },
+    {
+      "type": "print",
+      "issn": "1880716X"
+    },
+    {
+      "type": "electronic",
+      "issn": "27591638"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2012/02/21",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

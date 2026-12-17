@@ -226,6 +226,10 @@
         {
           "title": "Earth, Planets and Space",
           "language": "ja"
+        },
+        {
+          "title": "Earth, Planets and Space",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -234,6 +238,10 @@
         {
           "type": "print",
           "issn": "13438832"
+        },
+        {
+          "type": "electronic",
+          "issn": "18805981"
         }
       ],
       "listed_in_doaj": null,
@@ -319,7 +327,7 @@
       ],
       "policy_url": "https://earth-planets-space.springeropen.com/submission-guidelines/copyright",
       "cdjournal": null,
-      "updated_at": "2017/10/26",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     },
     {
@@ -328,6 +336,10 @@
         {
           "title": "Earth, Planets and Space",
           "language": "ja"
+        },
+        {
+          "title": "Earth, Planets and Space",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -425,7 +437,7 @@
       ],
       "policy_url": "https://earth-planets-space.springeropen.com/submission-guidelines/copyright",
       "cdjournal": null,
-      "updated_at": "2017/10/25",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     },
     {
@@ -434,6 +446,10 @@
         {
           "title": "Earth, Planets and Space",
           "language": "ja"
+        },
+        {
+          "title": "Earth, Planets and Space",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -531,7 +547,7 @@
       ],
       "policy_url": "https://earth-planets-space.springeropen.com/submission-guidelines/copyright",
       "cdjournal": null,
-      "updated_at": "2017/10/26",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

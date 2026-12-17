@@ -4,6 +4,10 @@
     {
       "title": "日本機械学会論文集",
       "language": "ja"
+    },
+    {
+      "title": "Transactions of the JSME (in Japanese)",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Transactions of the JSME",
@@ -97,6 +101,6 @@
   ],
   "policy_url": "http://www.jsme.or.jp/publish/yoko/kyodaku.pdf",
   "cdjournal": null,
-  "updated_at": "2018/06/22",
+  "updated_at": "2026/12/15",
   "sheet_updated_at": null
 }

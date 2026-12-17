@@ -4,6 +4,10 @@
     {
       "title": "Journal of Oral Science",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Oral Science",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2016/09/29",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

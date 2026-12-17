@@ -6,9 +6,13 @@
         {
           "title": "薬局薬学",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Community Pharmacy and Pharmaceutical Sciences",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "The Journal of Community Pharmacy and Pharmaceutical Sciences",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://secure.ps-japan.org/lucubration.html",
       "cdjournal": null,
-      "updated_at": "2021/01/22",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

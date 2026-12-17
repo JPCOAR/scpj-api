@@ -4,6 +4,10 @@
     {
       "title": "電氣化學",
       "language": "ja"
+    },
+    {
+      "title": "Denki Kagaku",
+      "language": "en"
     }
   ],
   "journal_title_alias": "The journal of the Electrochemical Association of Japan",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.electrochem.jp/contents_search/copyright/",
   "cdjournal": null,
-  "updated_at": "2022/07/26",
+  "updated_at": "2026/12/17",
   "sheet_updated_at": null
 }

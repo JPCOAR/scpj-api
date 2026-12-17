@@ -6,6 +6,10 @@
         {
           "title": "ジオシンセティックス技術情報",
           "language": "ja"
+        },
+        {
+          "title": "Geosynthetic Technical Information",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Geosynthetic Technical Information",
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/02/08",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

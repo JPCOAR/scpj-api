@@ -6,6 +6,10 @@
         {
           "title": "日本航海学会論文集",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Japan Institute of Navigation",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The journal of Japan Institute of Navigation",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03887405"
+        },
+        {
+          "type": "electronic",
+          "issn": "21873275"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://j-nav.org/site-policy/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

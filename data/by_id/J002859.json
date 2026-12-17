@@ -4,6 +4,10 @@
     {
       "title": "Journal of Aero Aqua Bio-mechanisms",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Aero Aqua Bio-mechanisms",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": "https://abmech.org/en/journal/index.html",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

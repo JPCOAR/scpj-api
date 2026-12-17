@@ -4,6 +4,10 @@
     {
       "title": "脳科学とリハビリテーション",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Rehabilitation Neurosciences",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of rehabilitation neurosciences",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13490044"
+    },
+    {
+      "type": "electronic",
+      "issn": "24323489"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/02/04",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

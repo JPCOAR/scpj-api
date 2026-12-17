@@ -6,6 +6,10 @@
         {
           "title": "ぷらすとす",
           "language": "ja"
+        },
+        {
+          "title": "PLASTOS",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Bulletin of the Japan Society for Technology of Plasticity",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.jstp.jp/publication/journal/guide/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

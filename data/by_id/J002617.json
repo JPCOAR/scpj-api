@@ -2,8 +2,12 @@
   "journal_id": "J002617",
   "titles": [
     {
-      "title": "IEICE Electronics Express  ONLINE",
+      "title": "IEICE Electronics Express",
       "language": "ja"
+    },
+    {
+      "title": "IEICE Electronics Express",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.ieice.org/jpn/about/kitei/chosakukenkitei.pdf",
   "cdjournal": null,
-  "updated_at": "2016/05/24",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

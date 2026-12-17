@@ -4,6 +4,10 @@
     {
       "title": "デザイン学研究作品集",
       "language": "ja"
+    },
+    {
+      "title": "Annual Design Review of Japanese Society for the Science of Design",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Annual design review of Japanese Society for the Science of Design",
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13418475"
+    },
+    {
+      "type": "electronic",
+      "issn": "21887772"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2014/03/21",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

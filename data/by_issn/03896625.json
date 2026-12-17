@@ -6,6 +6,10 @@
         {
           "title": "光学",
           "language": "ja"
+        },
+        {
+          "title": "Kogaku (Japanese journal of optics)",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Kogaku",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03896625"
+        },
+        {
+          "type": "electronic",
+          "issn": "18839673"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/05/16",
+      "updated_at": "2026/12/09",
       "sheet_updated_at": null
     }
   ]

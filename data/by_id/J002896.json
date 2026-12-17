@@ -4,6 +4,10 @@
     {
       "title": "土木学会論文集F4（建設マネジメント）",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japan Society of Civil Engineers, Ser. F4 (Construction and Management)",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -97,6 +101,6 @@
   ],
   "policy_url": "http://www.jsce.or.jp/rules/files/2-G1-3.pdf",
   "cdjournal": null,
-  "updated_at": "2015/03/20",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

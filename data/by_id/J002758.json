@@ -4,6 +4,10 @@
     {
       "title": "Neuroinfection",
       "language": "ja"
+    },
+    {
+      "title": "NEUROINFECTION",
+      "language": "en"
     }
   ],
   "journal_title_alias": "神経感染症 : 日本神経感染症学会学術集会抄録集",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13482718"
+    },
+    {
+      "type": "print",
+      "issn": "13482718"
+    },
+    {
+      "type": "electronic",
+      "issn": "24352225"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/02/22",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

@@ -6,14 +6,26 @@
         {
           "title": "アディクション看護",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Study in Addiction Nursing",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Japanese Journal of Study in Addiction Nursing",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
           "issn": "13497472"
+        },
+        {
+          "type": "print",
+          "issn": "13497472"
+        },
+        {
+          "type": "electronic",
+          "issn": "27605035"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/01/26",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

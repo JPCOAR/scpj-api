@@ -1,33 +1,19 @@
 {
   "journal_id": "J002848",
-  "titles": [
-    {
-      "title": "Materials Transactions",
-      "language": "ja"
-    }
-  ],
-  "journal_title_alias": "(旧)Materials Transactions, JIM",
+  "titles": [],
+  "journal_title_alias": null,
   "journal_url": null,
-  "issns": [
-    {
-      "type": "print",
-      "issn": "13459678"
-    },
-    {
-      "type": "electronic",
-      "issn": "13475320"
-    }
-  ],
+  "issns": [],
   "listed_in_doaj": null,
   "oa_type": null,
   "oa_type_notes": null,
   "non_embargo_oa": null,
   "applicability": null,
   "society": {
-    "id": "S002494",
-    "name": "ナノ学会",
+    "id": null,
+    "name": null,
     "name_en": null,
-    "url": "http://www.ac-square.co.jp/nano/index.html",
+    "url": null,
     "contact_url": null,
     "meikan_url": null
   },
@@ -101,6 +87,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/02/23",
+  "updated_at": "#N/A",
   "sheet_updated_at": null
 }

@@ -6,9 +6,13 @@
         {
           "title": "手話学研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Sign Language Studies",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Japanese Journal for Sign Language Studies",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.signlanguagestudiesjapan.org/%E5%88%8A%E8%A1%8C%E7%89%A9/%E6%89%8B%E8%A9%B1%E5%AD%A6%E7%A0%94%E7%A9%B6-%E6%8A%95%E7%A8%BF%E6%96%B9%E6%B3%95/",
       "cdjournal": null,
-      "updated_at": "2021/03/05",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

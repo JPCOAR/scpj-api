@@ -6,6 +6,10 @@
         {
           "title": "医療経済研究",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Health Economics and Policy",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese journal of health economics and policy",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "1340895X"
+        },
+        {
+          "type": "electronic",
+          "issn": "27594017"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.ihep.jp/journal-about/toukou/",
       "cdjournal": null,
-      "updated_at": "2021/02/24",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

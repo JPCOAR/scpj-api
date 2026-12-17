@@ -4,6 +4,10 @@
     {
       "title": "物理療法科学",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Electrophysical Agents",
+      "language": "en"
     }
   ],
   "journal_title_alias": "(旧)日本物理療法学会会誌",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "21889805"
+    },
+    {
+      "type": "print",
+      "issn": "21889805"
+    },
+    {
+      "type": "electronic",
+      "issn": "27581063"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/01",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

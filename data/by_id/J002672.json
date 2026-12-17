@@ -4,6 +4,10 @@
     {
       "title": "産業動物臨床医学雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Large Animal Clinics",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Japanese Journal of Large Animal Clinics",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://news7a1.atm.iwate-u.ac.jp/jsvc/journal/H310401_congress.pdf",
   "cdjournal": null,
-  "updated_at": "2021/02/18",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

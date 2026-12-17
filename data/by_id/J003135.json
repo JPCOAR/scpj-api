@@ -2,8 +2,12 @@
   "journal_id": "J003135",
   "titles": [
     {
-      "title": "理学療法―臨床・研究・教育 （旧雑誌名：埼玉理学療法）",
+      "title": "埼玉理学療法",
       "language": "ja"
+    },
+    {
+      "title": "Saitama rigakuryoho",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "09199241"
+    },
+    {
+      "type": "electronic",
+      "issn": "13480294"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2014/03/27",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

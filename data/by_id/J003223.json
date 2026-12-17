@@ -4,6 +4,10 @@
     {
       "title": "災害情報",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Disaster Information Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Disaster Information Studies",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13483609"
+    },
+    {
+      "type": "print",
+      "issn": "13483609"
+    },
+    {
+      "type": "electronic",
+      "issn": "24337382"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.jasdis.gr.jp/04paper/index2.html#kitei",
   "cdjournal": null,
-  "updated_at": "2018/07/05",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

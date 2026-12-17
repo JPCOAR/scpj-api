@@ -6,6 +6,10 @@
         {
           "title": "Journal of Pediatric Cardiology and Cardiac Surgery",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Pediatric Cardiology and Cardiac Surgery",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/07/02",
+      "updated_at": "2026/12/15",
       "sheet_updated_at": null
     }
   ]

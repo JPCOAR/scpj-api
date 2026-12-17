@@ -6,6 +6,10 @@
         {
           "title": "Mass Spectrometry",
           "language": "ja"
+        },
+        {
+          "title": "Mass Spectrometry",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -21,9 +25,9 @@
         }
       ],
       "listed_in_doaj": null,
-      "oa_type": null,
+      "oa_type": "フルOAモデル",
       "oa_type_notes": null,
-      "non_embargo_oa": null,
+      "non_embargo_oa": "出版後即時OA可",
       "applicability": null,
       "society": {
         "id": "S000122",
@@ -40,14 +44,14 @@
           "licence": null,
           "archivability": null,
           "location": {
-            "ir": null,
+            "ir": "OK",
             "author": null,
             "funder": null,
             "non_commercial": null,
             "others": null
           },
           "embargo": {
-            "general_months": null,
+            "general_months": "0",
             "funded_months": null
           },
           "terms": {
@@ -101,9 +105,9 @@
           }
         }
       ],
-      "policy_url": "https://www.mssj.jp/publications/journal_jp/manuscript.html",
+      "policy_url": "https://www.mass-spectrometry.jp/submit/author-instructions/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

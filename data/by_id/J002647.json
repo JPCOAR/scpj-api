@@ -4,6 +4,10 @@
     {
       "title": "日本下肢救済・足病学会誌",
       "language": "ja"
+    },
+    {
+      "title": "The Journal of Japanese Society of Limb Salvage and Podiatric Medicine",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "1883857X"
+    },
+    {
+      "type": "electronic",
+      "issn": "21871957"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/01",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

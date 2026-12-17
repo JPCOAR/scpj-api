@@ -4,8 +4,12 @@
       "journal_id": "J003107",
       "titles": [
         {
-          "title": "看護科学研究",
+          "title": "大分看護科学研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Oita Nursing and Health Sciences",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Japanese journal of nursing and health sciences",
@@ -99,7 +103,7 @@
       ],
       "policy_url": "https://jjnhs.com/guideline",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

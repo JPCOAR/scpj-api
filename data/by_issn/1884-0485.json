@@ -6,6 +6,10 @@
         {
           "title": "Transactions of the Japan Society for Aeronautical and Space Sciences, Aerospace Technology Japan",
           "language": "ja"
+        },
+        {
+          "title": "TRANSACTIONS OF THE JAPAN SOCIETY FOR AERONAUTICAL AND SPACE SCIENCES, AEROSPACE TECHNOLOGY JAPAN",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2018/11/02",
+      "updated_at": "2026/12/15",
       "sheet_updated_at": null
     }
   ]

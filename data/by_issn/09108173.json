@@ -114,8 +114,12 @@
       "journal_id": "J003207",
       "titles": [
         {
-          "title": "デザイン学研究 : 研究発表大会概要集 : 日本デザイン学会誌",
+          "title": "デザイン学研究",
           "language": "ja"
+        },
+        {
+          "title": "Bulletin of Japanese Society for the Science of Design",
+          "language": "en"
         }
       ],
       "journal_title_alias": "bulletin of Japanese Society for the Science of Design",
@@ -124,6 +128,10 @@
         {
           "type": "print",
           "issn": "09108173"
+        },
+        {
+          "type": "electronic",
+          "issn": "21865221"
         }
       ],
       "listed_in_doaj": null,
@@ -209,7 +217,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2014/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

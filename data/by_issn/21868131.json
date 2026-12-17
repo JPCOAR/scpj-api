@@ -4,8 +4,12 @@
       "journal_id": "J003208",
       "titles": [
         {
-          "title": "The journal of physical fitness and sports medicine : JPFSM",
+          "title": "The Journal of Physical Fitness and Sports Medicine",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of Physical Fitness and Sports Medicine",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "21868131"
+        },
+        {
+          "type": "electronic",
+          "issn": "21868123"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://plaza.umin.ac.jp/jspfsm/JPFSM/index.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

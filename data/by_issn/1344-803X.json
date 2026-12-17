@@ -6,6 +6,10 @@
         {
           "title": "経済史研究",
           "language": "ja"
+        },
+        {
+          "title": "Study of Economic History (KEIZAISHI KENKYU)",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Study of Economic History (KEIZAISHI KENKYU)",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.osaka-ue.ac.jp/research/nikkeisi/lab/",
       "cdjournal": null,
-      "updated_at": "2019/07/27",
+      "updated_at": "2026/12/15",
       "sheet_updated_at": null
     }
   ]

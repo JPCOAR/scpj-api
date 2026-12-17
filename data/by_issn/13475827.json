@@ -6,14 +6,22 @@
         {
           "title": "運動疫学研究",
           "language": "ja"
+        },
+        {
+          "title": "Research in Exercise Epidemiology",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "Research in Exercise Epidemiology",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "print",
           "issn": "13475827"
+        },
+        {
+          "type": "electronic",
+          "issn": "24342017"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://jaee.umin.jp/REE.html",
       "cdjournal": null,
-      "updated_at": "2014/02/02",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

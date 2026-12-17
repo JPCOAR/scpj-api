@@ -4,8 +4,12 @@
       "journal_id": "J003005",
       "titles": [
         {
-          "title": "関東甲信越英語教育学会誌（KATE Journal）",
+          "title": "関東甲信越英語教育学会誌",
           "language": "ja"
+        },
+        {
+          "title": "KATE Journal",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "21858993"
+        },
+        {
+          "type": "electronic",
+          "issn": "24327409"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/03/15",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

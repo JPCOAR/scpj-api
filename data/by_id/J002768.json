@@ -4,6 +4,10 @@
     {
       "title": "CAMPUS　HEALTH",
       "language": "ja"
+    },
+    {
+      "title": "CAMPUS HEALTH",
+      "language": "en"
     }
   ],
   "journal_title_alias": "全国大学保健管理協会機関誌",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13414313"
+    },
+    {
+      "type": "print",
+      "issn": "13414313"
+    },
+    {
+      "type": "electronic",
+      "issn": "24329479"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://health-uv.umin.ac.jp/kikansi/toukou.html",
   "cdjournal": null,
-  "updated_at": "2013/01/15",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

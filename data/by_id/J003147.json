@@ -4,6 +4,10 @@
     {
       "title": "日本教育保健学会年報",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Educational Health",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18835880"
+    },
+    {
+      "type": "print",
+      "issn": "18835880"
+    },
+    {
+      "type": "electronic",
+      "issn": "24348953"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/02/01",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

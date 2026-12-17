@@ -2,8 +2,12 @@
   "journal_id": "J003198",
   "titles": [
     {
-      "title": "電気学会論文誌E（センサ・マイクロマシン部門誌）",
+      "title": "電気学会論文誌Ｅ（センサ・マイクロマシン部門誌）",
       "language": "ja"
+    },
+    {
+      "title": "IEEJ Transactions on Sensors and Micromachines",
+      "language": "en"
     }
   ],
   "journal_title_alias": "IEEJ Transactions on Sensors and Micromachines",
@@ -38,14 +42,14 @@
       "licence": null,
       "archivability": null,
       "location": {
-        "ir": null,
+        "ir": "OK",
         "author": null,
         "funder": null,
         "non_commercial": null,
         "others": null
       },
       "embargo": {
-        "general_months": null,
+        "general_months": "0",
         "funded_months": null
       },
       "terms": {
@@ -99,8 +103,8 @@
       }
     }
   ],
-  "policy_url": "https://www.iee.jp/pub/copyright/qanda/",
+  "policy_url": "https://www.iee.jp/pub/journal-oa/",
   "cdjournal": null,
-  "updated_at": "2021/03/05",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

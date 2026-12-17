@@ -2,8 +2,12 @@
   "journal_id": "J003246",
   "titles": [
     {
-      "title": "Vacuum and Surface Science",
+      "title": "表面と真空",
       "language": "ja"
+    },
+    {
+      "title": "Vacuum and Surface Science",
+      "language": "en"
     }
   ],
   "journal_title_alias": "表面と真空",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://www.jvss.jp/vss/vss_index.html",
   "cdjournal": null,
-  "updated_at": "2019/07/17",
+  "updated_at": "2026/12/15",
   "sheet_updated_at": null
 }

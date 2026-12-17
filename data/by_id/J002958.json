@@ -4,14 +4,26 @@
     {
       "title": "通訳翻訳研究",
       "language": "ja"
+    },
+    {
+      "title": "Interpreting and Translation Studies: The Journal of the Japan Association for Interpreting and Translation Studies",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "Interpreting and translation studies : the journal of the Japan Association for Interpreting and Translation Studies",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
       "type": "linking",
       "issn": "18837522"
+    },
+    {
+      "type": "print",
+      "issn": "18837522"
+    },
+    {
+      "type": "electronic",
+      "issn": "24361003"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "https://jaits.jp/journal/journal-01/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

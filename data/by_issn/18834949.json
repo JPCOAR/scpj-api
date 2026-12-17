@@ -4,8 +4,12 @@
       "journal_id": "J002697",
       "titles": [
         {
-          "title": "Venture review: 日本ベンチャー学会誌",
+          "title": "日本ベンチャー学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Venture Review",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18834949"
+        },
+        {
+          "type": "electronic",
+          "issn": "24338338"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.venture-ac.ne.jp/magazines/venture_review/post/",
       "cdjournal": null,
-      "updated_at": "2011/01/27",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

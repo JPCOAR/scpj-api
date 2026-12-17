@@ -6,6 +6,10 @@
         {
           "title": "漂着物学会誌",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Japan Driftological Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of Japan Driftological Society",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13491555"
+        },
+        {
+          "type": "print",
+          "issn": "13491555"
+        },
+        {
+          "type": "electronic",
+          "issn": "24368970"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://drift-japan.net/?page_id=95",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

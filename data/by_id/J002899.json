@@ -4,6 +4,10 @@
     {
       "title": "土木学会論文集G（環境）",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japan Society of Civil Engineers, Ser. G (Environmental Research)",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -11,7 +15,11 @@
   "issns": [
     {
       "type": "linking",
-      "issn": "2185-6648"
+      "issn": "21856648"
+    },
+    {
+      "type": "electronic",
+      "issn": "21856648"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.jsce.or.jp/rules/files/2-G1-3.pdf",
   "cdjournal": null,
-  "updated_at": "2015/03/20",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

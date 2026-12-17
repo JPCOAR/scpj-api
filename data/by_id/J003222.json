@@ -4,6 +4,10 @@
     {
       "title": "脳血管内治療",
       "language": "ja"
+    },
+    {
+      "title": "No Kekkannai Chiryo",
+      "language": "en"
     }
   ],
   "journal_title_alias": "No Kekkannai Chiryo",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.jnet-ejournal.org/post/policy.html",
   "cdjournal": null,
-  "updated_at": "2023/03/07",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

@@ -4,6 +4,10 @@
     {
       "title": "日本歯科衛生学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "THE JOURNAL OF JAPAN SOCIETY FOR DENTAL HYGIENE",
+      "language": "en"
     }
   ],
   "journal_title_alias": "日衛学誌　The journal of Japan Society for Dental Hygiene",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18845193"
+    },
+    {
+      "type": "print",
+      "issn": "18845193"
+    },
+    {
+      "type": "electronic",
+      "issn": "27601196"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.jdha.or.jp/jsdh/ronbun.html",
   "cdjournal": null,
-  "updated_at": "2016/01/08",
+  "updated_at": "2026/12/14",
   "sheet_updated_at": null
 }

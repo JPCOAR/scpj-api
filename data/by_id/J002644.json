@@ -2,8 +2,12 @@
   "journal_id": "J002644",
   "titles": [
     {
-      "title": "日本顔学会誌：KAOGAKU",
+      "title": "日本顔学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Japanese Academy of Facial Studies",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13468081"
+    },
+    {
+      "type": "electronic",
+      "issn": "21880646"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": "http://www.jface.jp/edit/journal/SubmissionRules.pdf",
   "cdjournal": null,
-  "updated_at": "2010/11/22",
+  "updated_at": "2026/12/09",
   "sheet_updated_at": null
 }

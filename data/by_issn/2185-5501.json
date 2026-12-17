@@ -6,14 +6,26 @@
         {
           "title": "東アジア研究",
           "language": "ja"
+        },
+        {
+          "title": "East Asian Studies",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "East Asian Studies",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
           "issn": "21855501"
+        },
+        {
+          "type": "print",
+          "issn": "21855501"
+        },
+        {
+          "type": "electronic",
+          "issn": "27596532"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "http://www.eastasia.jp/newspaper/",
       "cdjournal": null,
-      "updated_at": "2020/12/22",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

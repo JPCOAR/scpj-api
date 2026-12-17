@@ -6,6 +6,10 @@
         {
           "title": "NMC Case Report Journal",
           "language": "ja"
+        },
+        {
+          "title": "NMC Case Report Journal",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": "https://jns-official.jp/nmc/submissions",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

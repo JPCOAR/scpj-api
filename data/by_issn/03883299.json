@@ -6,9 +6,13 @@
         {
           "title": "心理科学",
           "language": "ja"
+        },
+        {
+          "title": "THE JAPANESE JOURNAL OF PSYCHOLOGICAL SCIENCE",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "The Japanese Journal of Psychological Science",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2021/03/02",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

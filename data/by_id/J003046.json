@@ -4,9 +4,13 @@
     {
       "title": "食品・臨床栄養",
       "language": "ja"
+    },
+    {
+      "title": "Food and Clinical Nutrition",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "Food and Clinical Nutrition",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
@@ -97,6 +101,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/01/19",
+  "updated_at": "2026/12/10",
   "sheet_updated_at": null
 }

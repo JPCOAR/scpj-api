@@ -6,14 +6,26 @@
         {
           "title": "死の臨床",
           "language": "ja"
+        },
+        {
+          "title": "The Japanese Journal of Clinical Research on Death and Dying",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "The Japanese journal of clinical research on death and dying",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
           "issn": "09124292"
+        },
+        {
+          "type": "print",
+          "issn": "09124292"
+        },
+        {
+          "type": "electronic",
+          "issn": "24349089"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://www.jard-info.org/post/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "電氣學會雜誌",
           "language": "ja"
+        },
+        {
+          "title": "The Journal of the Institute of Electrical Engineers of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Journal of the Electrical Society",
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "00202878"
+        },
+        {
+          "type": "electronic",
+          "issn": "21876797"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.iee.jp/pub/copyright/qanda/",
       "cdjournal": null,
-      "updated_at": "2021/03/05",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

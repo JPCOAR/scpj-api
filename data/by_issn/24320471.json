@@ -6,6 +6,10 @@
         {
           "title": "日本磁気学会論文特集号",
           "language": "ja"
+        },
+        {
+          "title": "Transaction of the Magnetics Society of Japan Special Issues",
+          "language": "en"
         }
       ],
       "journal_title_alias": "T. Magn. Soc. Jpn. (Special Issues).",
@@ -99,7 +103,7 @@
       ],
       "policy_url": "https://www.magnetics.jp/publication/kitei/",
       "cdjournal": null,
-      "updated_at": "2021/02/02",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

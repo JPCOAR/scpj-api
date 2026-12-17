@@ -6,6 +6,10 @@
         {
           "title": "Journal of Health Psychology Research",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Health Psychology Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://kenkoshinri.jp/journal/journal1.html",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

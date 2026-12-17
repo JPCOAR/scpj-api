@@ -116,6 +116,10 @@
         {
           "title": "Journal of the Vacuum Society of Japan",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Vacuum Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -124,6 +128,10 @@
         {
           "type": "print",
           "issn": "18822398"
+        },
+        {
+          "type": "electronic",
+          "issn": "18824749"
         }
       ],
       "listed_in_doaj": null,
@@ -209,7 +217,7 @@
       ],
       "policy_url": "http://www.vacuum-jp.org/EDT/Tokokite.pdf",
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]

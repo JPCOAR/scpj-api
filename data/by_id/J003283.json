@@ -4,6 +4,10 @@
     {
       "title": "溶接学会論文集",
       "language": "ja"
+    },
+    {
+      "title": "QUARTERLY JOURNAL OF THE JAPAN WELDING SOCIETY",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Quarterly Journal of the Japan Welding Society",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "https://jweld.jp/about/copyrighted/",
   "cdjournal": null,
-  "updated_at": "2025/03/21",
+  "updated_at": "2026/12/17",
   "sheet_updated_at": null
 }

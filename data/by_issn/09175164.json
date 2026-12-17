@@ -6,6 +6,10 @@
         {
           "title": "東北膝関節研究会会誌",
           "language": "ja"
+        },
+        {
+          "title": "Annals of Tohoku Knee Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "09175164"
+        },
+        {
+          "type": "electronic",
+          "issn": "24335614"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/02/22",
+      "updated_at": "2026/12/10",
       "sheet_updated_at": null
     }
   ]

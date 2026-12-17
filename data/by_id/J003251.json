@@ -4,6 +4,10 @@
     {
       "title": "昭和学士会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of The Showa University Society",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of The Showa University Society",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www10.showa-u.ac.jp/~gakushikai/gakushikai.html",
   "cdjournal": null,
-  "updated_at": "2021/02/24",
+  "updated_at": "2026/12/15",
   "sheet_updated_at": null
 }

@@ -116,6 +116,10 @@
         {
           "title": "Journal of radiation research",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Radiation Research",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -124,6 +128,10 @@
         {
           "type": "print",
           "issn": "04493060"
+        },
+        {
+          "type": "electronic",
+          "issn": "13499157"
         }
       ],
       "listed_in_doaj": null,
@@ -209,7 +217,7 @@
       ],
       "policy_url": "http://www.oxfordjournals.org/our_journals/jrr/for_authors/",
       "cdjournal": null,
-      "updated_at": "2013/01/21",
+      "updated_at": "2026/12/14",
       "sheet_updated_at": null
     }
   ]
