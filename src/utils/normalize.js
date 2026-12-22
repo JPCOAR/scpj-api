@@ -220,4 +220,24 @@ function normalizeISSN(issn) {
   return issn;
 }
 
-module.exports = { COLUMN_TO_API_KEY, rowToApiObject, normalizeISSN };
+/**
+ * 数値変換で先頭の 0 が落ちた ISSN を 8 桁に復元する
+ *
+ * 誤入力を別の ISSN に変えてしまわないよう、0 を補った結果が
+ * チェックディジットに合う場合だけ復元し、それ以外は元の値を返す。
+ * @param {*} issn
+ * @returns {string} 例: "9188959" → "09188959"
+ */
+function padISSN(issn) {
+  const raw = String(issn ?? '');
+  const s = raw.trim();
+  if (!/^\d{1,6}[\dXx]$/.test(s)) return raw;
+  const padded = s.padStart(8, '0');
+  let sum = 0;
+  for (let i = 0; i < 7; i++) sum += Number(padded[i]) * (8 - i);
+  const check = (11 - (sum % 11)) % 11;
+  const expected = check === 10 ? 'X' : String(check);
+  return padded[7].toUpperCase() === expected ? padded : raw;
+}
+
+module.exports = { COLUMN_TO_API_KEY, rowToApiObject, normalizeISSN, padISSN };

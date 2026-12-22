@@ -6,7 +6,7 @@ const { readScpjSheet, sheetsGet, sheetsBatchUpdate, sheetsAppendRows } = requir
 const { fetchJstageData } = require('./jstage');
 const { processJournalRow } = require('./diff');
 const { sendReport, buildDiffReport, buildErrorReport } = require('./report');
-const { normalizeISSN } = require('../utils/normalize');
+const { normalizeISSN, padISSN } = require('../utils/normalize');
 
 const CONFIG_SHEET_ID = process.env.CONFIG_SHEET_ID;
 const SENDGRID_API_KEY = process.env.SENDGRID_API_KEY;
@@ -47,6 +47,9 @@ const SCPJ_TO_REVIEW_COL = {
   'Accepted_Embargo_Funded(months)':   'Accepted_Embargo_Funded',
 };
 
+/** 先頭の 0 が落ちていれば復元する列 */
+const ISSN_COLUMNS = ['ISSN-L', 'PISSN', 'EISSN'];
+
 /**
  * レビューシート追記行を構築する（A案: 本番データをベースにJ-STAGE差分値を上書き）
  *
@@ -74,6 +77,10 @@ function buildReviewSheetRow(headers, row, diffs, complements, runAt) {
   for (const diff of diffs) {
     const reviewCol = SCPJ_TO_REVIEW_COL[diff.field] || diff.field;
     valueMap[reviewCol] = diff.sourceValue;
+  }
+  // 本番シート側で先頭の 0 が落ちた ISSN をレビューシートに持ち込まない
+  for (const col of ISSN_COLUMNS) {
+    if (valueMap[col]) valueMap[col] = padISSN(valueMap[col]);
   }
   // レビューシート列順に並べて返す
   return REVIEW_SHEET_COLUMNS.map(col => {
@@ -159,7 +166,7 @@ async function main() {
     // ISSN-L → EISSN → PISSN の順でフォールバック
     let issn = '';
     for (const key of matchKeysScpj) {
-      const candidate = normalizeISSN(row[colIndex[key]] ?? '');
+      const candidate = normalizeISSN(padISSN(row[colIndex[key]]));
       if (candidate && candidate.length >= 8) {
         issn = candidate;
         break;
