@@ -15,3 +15,7 @@ docs/*.md
 CLAUDE.md
 .claude/
 diary/
+
+# Python（AI補完）
+__pycache__/
+.pytest_cache/

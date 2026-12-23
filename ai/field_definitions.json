@@ -1,0 +1,181 @@
+{
+  "CopyrightOwner": {
+    "description_ja": "著作権帰属先",
+    "values": [
+      "著者",
+      "学会/出版社"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted"
+    ]
+  },
+  "Licence": {
+    "description_ja": "ライセンス情報",
+    "values": [
+      "CC BY",
+      "CC BY-SA",
+      "CC BY-ND",
+      "CC BY-NC",
+      "CC BY-NC-SA",
+      "CC BY-NC-ND"
+    ],
+    "free_text": true,
+    "notes": "CCライセンス以外は自由記述",
+    "versions": [
+      "Published",
+      "Accepted"
+    ]
+  },
+  "Archivability": {
+    "description_ja": "機関リポジトリなどでの公開可否",
+    "values": [
+      "OK",
+      "不可"
+    ],
+    "free_text": false,
+    "notes": "条件付きで公開できる場合も「OK」",
+    "versions": [
+      "Published",
+      "Accepted",
+      "Submitted"
+    ]
+  },
+  "Location_IR": {
+    "description_ja": "機関リポジトリへの掲載可否",
+    "values": [
+      "OK",
+      "不可"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted",
+      "Submitted"
+    ]
+  },
+  "Location_Author": {
+    "description_ja": "著者ウェブサイトへの掲載可否",
+    "values": [
+      "OK",
+      "不可"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted",
+      "Submitted"
+    ]
+  },
+  "Location_Funder": {
+    "description_ja": "助成機関指定先サイトへの掲載可否",
+    "values": [
+      "OK",
+      "不可"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted",
+      "Submitted"
+    ]
+  },
+  "Location_NonCommercial": {
+    "description_ja": "非営利電子論文アーカイブ（プレプリントサーバー含む）への掲載可否",
+    "values": [
+      "OK",
+      "不可"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted",
+      "Submitted"
+    ]
+  },
+  "Location_Others": {
+    "description_ja": "その他の掲載場所",
+    "values": [],
+    "free_text": true,
+    "notes": "掲載場所の制限がない旨や、具体的なリポジトリ名など",
+    "versions": [
+      "Published",
+      "Accepted",
+      "Submitted"
+    ]
+  },
+  "Embargo_General": {
+    "description_ja": "エンバーゴ期間（月数）",
+    "values": [],
+    "free_text": false,
+    "notes": "1年は12。即時公開できると明記されていれば0",
+    "versions": [
+      "Published",
+      "Accepted"
+    ],
+    "type": "integer"
+  },
+  "Embargo_Funded": {
+    "description_ja": "助成研究向けエンバーゴ免除",
+    "values": [
+      "免除する"
+    ],
+    "free_text": false,
+    "notes": "助成機関から即時公開を求められた論文について、エンバーゴを免除すると明記されている場合だけ",
+    "versions": [
+      "Published",
+      "Accepted"
+    ]
+  },
+  "Terms_Copyright": {
+    "description_ja": "公開の条件としての著作権表示の要否",
+    "values": [
+      "必要",
+      "不要"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted"
+    ],
+    "notes": "「不要」は、不要と明記されている場合だけ"
+  },
+  "Terms_By": {
+    "description_ja": "公開の条件としての出典表示の要否",
+    "values": [
+      "必要",
+      "不要"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted"
+    ],
+    "notes": "「不要」は、不要と明記されている場合だけ"
+  },
+  "Terms_Link": {
+    "description_ja": "公開の条件としての出版社ページへのリンクの要否",
+    "values": [
+      "必要",
+      "不要"
+    ],
+    "free_text": false,
+    "versions": [
+      "Published",
+      "Accepted"
+    ],
+    "notes": "「不要」は、不要と明記されている場合だけ"
+  },
+  "Terms_Notes": {
+    "description_ja": "公開条件の備考",
+    "values": [],
+    "free_text": true,
+    "notes": "他の項目で表せない条件がある場合だけ、簡潔に",
+    "versions": [
+      "Published",
+      "Accepted",
+      "Submitted"
+    ]
+  }
+}
