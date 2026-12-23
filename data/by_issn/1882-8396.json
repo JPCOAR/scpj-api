@@ -6,6 +6,10 @@
         {
           "title": "アジア民族造形学会誌",
           "language": "ja"
+        },
+        {
+          "title": "The journal of Asian Ethno-forms Society",
+          "language": "en"
         }
       ],
       "journal_title_alias": "The journal of Asian Ethno-forms Society",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "18828396"
+        },
+        {
+          "type": "print",
+          "issn": "18828396"
+        },
+        {
+          "type": "electronic",
+          "issn": "27593592"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

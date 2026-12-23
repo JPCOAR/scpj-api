@@ -4,7 +4,7 @@
       "journal_id": "J000499",
       "titles": [
         {
-          "title": "体育・スポーツ経営学研究",
+          "title": "体育経営学研究",
           "language": "ja"
         },
         {
@@ -12,7 +12,7 @@
           "language": "en"
         }
       ],
-      "journal_title_alias": "体育経営学研究",
+      "journal_title_alias": "体育・スポーツ経営学研究",
       "journal_url": null,
       "issns": [
         {
@@ -107,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/09/18",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     }
   ]

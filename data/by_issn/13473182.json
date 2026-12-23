@@ -25,9 +25,9 @@
         }
       ],
       "listed_in_doaj": null,
-      "oa_type": null,
+      "oa_type": "フルOAモデル",
       "oa_type_notes": null,
-      "non_embargo_oa": null,
+      "non_embargo_oa": "出版後即時OA可",
       "applicability": null,
       "society": {
         "id": "S000414",
@@ -105,9 +105,9 @@
           }
         }
       ],
-      "policy_url": "https://www.jsmrm.jp/modules/mrms/index.php?content_id=9",
+      "policy_url": "https://www.jsmrm.jp/modules/mrms/index.php?content_id=6#ia_04",
       "cdjournal": null,
-      "updated_at": "2026/09/18",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     }
   ]

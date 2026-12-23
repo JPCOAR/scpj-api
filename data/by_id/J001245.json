@@ -2,8 +2,12 @@
   "journal_id": "J001245",
   "titles": [
     {
-      "title": "六朝学術学会報",
+      "title": "六朝學術學會報",
       "language": "ja"
+    },
+    {
+      "title": "Bulletin of the Society of Liu-Chao periods",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "18844251"
+    },
+    {
+      "type": "print",
+      "issn": "18844251"
+    },
+    {
+      "type": "electronic",
+      "issn": "27608522"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://liuchao.gakkaisv.org/",
   "cdjournal": null,
-  "updated_at": "2021/01/22",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }

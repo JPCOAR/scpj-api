@@ -4,6 +4,10 @@
     {
       "title": "比較舞踊研究",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal for Comparative Studies of Dance",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,10 @@
     {
       "type": "print",
       "issn": "13440578"
+    },
+    {
+      "type": "electronic",
+      "issn": "2760702X"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/03/04",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }

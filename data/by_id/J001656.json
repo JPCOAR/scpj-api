@@ -4,6 +4,10 @@
     {
       "title": "Experimental Animals",
       "language": "ja"
+    },
+    {
+      "title": "Experimental Animals",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2010/08/19",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }

@@ -4,11 +4,19 @@
     {
       "title": "日本消化器病学会雑誌",
       "language": "ja"
+    },
+    {
+      "title": "Nippon Shokakibyo Gakkai Zasshi",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
   "journal_url": null,
   "issns": [
+    {
+      "type": "print",
+      "issn": "04466586"
+    },
     {
       "type": "electronic",
       "issn": "13497693"
@@ -97,6 +105,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/01/24",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }

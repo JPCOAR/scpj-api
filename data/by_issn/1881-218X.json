@@ -6,6 +6,10 @@
         {
           "title": "Tribology Online",
           "language": "ja"
+        },
+        {
+          "title": "Tribology Online",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.tribology.jp/publication/journal/fso4p10000000b36-att/sudmef0000000h6j.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/10",
+      "updated_at": "2026/12/21",
       "sheet_updated_at": null
     }
   ]

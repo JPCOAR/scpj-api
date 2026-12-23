@@ -4,8 +4,12 @@
       "journal_id": "J003328",
       "titles": [
         {
-          "title": "Cetacean Population Studies",
+          "title": "鯨類資源研究",
           "language": "ja"
+        },
+        {
+          "title": "Cetacean Population Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": "鯨類資源研究",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://cpops.jp/jp/paper_submission/index.html",
       "cdjournal": null,
-      "updated_at": "2021/03/02",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

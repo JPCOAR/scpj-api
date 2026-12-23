@@ -4,8 +4,12 @@
       "journal_id": "J000508",
       "titles": [
         {
-          "title": "Hispánica",
+          "title": "イスパニカ",
           "language": "ja"
+        },
+        {
+          "title": "HISPANICA / HISP&#193;NICA",
+          "language": "en"
         }
       ],
       "journal_title_alias": "イスパニカ",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://www.gakkai.ne.jp/ajh/sobre_nosotros/derechos_reglamento.html",
       "cdjournal": null,
-      "updated_at": "2021/03/09",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

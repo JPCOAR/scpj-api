@@ -4,8 +4,12 @@
       "journal_id": "J000219",
       "titles": [
         {
-          "title": "口腔病学会雑誌",
+          "title": "口腔病學會雜誌",
           "language": "ja"
+        },
+        {
+          "title": "KOKUBYO-GAKKAI-ZASSHI",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03009149"
+        },
+        {
+          "type": "electronic",
+          "issn": "18845185"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://kokuhoken.net/koubyou/file/zasshi_kitei_20231101.pdf",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "日本物理学会講演概要集",
           "language": "ja"
+        },
+        {
+          "title": "Meeting Abstracts of the Physical Society of Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Meeting Abstracts of the Physical Society of Japan",
@@ -99,7 +103,7 @@
       ],
       "policy_url": "https://www.jps.or.jp/books/chosakuken/index.php",
       "cdjournal": null,
-      "updated_at": "2021/03/04",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

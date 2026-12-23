@@ -6,6 +6,10 @@
         {
           "title": "電気泳動",
           "language": "ja"
+        },
+        {
+          "title": "Electrophoresis Letters",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Electrophoresis Letters",
@@ -13,7 +17,7 @@
       "issns": [
         {
           "type": "print",
-          "issn": "21892636"
+          "issn": "21892628"
         },
         {
           "type": "electronic",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.jes1950.jp/PDF/copyright_policy_v190401.pdf",
       "cdjournal": null,
-      "updated_at": "2021/03/04",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "日本比較内分泌学会ニュース",
           "language": "ja"
+        },
+        {
+          "title": "Newsletter of Japan Society for Comparative Endocrinology",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://jsce1975.jp/newsletter.php",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/21",
       "sheet_updated_at": null
     }
   ]

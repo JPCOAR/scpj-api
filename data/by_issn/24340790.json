@@ -6,6 +6,10 @@
         {
           "title": "Circulation Reports",
           "language": "ja"
+        },
+        {
+          "title": "Circulation Reports",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -17,9 +21,9 @@
         }
       ],
       "listed_in_doaj": null,
-      "oa_type": null,
+      "oa_type": "フルOAモデル",
       "oa_type_notes": null,
-      "non_embargo_oa": null,
+      "non_embargo_oa": "出版後即時OA可",
       "applicability": null,
       "society": {
         "id": "S000728",
@@ -36,14 +40,14 @@
           "licence": null,
           "archivability": null,
           "location": {
-            "ir": null,
+            "ir": "OK",
             "author": null,
             "funder": null,
             "non_commercial": null,
             "others": null
           },
           "embargo": {
-            "general_months": null,
+            "general_months": "0",
             "funded_months": null
           },
           "terms": {
@@ -97,9 +101,9 @@
           }
         }
       ],
-      "policy_url": null,
+      "policy_url": "https://www.j-circ.or.jp/journal/",
       "cdjournal": null,
-      "updated_at": "2021/02/25",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "Japanese Journal of Monetary and Financial Economics",
           "language": "ja"
+        },
+        {
+          "title": "Japanese Journal of Monetary and Financial Economics",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -99,7 +103,7 @@
       ],
       "policy_url": "https://www.jsmeweb.org/jjmfe/jjmfe_index.html",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

@@ -4,14 +4,26 @@
     {
       "title": "日本知財学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Intellectual Property Association of Japan",
+      "language": "en"
     }
   ],
-  "journal_title_alias": "Journal of Intellectual Property Association of Japan",
+  "journal_title_alias": null,
   "journal_url": null,
   "issns": [
     {
       "type": "linking",
       "issn": "1349421X"
+    },
+    {
+      "type": "print",
+      "issn": "1349421X"
+    },
+    {
+      "type": "electronic",
+      "issn": "27596753"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.ipaj.org/bulletin/",
   "cdjournal": null,
-  "updated_at": "2016/12/01",
+  "updated_at": "2026/12/22",
   "sheet_updated_at": null
 }

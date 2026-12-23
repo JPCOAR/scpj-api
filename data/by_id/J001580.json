@@ -4,6 +4,10 @@
     {
       "title": "海運経済研究",
       "language": "ja"
+    },
+    {
+      "title": "JOURNAL OF LOGISTICS AND SHIPPING ECONOMICS",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "03865320"
+    },
+    {
+      "type": "print",
+      "issn": "03865320"
+    },
+    {
+      "type": "electronic",
+      "issn": "27605949"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2013/04/01",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }

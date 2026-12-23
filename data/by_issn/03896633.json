@@ -6,6 +6,10 @@
         {
           "title": "環境情報科学",
           "language": "ja"
+        },
+        {
+          "title": "Environmental Information Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "03896633"
+        },
+        {
+          "type": "electronic",
+          "issn": "24354295"
         }
       ],
       "listed_in_doaj": null,
@@ -99,15 +107,19 @@
       ],
       "policy_url": "http://www.ceis.or.jp/magazine_copyright.html#magazine_copyright",
       "cdjournal": null,
-      "updated_at": "2016/03/15",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     },
     {
       "journal_id": "J000377",
       "titles": [
         {
-          "title": "Journal of environmental information science",
+          "title": "環境情報科学",
           "language": "ja"
+        },
+        {
+          "title": "Environmental Information Science",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -116,6 +128,10 @@
         {
           "type": "print",
           "issn": "03896633"
+        },
+        {
+          "type": "electronic",
+          "issn": "24354295"
         }
       ],
       "listed_in_doaj": null,
@@ -201,7 +217,7 @@
       ],
       "policy_url": "http://www.ceis.or.jp/magazine_copyright.html#magazine_copyright",
       "cdjournal": null,
-      "updated_at": "2016/03/15",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "日本産科婦人科内視鏡学会雑誌",
           "language": "ja"
+        },
+        {
+          "title": "JAPANESE JOURNAL OF GYNECOLOGIC AND OBSTETRIC ENDOSCOPY",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/12/26",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

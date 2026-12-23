@@ -6,6 +6,10 @@
         {
           "title": "人民の歴史学",
           "language": "ja"
+        },
+        {
+          "title": "Jinmin no rekishigaku",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "03857875"
+        },
+        {
+          "type": "print",
+          "issn": "03857875"
+        },
+        {
+          "type": "electronic",
+          "issn": "27607860"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

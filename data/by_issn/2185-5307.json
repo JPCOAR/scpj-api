@@ -4,8 +4,12 @@
       "journal_id": "J003315",
       "titles": [
         {
-          "title": "通訳翻訳研究への招待",
+          "title": "翻訳研究への招待",
           "language": "ja"
+        },
+        {
+          "title": "An Invitation to the Translation Studies in Japan",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -13,6 +17,14 @@
       "issns": [
         {
           "type": "linking",
+          "issn": "21855307"
+        },
+        {
+          "type": "print",
+          "issn": "21855315"
+        },
+        {
+          "type": "electronic",
           "issn": "21855307"
         }
       ],
@@ -99,7 +111,7 @@
       ],
       "policy_url": "https://jaits.jp/journal/journal-01/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

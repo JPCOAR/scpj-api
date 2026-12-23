@@ -114,8 +114,12 @@
       "journal_id": "J003347",
       "titles": [
         {
-          "title": "農村計画論文集",
+          "title": "農村計画学会誌",
           "language": "ja"
+        },
+        {
+          "title": "JOURNAL OF RURAL PLANNING ASSOCIATION",
+          "language": "en"
         }
       ],
       "journal_title_alias": "JOURNAL OF RURAL PLANNING STUDIES",
@@ -124,6 +128,14 @@
         {
           "type": "linking",
           "issn": "09129731"
+        },
+        {
+          "type": "print",
+          "issn": "09129731"
+        },
+        {
+          "type": "electronic",
+          "issn": "18812309"
         }
       ],
       "listed_in_doaj": null,
@@ -209,7 +221,7 @@
       ],
       "policy_url": "http://rural-planning.jp/call-for-papers/",
       "cdjournal": null,
-      "updated_at": "2021/03/08",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

@@ -4,8 +4,12 @@
       "journal_id": "J001688",
       "titles": [
         {
-          "title": "Journal of the Meteorological Society of Japan",
+          "title": "気象集誌. 第2輯",
           "language": "ja"
+        },
+        {
+          "title": "Journal of the Meteorological Society of Japan. Ser. II",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "00261165"
+        },
+        {
+          "type": "electronic",
+          "issn": "21869057"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "http://www.metsoc.jp/teikan/MSJ_kitei_copyrightpolicy.pdf",
       "cdjournal": null,
-      "updated_at": "2014/12/08",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

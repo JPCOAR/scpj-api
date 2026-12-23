@@ -4,6 +4,10 @@
     {
       "title": "日本都市学会年報",
       "language": "ja"
+    },
+    {
+      "title": "Nihon Toshi Gakkai nempō",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Annals of Japan Association for Urban Sociology",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "09114424"
+    },
+    {
+      "type": "print",
+      "issn": "09114424"
+    },
+    {
+      "type": "electronic",
+      "issn": "27605078"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.toshigaku.org/toukou.htm",
   "cdjournal": null,
-  "updated_at": "2021/02/25",
+  "updated_at": "2026/12/22",
   "sheet_updated_at": null
 }

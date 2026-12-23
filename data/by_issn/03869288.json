@@ -4,8 +4,12 @@
       "journal_id": "J000977",
       "titles": [
         {
-          "title": "西洋史研究",
+          "title": "西洋史研究．新輯",
           "language": "ja"
+        },
+        {
+          "title": "SEIYOSHIKENKYU: The Study of Occidental History. New Series",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "03869288"
+        },
+        {
+          "type": "print",
+          "issn": "03869288"
+        },
+        {
+          "type": "electronic",
+          "issn": "27606457"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2010/03/12",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

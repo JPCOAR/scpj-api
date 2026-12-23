@@ -4,6 +4,10 @@
     {
       "title": "認知言語学研究",
       "language": "ja"
+    },
+    {
+      "title": "Journal of Cognitive Linguistics",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Journal of Cognitive Linguistics",
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "21895473"
+    },
+    {
+      "type": "print",
+      "issn": "21895473"
+    },
+    {
+      "type": "electronic",
+      "issn": "27595331"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.2jcla.jp/",
   "cdjournal": null,
-  "updated_at": "2021/03/10",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }

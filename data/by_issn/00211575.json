@@ -4,8 +4,12 @@
       "journal_id": "J000865",
       "titles": [
         {
-          "title": "論文誌「鉄と鋼」",
+          "title": "鐵と鋼",
           "language": "ja"
+        },
+        {
+          "title": "Tetsu-to-Hagane",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -103,7 +107,7 @@
       ],
       "policy_url": "https://www.isij.or.jp/publication/copyright.html",
       "cdjournal": null,
-      "updated_at": "2024/02/09",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

@@ -6,6 +6,10 @@
         {
           "title": "YAKUGAKU ZASSHI",
           "language": "ja"
+        },
+        {
+          "title": "YAKUGAKU ZASSHI",
+          "language": "en"
         }
       ],
       "journal_title_alias": "藥學雜誌",
@@ -103,7 +107,7 @@
       ],
       "policy_url": "http://yakushi.pharm.or.jp/j_regulations.pdf",
       "cdjournal": null,
-      "updated_at": "2018/11/08",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

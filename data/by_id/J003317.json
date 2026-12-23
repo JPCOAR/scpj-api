@@ -4,6 +4,10 @@
     {
       "title": "日本農薬学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Japanese Journal of Pesticide Science",
+      "language": "en"
     }
   ],
   "journal_title_alias": "Japanese Journal of Pesticide Science",
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://pssj2.jp/journal/regulation.html",
   "cdjournal": null,
-  "updated_at": "2021/02/26",
+  "updated_at": "2026/12/17",
   "sheet_updated_at": null
 }

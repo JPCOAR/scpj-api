@@ -4,15 +4,15 @@
       "journal_id": "J000680",
       "titles": [
         {
-          "title": "真空",
+          "title": "Journal of the Vacuum Society of Japan",
           "language": "ja"
         },
         {
-          "title": "SHINKU",
+          "title": "Journal of the Vacuum Society of Japan",
           "language": "en"
         }
       ],
-      "journal_title_alias": null,
+      "journal_title_alias": "真空;SHINKU",
       "journal_url": null,
       "issns": [
         {
@@ -107,7 +107,7 @@
       ],
       "policy_url": "https://www.jvss.jp/vss/vss_index.html",
       "cdjournal": null,
-      "updated_at": "2026/10/06",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {

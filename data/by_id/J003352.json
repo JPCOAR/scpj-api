@@ -4,6 +4,10 @@
     {
       "title": "LITTERA",
       "language": "ja"
+    },
+    {
+      "title": "LITTERA",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -99,8 +103,8 @@
       }
     }
   ],
-  "policy_url": "https://jpcoar.repo.nii.ac.jp/page/133",
+  "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2021/04/21",
+  "updated_at": "2026/12/21",
   "sheet_updated_at": null
 }

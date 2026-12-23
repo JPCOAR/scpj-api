@@ -4,6 +4,10 @@
     {
       "title": "日本ウーマンズヘルス学会誌",
       "language": "ja"
+    },
+    {
+      "title": "Women's Health Society Journal of Japan",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "13475894"
+    },
+    {
+      "type": "print",
+      "issn": "13475894"
+    },
+    {
+      "type": "electronic",
+      "issn": "27605868"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": "http://www.whs.jp/profile_toukoukitei.html",
   "cdjournal": null,
-  "updated_at": "2011/01/28",
+  "updated_at": "2026/12/22",
   "sheet_updated_at": null
 }

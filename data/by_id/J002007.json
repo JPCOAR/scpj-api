@@ -4,6 +4,10 @@
     {
       "title": "CI研究",
       "language": "ja"
+    },
+    {
+      "title": "progress in computed imaging",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -12,6 +16,14 @@
     {
       "type": "linking",
       "issn": "09187073"
+    },
+    {
+      "type": "print",
+      "issn": "09187073"
+    },
+    {
+      "type": "electronic",
+      "issn": "27604063"
     }
   ],
   "listed_in_doaj": null,
@@ -97,6 +109,6 @@
   ],
   "policy_url": null,
   "cdjournal": null,
-  "updated_at": "2011/03/01",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }

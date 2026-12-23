@@ -6,6 +6,10 @@
         {
           "title": "Kansei Engineering International Journal",
           "language": "ja"
+        },
+        {
+          "title": "Kansei Engineering International Journal",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,10 @@
         {
           "type": "print",
           "issn": "18840841"
+        },
+        {
+          "type": "electronic",
+          "issn": "21857865"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +107,7 @@
       ],
       "policy_url": "https://www.jske.org/publication/copyright",
       "cdjournal": null,
-      "updated_at": "2018/04/05",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

@@ -535,6 +535,10 @@
         {
           "title": "日本ゴム協会誌",
           "language": "ja"
+        },
+        {
+          "title": "NIPPON GOMU KYOKAISHI",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -543,6 +547,10 @@
         {
           "type": "print",
           "issn": "0029022X"
+        },
+        {
+          "type": "electronic",
+          "issn": "18840442"
         }
       ],
       "listed_in_doaj": null,
@@ -628,7 +636,7 @@
       ],
       "policy_url": "https://www.srij.or.jp/newsite/magazines/post/",
       "cdjournal": null,
-      "updated_at": "2025/03/21",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     },
     {
@@ -738,7 +746,7 @@
       ],
       "policy_url": "http://www.jsme.or.jp/publish/yoko/kyodaku.pdf",
       "cdjournal": null,
-      "updated_at": "2026/08/27",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -1935,8 +1943,12 @@
       "journal_id": "J000019",
       "titles": [
         {
-          "title": "岡山医学会雑誌",
+          "title": "岡山醫學會雜誌",
           "language": "ja"
+        },
+        {
+          "title": "Okayama Igakkai Zasshi (Journal of Okayama Medical Association)",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -2034,7 +2046,7 @@
       ],
       "policy_url": "http://www.okayama-u.ac.jp/user/oma/zassi_toukoukitei.html",
       "cdjournal": null,
-      "updated_at": "2021/02/26",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     },
     {

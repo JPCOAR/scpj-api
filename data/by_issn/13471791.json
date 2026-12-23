@@ -6,6 +6,10 @@
         {
           "title": "こころと文化",
           "language": "ja"
+        },
+        {
+          "title": "PSYCHE & CULTURE",
+          "language": "en"
         }
       ],
       "journal_title_alias": "Psyche & culture",
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13471791"
+        },
+        {
+          "type": "print",
+          "issn": "13471791"
+        },
+        {
+          "type": "electronic",
+          "issn": "27605175"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2011/02/22",
+      "updated_at": "2026/12/21",
       "sheet_updated_at": null
     }
   ]

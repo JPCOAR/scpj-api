@@ -6,6 +6,10 @@
         {
           "title": "中国経済研究",
           "language": "ja"
+        },
+        {
+          "title": "Journal of Chinese Economic Studies",
+          "language": "en"
         }
       ],
       "journal_title_alias": null,
@@ -14,6 +18,14 @@
         {
           "type": "linking",
           "issn": "13482521"
+        },
+        {
+          "type": "print",
+          "issn": "13482521"
+        },
+        {
+          "type": "electronic",
+          "issn": "24366803"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2012/06/25",
+      "updated_at": "2026/12/18",
       "sheet_updated_at": null
     }
   ]

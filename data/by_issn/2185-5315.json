@@ -1,31 +1,31 @@
 {
   "items": [
     {
-      "journal_id": "J000736",
+      "journal_id": "J003315",
       "titles": [
         {
-          "title": "Inflammation and Regeneration",
+          "title": "翻訳研究への招待",
           "language": "ja"
         },
         {
-          "title": "Inflammation and Regeneration",
+          "title": "An Invitation to the Translation Studies in Japan",
           "language": "en"
         }
       ],
-      "journal_title_alias": "炎症・再生",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
-          "issn": "18808190"
+          "issn": "21855307"
         },
         {
           "type": "print",
-          "issn": "18809693"
+          "issn": "21855315"
         },
         {
           "type": "electronic",
-          "issn": "18805795"
+          "issn": "21855307"
         }
       ],
       "listed_in_doaj": null,
@@ -34,12 +34,12 @@
       "non_embargo_oa": null,
       "applicability": null,
       "society": {
-        "id": "S000609",
-        "name": "日本炎症・再生医学会",
+        "id": "S001041",
+        "name": "日本通訳翻訳学会",
         "name_en": null,
-        "url": "http://www.jsir.gr.jp/",
+        "url": "https://jaits.jpn.org/home/index.html",
         "contact_url": null,
-        "meikan_url": "https://gakkai.scj.go.jp/organizations/G00967"
+        "meikan_url": "https://gakkai.scj.go.jp/organizations/G01669"
       },
       "publisher_policy": [
         {
@@ -109,9 +109,9 @@
           }
         }
       ],
-      "policy_url": "https://inflammregen.biomedcentral.com/submission-guidelines/copyright",
+      "policy_url": "https://jaits.jp/journal/journal-01/",
       "cdjournal": null,
-      "updated_at": "2026/10/21",
+      "updated_at": "2026/12/17",
       "sheet_updated_at": null
     }
   ]

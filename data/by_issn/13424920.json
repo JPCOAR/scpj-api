@@ -6,14 +6,26 @@
         {
           "title": "高知県理学療法",
           "language": "ja"
+        },
+        {
+          "title": "The kochi Jounal of Physical Therapy",
+          "language": "en"
         }
       ],
-      "journal_title_alias": "The Kochi journal of physical therapy",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
           "type": "linking",
           "issn": "13424920"
+        },
+        {
+          "type": "print",
+          "issn": "13424920"
+        },
+        {
+          "type": "electronic",
+          "issn": "27601560"
         }
       ],
       "listed_in_doaj": null,
@@ -99,7 +111,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2013/02/01",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     }
   ]

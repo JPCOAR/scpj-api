@@ -2,8 +2,12 @@
   "journal_id": "J000019",
   "titles": [
     {
-      "title": "岡山医学会雑誌",
+      "title": "岡山醫學會雜誌",
       "language": "ja"
+    },
+    {
+      "title": "Okayama Igakkai Zasshi (Journal of Okayama Medical Association)",
+      "language": "en"
     }
   ],
   "journal_title_alias": null,
@@ -101,6 +105,6 @@
   ],
   "policy_url": "http://www.okayama-u.ac.jp/user/oma/zassi_toukoukitei.html",
   "cdjournal": null,
-  "updated_at": "2021/02/26",
+  "updated_at": "2026/12/18",
   "sheet_updated_at": null
 }
