@@ -79475,7 +79475,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/15",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -80652,11 +80652,11 @@
           "language": "ja"
         },
         {
-          "title": "The Japanese Journal of Clinical Hematology",
+          "title": "Rinsho Ketsueki",
           "language": "en"
         }
       ],
-      "journal_title_alias": "Rinsho Ketsueki",
+      "journal_title_alias": null,
       "journal_url": null,
       "issns": [
         {
@@ -80751,7 +80751,7 @@
       ],
       "policy_url": "http://www.jshem.or.jp/modules/publication/index.php?content_id=12",
       "cdjournal": null,
-      "updated_at": "2026/10/15",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -80762,7 +80762,7 @@
           "language": "ja"
         },
         {
-          "title": " THE LARYNX JAPAN",
+          "title": "THE LARYNX JAPAN",
           "language": "en"
         }
       ],
@@ -80861,7 +80861,7 @@
       ],
       "policy_url": "http://www.larynx.jp/rules/rule4.html",
       "cdjournal": null,
-      "updated_at": "2026/10/15",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -82043,7 +82043,7 @@
       ],
       "policy_url": "http://www.shinkeiganka.com/journal/contribution.html",
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -82565,7 +82565,7 @@
       ],
       "policy_url": "https://www.jscmfs.org/journal/submission.html",
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -83641,7 +83641,7 @@
       ],
       "policy_url": "https://jsam.jp/journal/about/",
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -83751,7 +83751,7 @@
       ],
       "policy_url": "http://www.jsae-net.org/",
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -83971,7 +83971,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -85254,7 +85254,7 @@
       ],
       "policy_url": "https://jamfp.sakura.ne.jp/?page_id=229",
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -85474,7 +85474,7 @@
       ],
       "policy_url": "https://square.umin.ac.jp/jclp/journal/",
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -86566,7 +86566,7 @@
       ],
       "policy_url": "http://www.gerodontology.jp/publishing/rule.shtml",
       "cdjournal": null,
-      "updated_at": "2026/10/16",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -87018,8 +87018,8 @@
         }
       ],
       "listed_in_doaj": null,
-      "oa_type": null,
-      "oa_type_notes": null,
+      "oa_type": "その他（OAタイプ備考参照）",
+      "oa_type_notes": "フリーアクセス",
       "non_embargo_oa": null,
       "applicability": null,
       "society": {
@@ -87037,14 +87037,14 @@
           "licence": null,
           "archivability": null,
           "location": {
-            "ir": null,
+            "ir": "OK",
             "author": null,
             "funder": null,
             "non_commercial": null,
             "others": null
           },
           "embargo": {
-            "general_months": null,
+            "general_months": "0",
             "funded_months": null
           },
           "terms": {
@@ -87098,9 +87098,9 @@
           }
         }
       ],
-      "policy_url": "https://plaza.umin.ac.jp/yakushi/publication/journal/",
+      "policy_url": "https://plaza.umin.ac.jp/yakushi/wp3/wp-content/uploads/2024/08/toukoukitei_202404.pdf",
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/22",
       "sheet_updated_at": null
     },
     {
@@ -87430,7 +87430,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/23",
       "sheet_updated_at": null
     },
     {
@@ -87642,7 +87642,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/23",
       "sheet_updated_at": null
     },
     {
@@ -87866,7 +87866,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/23",
       "sheet_updated_at": null
     },
     {
@@ -88730,7 +88730,7 @@
       ],
       "policy_url": "http://sportshistory.sakura.ne.jp/publication/kitei.html",
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/23",
       "sheet_updated_at": null
     },
     {
@@ -89259,7 +89259,7 @@
       ],
       "policy_url": "http://www.jsrsai.jp/Constitution/chosaku.pdf",
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/23",
       "sheet_updated_at": null
     },
     {
@@ -89575,7 +89575,7 @@
       ],
       "policy_url": "https://www.jspu-koeki.jp/gakkaisi/toukoukitei.html",
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/23",
       "sheet_updated_at": null
     },
     {
@@ -89998,7 +89998,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/19",
+      "updated_at": "2026/12/23",
       "sheet_updated_at": null
     },
     {
@@ -91090,7 +91090,7 @@
       ],
       "policy_url": "https://www.graphicscience.jp/journal/2_list_detail.html",
       "cdjournal": null,
-      "updated_at": "2026/10/21",
+      "updated_at": "2026/12/24",
       "sheet_updated_at": null
     },
     {
@@ -91306,7 +91306,7 @@
       ],
       "policy_url": null,
       "cdjournal": null,
-      "updated_at": "2026/10/21",
+      "updated_at": "2026/12/24",
       "sheet_updated_at": null
     },
     {
@@ -92148,7 +92148,7 @@
       ],
       "policy_url": "http://www.jsde.jp/kikansi/repo_guide.html",
       "cdjournal": null,
-      "updated_at": "2026/10/21",
+      "updated_at": "2026/12/24",
       "sheet_updated_at": null
     },
     {
@@ -92258,7 +92258,7 @@
       ],
       "policy_url": "https://www.jilm.or.jp/page-publication03",
       "cdjournal": null,
-      "updated_at": "2026/10/21",
+      "updated_at": "2026/12/24",
       "sheet_updated_at": null
     },
     {
@@ -92368,7 +92368,7 @@
       ],
       "policy_url": "https://www.jilm.or.jp/eng/page-journal02",
       "cdjournal": null,
-      "updated_at": "2026/10/21",
+      "updated_at": "2026/12/24",
       "sheet_updated_at": null
     },
     {
